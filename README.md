@@ -12,7 +12,7 @@ a režim přednášky pro projektor. Běží zdarma na Cloudflare (Pages + Worke
 - **Body:** 1. pokus 1000, 2. pokus 600, 3. pokus 300, násobené obtížností země (★ ×1 / ★★ ×1,2 / ★★★ ×1,4), bonus za rychlost až +200.
   Kombo: trefy na 1. pokus v řadě násobí kolo ×1,1, ×1,2 … až ×1,5. Netrefené kolo dá útěchu až 200 b. podle nejbližší hranice
   (0 km = soused, nad 2000 km nic). Nápovědy stojí 150 / 250 / 350. Skóre kola nikdy neklesne pod 0. Vše počítá server (`roundScore` v `shared/game.ts`).
-- **Vzhled:** pestrý glóbus (každá země má barvu odlišnou od sousedů), pixelové písmo Pixelify Sans na nadpisy, skleněné panely.
+- **Vzhled:** pestrý glóbus (každá země má barvu odlišnou od sousedů), hranaté písmo Chakra Petch na nadpisy a tlačítka, skleněné panely.
   Retro pixelový glóbus jde zapnout přepínačem „Pixelový glóbus“. Najetá země se plynule zvedne do 3D; vybraná je bílá s barevnou září
   a ostatní se ztlumí.
 - **Objekty zemí:** na úvodní obrazovce stačí najet nebo ťuknout na zemi – vyskočí název a typické objekty (památky, jídlo, příroda;
