@@ -37,6 +37,7 @@
 }
 html.projector { --fs: 21px; --muted: rgba(240, 246, 252, 0.78); --line: rgba(255, 255, 255, 0.18); }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html { touch-action: manipulation; } /* dvojité ťuknutí nepřibližuje stránku */
 html, body, #root { height: 100%; margin: 0; background: var(--bg); color: var(--text); overflow: hidden; }
 h1, .tagline, .daily-title, .prompt-name, .verdict-title, .big-score, .logo, .lec-board h2, .perfect,
 h2, .verdict-pts, .hud-score, .label, .btn, .seg button, .tile b, .tile > span, .league-code, .lec-code, .rank b, .combo-badge,

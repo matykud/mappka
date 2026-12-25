@@ -142,7 +142,7 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, off
     vel: [0, 0] as [number, number],
     flight: null as null | { t0: number; dur: number; from: [number, number]; to: [number, number]; z0: number; z1: number; arc: number },
     pointers: new Map<number, { x: number; y: number }>(),
-    drag: null as null | { x: number; y: number; t: number; moved: number; pinch?: number; zoom0?: number; lastX: number; lastY: number; lastT: number },
+    drag: null as null | { x: number; y: number; t: number; moved: number; pinch?: number; zoom0?: number; lastX: number; lastY: number; lastT: number; anchor?: [number, number] | null },
   });
 
   useEffect(() => { offsetRef.current = offset; S.current.dirty = true; }, [offset[0], offset[1]]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -222,6 +222,7 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, off
       s.dirty = true;
     });
 
+    if (import.meta.env.DEV) (window as any).__globeS = s; // jen pro ladění ve vývoji
     const baseScale = () => Math.min(s.w * 0.47, s.h * 0.4);
     const applyProj = () => {
       proj.scale(baseScale() * s.zoom).translate([s.w / 2 + offsetRef.current[0], s.h / 2 + offsetRef.current[1]]).rotate([s.rot[0], s.rot[1], 0]);
@@ -566,13 +567,19 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, off
     const sens = () => 72 / (baseScale() * s.zoom);
     const onDown = (e: PointerEvent) => {
       if (e.pointerType === 'mouse' && e.button !== 0) return; // pravé/prostřední tlačítko glóbem netočí
-      el.setPointerCapture(e.pointerId);
+      try { el.setPointerCapture(e.pointerId); } catch { /* ukazatel už neexistuje */ }
       const p = pos(e);
       s.pointers.set(e.pointerId, p);
       s.flight = null; s.vel = [0, 0]; s.samples = [];
-      if (s.pointers.size === 2) {
+      if (s.pointers.size >= 2) {
+        // dva prsty: přibližování k místu mezi prsty – zapamatujeme si, který bod glóbu pod ním je
         const [a, b] = [...s.pointers.values()];
-        s.drag = { ...(s.drag || { x: p.x, y: p.y, t: performance.now(), moved: 99, lastX: p.x, lastY: p.y, lastT: performance.now() }), pinch: Math.hypot(a.x - b.x, a.y - b.y), zoom0: s.zoom, moved: 99 };
+        const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
+        applyProj();
+        const [cx, cy] = proj.translate();
+        const anchor = Math.hypot(mx - cx, my - cy) < proj.scale() * 0.98 ? (proj.invert!([mx, my]) as [number, number] | null) : null;
+        s.drag = { x: mx, y: my, t: performance.now(), moved: 99, lastX: mx, lastY: my, lastT: performance.now(), pinch: Math.max(1, Math.hypot(a.x - b.x, a.y - b.y)), zoom0: s.zoom, anchor };
+        s.hover = null;
       } else {
         s.drag = { x: p.x, y: p.y, t: performance.now(), moved: 0, lastX: p.x, lastY: p.y, lastT: performance.now() };
       }
@@ -588,7 +595,23 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, off
       s.pointers.set(e.pointerId, p);
       if (s.pointers.size >= 2 && s.drag.pinch) {
         const [a, b] = [...s.pointers.values()];
+        const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
         s.zoom = s.zt = clamp(s.drag.zoom0! * (Math.hypot(a.x - b.x, a.y - b.y) / s.drag.pinch), 0.8, 30);
+        const k = sens();
+        const an = s.drag.anchor;
+        if (an) {
+          // bod glóbu, který byl na začátku mezi prsty, držíme pořád mezi prsty (zoom i posun dvěma prsty)
+          for (let i = 0; i < 3; i++) {
+            applyProj();
+            if (geoDistance([-s.rot[0], -s.rot[1]], an) > Math.PI / 2 - 0.05) break;
+            const q = proj(an)!;
+            s.rot = [s.rot[0] + (mx - q[0]) * k, clamp(s.rot[1] - (my - q[1]) * k, -88, 88)];
+          }
+        } else {
+          s.rot = [s.rot[0] + (mx - s.drag.lastX) * k, clamp(s.rot[1] - (my - s.drag.lastY) * k, -88, 88)];
+        }
+        s.drag.lastX = mx; s.drag.lastY = my;
+        s.autoRotate = false;
         s.dirty = true;
         return;
       }
@@ -608,7 +631,15 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, off
       const d = s.drag;
       s.pointers.delete(e.pointerId);
       if (e.pointerType === 'mouse') s.pointers.clear(); // myš je jen jedna – nic nesmí zůstat „viset“
-      if (s.pointers.size > 0) return;
+      if (s.pointers.size > 0) {
+        // zvedl se jeden prst ze dvou → zbylý prst plynule pokračuje v otáčení odtud, kde je (žádný skok)
+        if (d) {
+          const [q] = [...s.pointers.values()];
+          s.drag = { x: q.x, y: q.y, t: d.t, moved: 99, lastX: q.x, lastY: q.y, lastT: performance.now() };
+          s.samples = [];
+        }
+        return;
+      }
       s.drag = null;
       if (e.pointerType === 'mouse') { s.mouse = pos(e); s.hoverAt = s.mouse; }
       if (!d) return;
@@ -649,13 +680,15 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, off
     el.addEventListener('pointermove', onMove);
     el.addEventListener('pointerup', onUp);
     el.addEventListener('pointercancel', onUp);
-    el.addEventListener('lostpointercapture', onUp);
+    // ztracené zachycení myši = konec tažení (dotyk má vlastní pointerup / pointercancel)
+    const onLost = (e: PointerEvent) => { if (e.pointerType === 'mouse' && s.drag) onUp(e); };
+    el.addEventListener('lostpointercapture', onLost);
     el.addEventListener('pointerleave', onLeave);
     el.addEventListener('wheel', onWheel, { passive: false });
     return () => {
       alive = false; cancelAnimationFrame(raf); ro.disconnect();
       el.removeEventListener('pointerdown', onDown); el.removeEventListener('pointermove', onMove);
-      el.removeEventListener('pointerup', onUp); el.removeEventListener('pointercancel', onUp); el.removeEventListener('lostpointercapture', onUp);
+      el.removeEventListener('pointerup', onUp); el.removeEventListener('pointercancel', onUp); el.removeEventListener('lostpointercapture', onLost);
       el.removeEventListener('pointerleave', onLeave); el.removeEventListener('wheel', onWheel);
     };
   }, []);
