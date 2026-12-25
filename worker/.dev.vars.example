@@ -1,0 +1,2 @@
+# Zkopíruj jako worker/.dev.vars (pro lokální `npm run worker:dev`). Min. 16 znaků.
+DAILY_SECRET="zmen-me-na-nahodny-retezec"

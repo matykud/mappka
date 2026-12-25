@@ -1,0 +1,30 @@
+name = "atlas"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+# Hra i API běží na jedné adrese (https://atlas.<subdoména>.workers.dev):
+# Worker obslouží /api/*, vše ostatní jsou statické soubory z web/dist (SPA → index.html).
+[assets]
+directory = "../web/dist"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*"]
+
+# D1 databáze – database_id doplň z výstupu `npx wrangler d1 create atlas`
+[[d1_databases]]
+binding = "DB"
+database_name = "atlas"
+database_id = "00000000-0000-0000-0000-000000000000"
+
+[vars]
+# Originy frontendu oddělené čárkou (prázdné = povolit všechny). Při nasazení jedním Workerem jde o stejný origin, CORS se nepoužije.
+ALLOWED_ORIGINS = ""
+
+# Volitelné: Cloudflare Rate Limiting (funguje i na free plánu). Bez něj běží paměťový limit.
+# [[ratelimits]]
+# name = "RATE_LIMITER"
+# namespace_id = "1001"
+#   [ratelimits.simple]
+#   limit = 120
+#   period = 60
+
+# Tajný seed denní výzvy nastav příkazem:  npx wrangler secret put DAILY_SECRET --config worker/wrangler.toml

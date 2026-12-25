@@ -1,0 +1,256 @@
+# code|type|owner|integral|name_cs|name_en|capital_cs|capital_en|lat|lon|region|aliases_cs|aliases_en|status|gen_cs
+# type: S = suverénní stát (OSN + Vatikán), P = částečně uznaný stát, T = závislé/autonomní území, D = sporné území
+# integral = 1: území je ústavní součástí vlastníka (klik na něj se počítá i jako vlastník)
+# gen_cs = 2. pád (od koho/čeho) – u území název, u vlastnických států hlavní město
+AL|S||0|Albánie|Albania|Tirana|Tirana|41.33|19.82|see|||
+AD|S||0|Andorra|Andorra|Andorra la Vella|Andorra la Vella|42.51|1.52|seu|||
+AT|S||0|Rakousko|Austria|Vídeň|Vienna|48.21|16.37|ceu||Österreich||
+BY|S||0|Bělorusko|Belarus|Minsk|Minsk|53.90|27.57|eeu|Bělorus|Byelorussia||
+BE|S||0|Belgie|Belgium|Brusel|Brussels|50.85|4.35|weu|||
+BA|S||0|Bosna a Hercegovina|Bosnia and Herzegovina|Sarajevo|Sarajevo|43.86|18.41|see|Bosna;BaH|Bosnia;BiH||
+BG|S||0|Bulharsko|Bulgaria|Sofie|Sofia|42.70|23.32|see|||
+HR|S||0|Chorvatsko|Croatia|Záhřeb|Zagreb|45.81|15.98|see|||
+CY|S||0|Kypr|Cyprus|Nikósie|Nicosia|35.17|33.36|seu|||
+CZ|S||0|Česko|Czechia|Praha|Prague|50.08|14.44|ceu|Česká republika;ČR|Czech Republic||
+DK|S||0|Dánsko|Denmark|Kodaň|Copenhagen|55.68|12.57|neu||||Kodaně
+EE|S||0|Estonsko|Estonia|Tallinn|Tallinn|59.44|24.75|neu|||
+FI|S||0|Finsko|Finland|Helsinky|Helsinki|60.17|24.94|neu||||Helsinek
+FR|S||0|Francie|France|Paříž|Paris|48.86|2.35|weu||||Paříže
+DE|S||0|Německo|Germany|Berlín|Berlin|52.52|13.40|ceu|Spolková republika Německo;SRN|Deutschland||
+GR|S||0|Řecko|Greece|Athény|Athens|37.98|23.73|seu||Hellas||
+HU|S||0|Maďarsko|Hungary|Budapešť|Budapest|47.50|19.04|ceu|||
+IS|S||0|Island|Iceland|Reykjavík|Reykjavík|64.15|-21.94|neu|||
+IE|S||0|Irsko|Ireland|Dublin|Dublin|53.35|-6.26|weu||Eire||
+IT|S||0|Itálie|Italy|Řím|Rome|41.90|12.50|seu||Italia||
+XK|P||0|Kosovo|Kosovo|Priština|Pristina|42.66|21.17|see|||
+LV|S||0|Lotyšsko|Latvia|Riga|Riga|56.95|24.11|neu|||
+LI|S||0|Lichtenštejnsko|Liechtenstein|Vaduz|Vaduz|47.14|9.52|ceu|||
+LT|S||0|Litva|Lithuania|Vilnius|Vilnius|54.69|25.28|neu|||
+LU|S||0|Lucembursko|Luxembourg|Lucemburk|Luxembourg|49.61|6.13|weu|||
+MT|S||0|Malta|Malta|Valletta|Valletta|35.90|14.51|seu|||
+MD|S||0|Moldavsko|Moldova|Kišiněv|Chișinău|47.01|28.86|eeu|Moldávie;Moldova|Moldavia||
+MC|S||0|Monako|Monaco|Monako|Monaco|43.73|7.42|weu|||
+ME|S||0|Černá Hora|Montenegro|Podgorica|Podgorica|42.44|19.26|see|||
+NL|S||0|Nizozemsko|Netherlands|Amsterdam|Amsterdam|52.37|4.90|weu|Holandsko|Holland;The Netherlands||Amsterdamu
+MK|S||0|Severní Makedonie|North Macedonia|Skopje|Skopje|42.00|21.43|see|Makedonie|Macedonia||
+NO|S||0|Norsko|Norway|Oslo|Oslo|59.91|10.75|neu||||Osla
+PL|S||0|Polsko|Poland|Varšava|Warsaw|52.23|21.01|ceu|||
+PT|S||0|Portugalsko|Portugal|Lisabon|Lisbon|38.72|-9.14|seu||||Lisabonu
+RO|S||0|Rumunsko|Romania|Bukurešť|Bucharest|44.43|26.10|see|||
+RU|S||0|Rusko|Russia|Moskva|Moscow|55.76|37.62|eeu|Ruská federace|Russian Federation||
+SM|S||0|San Marino|San Marino|San Marino|San Marino|43.94|12.45|seu|||
+RS|S||0|Srbsko|Serbia|Bělehrad|Belgrade|44.79|20.45|see|||
+SK|S||0|Slovensko|Slovakia|Bratislava|Bratislava|48.15|17.11|ceu|Slovenská republika|Slovak Republic||
+SI|S||0|Slovinsko|Slovenia|Lublaň|Ljubljana|46.06|14.51|ceu|||
+ES|S||0|Španělsko|Spain|Madrid|Madrid|40.42|-3.70|seu||España||Madridu
+SE|S||0|Švédsko|Sweden|Stockholm|Stockholm|59.33|18.07|neu|||
+CH|S||0|Švýcarsko|Switzerland|Bern|Bern|46.95|7.45|ceu||Swiss Confederation||
+UA|S||0|Ukrajina|Ukraine|Kyjev|Kyiv|50.45|30.52|eeu|||
+GB|S||0|Spojené království|United Kingdom|Londýn|London|51.51|-0.13|weu|Velká Británie;Británie;UK|UK;Great Britain;Britain||Londýna
+VA|S||0|Vatikán|Vatican City|Vatikán|Vatican City|41.90|12.45|seu|Svatý stolec;Městský stát Vatikán|Holy See;Vatican||
+AF|S||0|Afghánistán|Afghanistan|Kábul|Kabul|34.53|69.17|sas|||
+AM|S||0|Arménie|Armenia|Jerevan|Yerevan|40.18|44.51|was|||
+AZ|S||0|Ázerbájdžán|Azerbaijan|Baku|Baku|40.41|49.87|was|||
+BH|S||0|Bahrajn|Bahrain|Manáma|Manama|26.23|50.59|was|||
+BD|S||0|Bangladéš|Bangladesh|Dháka|Dhaka|23.81|90.41|sas|||
+BT|S||0|Bhútán|Bhutan|Thimphu|Thimphu|27.47|89.64|sas|||
+BN|S||0|Brunej|Brunei|Bandar Seri Begawan|Bandar Seri Begawan|4.90|114.94|sea|Brunej Darussalam|Brunei Darussalam||
+KH|S||0|Kambodža|Cambodia|Phnompenh|Phnom Penh|11.56|104.92|sea|||
+CN|S||0|Čína|China|Peking|Beijing|39.90|116.41|eas|Čínská lidová republika;ČLR|People's Republic of China;PRC||Pekingu
+GE|S||0|Gruzie|Georgia|Tbilisi|Tbilisi|41.72|44.79|was|Sakartvelo|||
+IN|S||0|Indie|India|Nové Dillí|New Delhi|28.61|77.21|sas||Bharat||
+ID|S||0|Indonésie|Indonesia|Jakarta|Jakarta|-6.21|106.85|sea|||
+IR|S||0|Írán|Iran|Teherán|Tehran|35.69|51.39|was||Persia||
+IQ|S||0|Irák|Iraq|Bagdád|Baghdad|33.31|44.37|was|||
+IL|S||0|Izrael|Israel|Jeruzalém|Jerusalem|31.77|35.22|was|||
+JP|S||0|Japonsko|Japan|Tokio|Tokyo|35.68|139.69|eas|||
+JO|S||0|Jordánsko|Jordan|Ammán|Amman|31.95|35.93|was|||
+KZ|S||0|Kazachstán|Kazakhstan|Astana|Astana|51.17|71.45|cas|||
+KW|S||0|Kuvajt|Kuwait|Kuvajt|Kuwait City|29.38|47.99|was|||
+KG|S||0|Kyrgyzstán|Kyrgyzstan|Biškek|Bishkek|42.87|74.59|cas|Kirgizstán;Kyrgyzsko|Kirghizia;Kyrgyz Republic||
+LA|S||0|Laos|Laos|Vientiane|Vientiane|17.98|102.63|sea|||
+LB|S||0|Libanon|Lebanon|Bejrút|Beirut|33.89|35.50|was|||
+MY|S||0|Malajsie|Malaysia|Kuala Lumpur|Kuala Lumpur|3.14|101.69|sea|||
+MV|S||0|Maledivy|Maldives|Male|Malé|4.18|73.51|sas|||
+MN|S||0|Mongolsko|Mongolia|Ulánbátar|Ulaanbaatar|47.89|106.91|eas|||
+MM|S||0|Myanmar|Myanmar|Neipyijto|Naypyidaw|19.76|96.08|sea|Barma|Burma||
+NP|S||0|Nepál|Nepal|Káthmándú|Kathmandu|27.72|85.32|sas|||
+KP|S||0|Severní Korea|North Korea|Pchjongjang|Pyongyang|39.04|125.76|eas|KLDR;Korejská lidově demokratická republika|DPRK;Democratic People's Republic of Korea||
+OM|S||0|Omán|Oman|Maskat|Muscat|23.59|58.41|was|||
+PK|S||0|Pákistán|Pakistan|Islámábád|Islamabad|33.68|73.05|sas|||
+PS|P||0|Palestina|Palestine|Ramalláh|Ramallah|31.90|35.20|was|Stát Palestina|State of Palestine||
+PH|S||0|Filipíny|Philippines|Manila|Manila|14.60|120.98|sea|||
+QA|S||0|Katar|Qatar|Dauhá|Doha|25.29|51.53|was|||
+SA|S||0|Saúdská Arábie|Saudi Arabia|Rijád|Riyadh|24.71|46.68|was|||
+SG|S||0|Singapur|Singapore|Singapur|Singapore|1.29|103.85|sea|||
+KR|S||0|Jižní Korea|South Korea|Soul|Seoul|37.57|126.98|eas|Korejská republika|Republic of Korea;Korea||
+LK|S||0|Srí Lanka|Sri Lanka|Šrí Džajavardanapura Kótte|Sri Jayawardenepura Kotte|6.89|79.92|sas|Cejlon|Ceylon||
+SY|S||0|Sýrie|Syria|Damašek|Damascus|33.51|36.29|was|||
+TW|P||0|Tchaj-wan|Taiwan|Tchaj-pej|Taipei|25.03|121.57|eas|Tchajwan;Čínská republika|Republic of China;ROC||
+TJ|S||0|Tádžikistán|Tajikistan|Dušanbe|Dushanbe|38.56|68.79|cas|||
+TH|S||0|Thajsko|Thailand|Bangkok|Bangkok|13.76|100.50|sea||Siam||
+TL|S||0|Východní Timor|Timor-Leste|Dili|Dili|-8.56|125.57|sea|Timor-Leste|East Timor||
+TR|S||0|Turecko|Türkiye|Ankara|Ankara|39.93|32.86|was||Turkey;Turkiye||
+TM|S||0|Turkmenistán|Turkmenistan|Ašchabad|Ashgabat|37.96|58.33|cas|||
+AE|S||0|Spojené arabské emiráty|United Arab Emirates|Abú Zabí|Abu Dhabi|24.45|54.38|was|SAE;Emiráty|UAE;Emirates||
+UZ|S||0|Uzbekistán|Uzbekistan|Taškent|Tashkent|41.30|69.24|cas|||
+VN|S||0|Vietnam|Vietnam|Hanoj|Hanoi|21.03|105.85|sea||Viet Nam||
+YE|S||0|Jemen|Yemen|Saná|Sanaa|15.37|44.19|was|||
+DZ|S||0|Alžírsko|Algeria|Alžír|Algiers|36.75|3.06|naf|||
+AO|S||0|Angola|Angola|Luanda|Luanda|-8.84|13.23|maf|||
+BJ|S||0|Benin|Benin|Porto-Novo|Porto-Novo|6.50|2.60|waf|||
+BW|S||0|Botswana|Botswana|Gaborone|Gaborone|-24.65|25.91|saf|||
+BF|S||0|Burkina Faso|Burkina Faso|Ouagadougou|Ouagadougou|12.37|-1.52|waf|||
+BI|S||0|Burundi|Burundi|Gitega|Gitega|-3.43|29.93|eaf|||
+CV|S||0|Kapverdy|Cabo Verde|Praia|Praia|14.93|-23.51|waf|Kapverdské ostrovy|Cape Verde||
+CM|S||0|Kamerun|Cameroon|Yaoundé|Yaoundé|3.85|11.50|maf|||
+CF|S||0|Středoafrická republika|Central African Republic|Bangui|Bangui|4.39|18.56|maf|SAR|CAR||
+TD|S||0|Čad|Chad|N'Djamena|N'Djamena|12.13|15.06|maf|||
+KM|S||0|Komory|Comoros|Moroni|Moroni|-11.70|43.26|eaf|Komorské ostrovy|Comoro Islands||
+CG|S||0|Kongo|Republic of the Congo|Brazzaville|Brazzaville|-4.27|15.27|maf|Konžská republika;Kongo-Brazzaville|Congo;Congo-Brazzaville||
+CD|S||0|Demokratická republika Kongo|DR Congo|Kinshasa|Kinshasa|-4.44|15.27|maf|DR Kongo;DRK;Kongo-Kinshasa;Zair|Democratic Republic of the Congo;DRC;Congo-Kinshasa;Zaire||
+CI|S||0|Pobřeží slonoviny|Côte d'Ivoire|Yamoussoukro|Yamoussoukro|6.83|-5.29|waf|Côte d'Ivoire|Ivory Coast||
+DJ|S||0|Džibutsko|Djibouti|Džibuti|Djibouti|11.59|43.15|eaf|||
+EG|S||0|Egypt|Egypt|Káhira|Cairo|30.04|31.24|naf|||
+GQ|S||0|Rovníková Guinea|Equatorial Guinea|Malabo|Malabo|3.75|8.78|maf|||
+ER|S||0|Eritrea|Eritrea|Asmara|Asmara|15.32|38.93|eaf|||
+SZ|S||0|Eswatini|Eswatini|Mbabane|Mbabane|-26.31|31.14|saf|Svazijsko|Swaziland||
+ET|S||0|Etiopie|Ethiopia|Addis Abeba|Addis Ababa|9.03|38.74|eaf|||
+GA|S||0|Gabon|Gabon|Libreville|Libreville|0.42|9.47|maf|||
+GM|S||0|Gambie|Gambia|Banjul|Banjul|13.45|-16.58|waf||The Gambia||
+GH|S||0|Ghana|Ghana|Akkra|Accra|5.60|-0.19|waf|||
+GN|S||0|Guinea|Guinea|Konakry|Conakry|9.64|-13.58|waf|||
+GW|S||0|Guinea-Bissau|Guinea-Bissau|Bissau|Bissau|11.86|-15.60|waf|||
+KE|S||0|Keňa|Kenya|Nairobi|Nairobi|-1.29|36.82|eaf|||
+LS|S||0|Lesotho|Lesotho|Maseru|Maseru|-29.31|27.48|saf|||
+LR|S||0|Libérie|Liberia|Monrovia|Monrovia|6.30|-10.80|waf|||
+LY|S||0|Libye|Libya|Tripolis|Tripoli|32.89|13.19|naf|||
+MG|S||0|Madagaskar|Madagascar|Antananarivo|Antananarivo|-18.88|47.51|eaf|||
+MW|S||0|Malawi|Malawi|Lilongwe|Lilongwe|-13.96|33.79|eaf|||
+ML|S||0|Mali|Mali|Bamako|Bamako|12.64|-8.00|waf|||
+MR|S||0|Mauritánie|Mauritania|Nuakšott|Nouakchott|18.08|-15.98|waf|||
+MU|S||0|Mauricius|Mauritius|Port Louis|Port Louis|-20.16|57.50|eaf|||
+MA|S||0|Maroko|Morocco|Rabat|Rabat|34.02|-6.83|naf||||Rabatu
+MZ|S||0|Mosambik|Mozambique|Maputo|Maputo|-25.97|32.57|eaf|||
+NA|S||0|Namibie|Namibia|Windhoek|Windhoek|-22.56|17.08|saf|||
+NE|S||0|Niger|Niger|Niamey|Niamey|13.51|2.11|waf|||
+NG|S||0|Nigérie|Nigeria|Abuja|Abuja|9.08|7.40|waf|||
+RW|S||0|Rwanda|Rwanda|Kigali|Kigali|-1.94|30.06|eaf|||
+ST|S||0|Svatý Tomáš a Princův ostrov|São Tomé and Príncipe|São Tomé|São Tomé|0.34|6.73|maf|Sao Tome a Principe|Sao Tome and Principe||
+SN|S||0|Senegal|Senegal|Dakar|Dakar|14.72|-17.47|waf|||
+SC|S||0|Seychely|Seychelles|Victoria|Victoria|-4.62|55.45|eaf|Seychelské ostrovy|||
+SL|S||0|Sierra Leone|Sierra Leone|Freetown|Freetown|8.48|-13.23|waf|||
+SO|S||0|Somálsko|Somalia|Mogadišu|Mogadishu|2.05|45.32|eaf|||
+ZA|S||0|Jihoafrická republika|South Africa|Pretorie|Pretoria|-25.75|28.19|saf|JAR|RSA;Republic of South Africa||
+SS|S||0|Jižní Súdán|South Sudan|Džuba|Juba|4.85|31.58|eaf|||
+SD|S||0|Súdán|Sudan|Chartúm|Khartoum|15.50|32.56|naf|||
+TZ|S||0|Tanzanie|Tanzania|Dodoma|Dodoma|-6.16|35.75|eaf|||
+TG|S||0|Togo|Togo|Lomé|Lomé|6.13|1.22|waf|||
+TN|S||0|Tunisko|Tunisia|Tunis|Tunis|36.81|10.18|naf|||
+UG|S||0|Uganda|Uganda|Kampala|Kampala|0.35|32.58|eaf|||
+ZM|S||0|Zambie|Zambia|Lusaka|Lusaka|-15.39|28.32|eaf|||
+ZW|S||0|Zimbabwe|Zimbabwe|Harare|Harare|-17.83|31.05|eaf|||
+AG|S||0|Antigua a Barbuda|Antigua and Barbuda|Saint John's|Saint John's|17.12|-61.85|car|||
+AR|S||0|Argentina|Argentina|Buenos Aires|Buenos Aires|-34.60|-58.38|sam|||
+BS|S||0|Bahamy|Bahamas|Nassau|Nassau|25.05|-77.35|car|Bahamské ostrovy|The Bahamas||
+BB|S||0|Barbados|Barbados|Bridgetown|Bridgetown|13.10|-59.62|car|||
+BZ|S||0|Belize|Belize|Belmopan|Belmopan|17.25|-88.77|cam|||
+BO|S||0|Bolívie|Bolivia|Sucre|Sucre|-19.04|-65.26|sam|||
+BR|S||0|Brazílie|Brazil|Brasília|Brasília|-15.79|-47.88|sam||Brasil||
+CA|S||0|Kanada|Canada|Ottawa|Ottawa|45.42|-75.70|nam|||
+CL|S||0|Chile|Chile|Santiago|Santiago|-33.45|-70.67|sam|||
+CO|S||0|Kolumbie|Colombia|Bogotá|Bogotá|4.71|-74.07|sam|||
+CR|S||0|Kostarika|Costa Rica|San José|San José|9.93|-84.08|cam|Costa Rica|||
+CU|S||0|Kuba|Cuba|Havana|Havana|23.11|-82.37|car|||
+DM|S||0|Dominika|Dominica|Roseau|Roseau|15.30|-61.39|car|||
+DO|S||0|Dominikánská republika|Dominican Republic|Santo Domingo|Santo Domingo|18.49|-69.93|car|Dominikána|||
+EC|S||0|Ekvádor|Ecuador|Quito|Quito|-0.18|-78.47|sam|||
+SV|S||0|Salvador|El Salvador|San Salvador|San Salvador|13.69|-89.22|cam|El Salvador|Salvador||
+GD|S||0|Grenada|Grenada|Saint George's|Saint George's|12.06|-61.75|car|||
+GT|S||0|Guatemala|Guatemala|Guatemala|Guatemala City|14.63|-90.51|cam|||
+GY|S||0|Guyana|Guyana|Georgetown|Georgetown|6.80|-58.16|sam|||
+HT|S||0|Haiti|Haiti|Port-au-Prince|Port-au-Prince|18.59|-72.31|car|||
+HN|S||0|Honduras|Honduras|Tegucigalpa|Tegucigalpa|14.07|-87.19|cam|||
+JM|S||0|Jamajka|Jamaica|Kingston|Kingston|18.02|-76.80|car|||
+MX|S||0|Mexiko|Mexico|Ciudad de México|Mexico City|19.43|-99.13|cam|Spojené státy mexické|United Mexican States||
+NI|S||0|Nikaragua|Nicaragua|Managua|Managua|12.11|-86.24|cam|||
+PA|S||0|Panama|Panama|Panama|Panama City|8.98|-79.52|cam|||
+PY|S||0|Paraguay|Paraguay|Asunción|Asunción|-25.26|-57.58|sam|||
+PE|S||0|Peru|Peru|Lima|Lima|-12.05|-77.04|sam|||
+KN|S||0|Svatý Kryštof a Nevis|Saint Kitts and Nevis|Basseterre|Basseterre|17.30|-62.72|car||St Kitts and Nevis||
+LC|S||0|Svatá Lucie|Saint Lucia|Castries|Castries|14.01|-60.99|car||St Lucia||
+VC|S||0|Svatý Vincenc a Grenadiny|Saint Vincent and the Grenadines|Kingstown|Kingstown|13.16|-61.23|car||St Vincent and the Grenadines||
+SR|S||0|Surinam|Suriname|Paramaribo|Paramaribo|5.85|-55.20|sam||Surinam||
+TT|S||0|Trinidad a Tobago|Trinidad and Tobago|Port of Spain|Port of Spain|10.66|-61.51|car|||
+US|S||0|Spojené státy americké|United States|Washington|Washington, D.C.|38.90|-77.04|nam|USA;Spojené státy;Amerika|USA;US;United States of America;America||Washingtonu
+UY|S||0|Uruguay|Uruguay|Montevideo|Montevideo|-34.90|-56.16|sam|||
+VE|S||0|Venezuela|Venezuela|Caracas|Caracas|10.48|-66.90|sam|||
+AU|S||0|Austrálie|Australia|Canberra|Canberra|-35.28|149.13|anz||||Canberry
+FJ|S||0|Fidži|Fiji|Suva|Suva|-18.14|178.44|mel|||
+KI|S||0|Kiribati|Kiribati|Jižní Tarawa|South Tarawa|1.33|172.98|mic|||
+MH|S||0|Marshallovy ostrovy|Marshall Islands|Majuro|Majuro|7.09|171.38|mic|||
+FM|S||0|Mikronésie|Micronesia|Palikir|Palikir|6.92|158.16|mic|Federativní státy Mikronésie|Federated States of Micronesia||
+NR|S||0|Nauru|Nauru|Yaren|Yaren|-0.55|166.92|mic|||
+NZ|S||0|Nový Zéland|New Zealand|Wellington|Wellington|-41.29|174.78|anz||Aotearoa||Wellingtonu
+PW|S||0|Palau|Palau|Ngerulmud|Ngerulmud|7.50|134.62|mic|||
+PG|S||0|Papua-Nová Guinea|Papua New Guinea|Port Moresby|Port Moresby|-9.44|147.18|mel|Papua Nová Guinea|PNG||
+WS|S||0|Samoa|Samoa|Apia|Apia|-13.83|-171.76|pol|||
+SB|S||0|Šalamounovy ostrovy|Solomon Islands|Honiara|Honiara|-9.43|159.95|mel|||
+TO|S||0|Tonga|Tonga|Nukualofa|Nukuʻalofa|-21.14|-175.20|pol|||
+TV|S||0|Tuvalu|Tuvalu|Funafuti|Funafuti|-8.52|179.20|pol|||
+VU|S||0|Vanuatu|Vanuatu|Port Vila|Port Vila|-17.73|168.32|mel|||
+GL|T|DK|0|Grónsko|Greenland|Nuuk|Nuuk|64.18|-51.72|nam||Kalaallit Nunaat|dk-at|Grónska
+FO|T|DK|0|Faerské ostrovy|Faroe Islands|Tórshavn|Tórshavn|62.01|-6.77|neu|Faery|Faroes|dk-at|Faerských ostrovů
+PR|T|US|0|Portoriko|Puerto Rico|San Juan|San Juan|18.47|-66.11|car|Puerto Rico||us-cw|Portorika
+GU|T|US|0|Guam|Guam|Hagåtña|Hagåtña|13.48|144.75|mic|||us-ui|Guamu
+VI|T|US|0|Americké Panenské ostrovy|U.S. Virgin Islands|Charlotte Amalie|Charlotte Amalie|18.34|-64.93|car||United States Virgin Islands|us-ui|Amerických Panenských ostrovů
+AS|T|US|0|Americká Samoa|American Samoa|Pago Pago|Pago Pago|-14.28|-170.70|pol|||us-ui|Americké Samoy
+MP|T|US|0|Severní Mariany|Northern Mariana Islands|Saipan|Saipan|15.21|145.75|mic|Severní Mariánské ostrovy||us-cw|Severních Marian
+NC|T|FR|0|Nová Kaledonie|New Caledonia|Nouméa|Nouméa|-22.27|166.44|mel|||fr-nc|Nové Kaledonie
+PF|T|FR|0|Francouzská Polynésie|French Polynesia|Papeete|Papeete|-17.53|-149.57|pol|||fr-com|Francouzské Polynésie
+WF|T|FR|0|Wallis a Futuna|Wallis and Futuna|Mata-Utu|Mata-Utu|-13.28|-176.17|pol|||fr-com|Wallisu a Futuny
+PM|T|FR|0|Saint-Pierre a Miquelon|Saint Pierre and Miquelon|Saint-Pierre|Saint-Pierre|46.78|-56.18|nam|||fr-com|Saint-Pierre a Miquelonu
+BL|T|FR|0|Svatý Bartoloměj|Saint Barthélemy|Gustavia|Gustavia|17.90|-62.85|car|Saint-Barthélemy|St Barts|fr-com|Svatého Bartoloměje
+MF|T|FR|0|Svatý Martin (francouzská část)|Saint Martin (French part)|Marigot|Marigot|18.07|-63.08|car|Svatý Martin;Saint-Martin|Saint Martin;Saint-Martin|fr-com|Svatého Martina (francouzské části)
+GF|T|FR|1|Francouzská Guyana|French Guiana|Cayenne|Cayenne|4.92|-52.33|sam|Guyane|Guyane|fr-dom|Francouzské Guyany
+GP|T|FR|1|Guadeloupe|Guadeloupe|Basse-Terre|Basse-Terre|16.00|-61.73|car|Guadalupe||fr-dom|Guadeloupu
+MQ|T|FR|1|Martinik|Martinique|Fort-de-France|Fort-de-France|14.62|-61.06|car|Martinique||fr-dom|Martiniku
+RE|T|FR|1|Réunion|Réunion|Saint-Denis|Saint-Denis|-20.88|55.45|eaf|||fr-dom|Réunionu
+YT|T|FR|1|Mayotte|Mayotte|Mamoudzou|Mamoudzou|-12.78|45.23|eaf|||fr-dom|Mayotte
+TF|T|FR|0|Francouzská jižní a antarktická území|French Southern and Antarctic Lands|Port-aux-Français|Port-aux-Français|-49.35|70.22|ant|Kergueleny|Kerguelen Islands;TAAF|fr-taaf|Francouzských jižních a antarktických území
+BM|T|GB|0|Bermudy|Bermuda|Hamilton|Hamilton|32.29|-64.78|nam|Bermudské ostrovy||uk-ot|Bermud
+KY|T|GB|0|Kajmanské ostrovy|Cayman Islands|George Town|George Town|19.29|-81.37|car|Kajmany|Caymans|uk-ot|Kajmanských ostrovů
+VG|T|GB|0|Britské Panenské ostrovy|British Virgin Islands|Road Town|Road Town|18.43|-64.62|car||BVI|uk-ot|Britských Panenských ostrovů
+AI|T|GB|0|Anguilla|Anguilla|The Valley|The Valley|18.22|-63.05|car|||uk-ot|Anguilly
+MS|T|GB|0|Montserrat|Montserrat|Brades|Brades|16.79|-62.21|car|||uk-ot|Montserratu
+TC|T|GB|0|Turks a Caicos|Turks and Caicos Islands|Cockburn Town|Cockburn Town|21.46|-71.14|car|Ostrovy Turks a Caicos|Turks and Caicos|uk-ot|ostrovů Turks a Caicos
+FK|T|GB|0|Falklandy|Falkland Islands|Stanley|Stanley|-51.70|-57.85|sam|Falklandské ostrovy;Malvíny|Malvinas;Falklands|uk-ot-fk|Falkland
+GS|T|GB|0|Jižní Georgie a Jižní Sandwichovy ostrovy|South Georgia and the South Sandwich Islands|King Edward Point|King Edward Point|-54.28|-36.49|ant|Jižní Georgie|South Georgia|uk-ot|Jižní Georgie
+SH|T|GB|0|Svatá Helena, Ascension a Tristan da Cunha|Saint Helena, Ascension and Tristan da Cunha|Jamestown|Jamestown|-15.93|-5.72|waf|Svatá Helena|Saint Helena;St Helena|uk-ot|Svaté Heleny
+PN|T|GB|0|Pitcairnovy ostrovy|Pitcairn Islands|Adamstown|Adamstown|-25.07|-130.10|pol|Pitcairn|Pitcairn|uk-ot|Pitcairnových ostrovů
+IO|T|GB|0|Britské indickooceánské území|British Indian Ocean Territory|Diego Garcia|Diego Garcia|-7.31|72.41|eaf|Čagoské ostrovy;Chagos|Chagos Islands;Chagos Archipelago|uk-ot-io|Britského indickooceánského území
+GI|T|GB|0|Gibraltar|Gibraltar|Gibraltar|Gibraltar|36.14|-5.35|seu|||uk-ot|Gibraltaru
+JE|T|GB|0|Jersey|Jersey|Saint Helier|Saint Helier|49.19|-2.11|weu|||uk-cd|Jersey
+GG|T|GB|0|Guernsey|Guernsey|Saint Peter Port|Saint Peter Port|49.46|-2.54|weu|||uk-cd|Guernsey
+IM|T|GB|0|Man|Isle of Man|Douglas|Douglas|54.15|-4.48|weu|Ostrov Man|Man|uk-cd|ostrova Man
+AW|T|NL|0|Aruba|Aruba|Oranjestad|Oranjestad|12.52|-70.03|car|||nl-cc|Aruby
+CW|T|NL|0|Curaçao|Curaçao|Willemstad|Willemstad|12.11|-68.93|car|Curacao|Curacao|nl-cc|Curaçaa
+SX|T|NL|0|Svatý Martin (nizozemská část)|Sint Maarten|Philipsburg|Philipsburg|18.03|-63.05|car|Sint Maarten|Saint Martin (Dutch part)|nl-cc|Svatého Martina (nizozemské části)
+BQ|T|NL|1|Karibské Nizozemsko|Caribbean Netherlands|Kralendijk|Kralendijk|12.15|-68.27|car|Bonaire;BES ostrovy|Bonaire;Bonaire, Sint Eustatius and Saba;BES islands|nl-sm|Karibského Nizozemska
+CK|T|NZ|0|Cookovy ostrovy|Cook Islands|Avarua|Avarua|-21.21|-159.78|pol|||nz-fa|Cookových ostrovů
+NU|T|NZ|0|Niue|Niue|Alofi|Alofi|-19.06|-169.92|pol|||nz-fa|Niue
+TK|T|NZ|0|Tokelau|Tokelau|Nukunonu|Nukunonu|-9.20|-171.85|pol|||nz-t|Tokelau
+CX|T|AU|0|Vánoční ostrov|Christmas Island|Flying Fish Cove|Flying Fish Cove|-10.42|105.68|anz|||au-et|Vánočního ostrova
+CC|T|AU|0|Kokosové ostrovy|Cocos (Keeling) Islands|West Island|West Island|-12.19|96.83|anz|Keelingovy ostrovy|Cocos Islands;Keeling Islands|au-et|Kokosových ostrovů
+NF|T|AU|0|Norfolk|Norfolk Island|Kingston|Kingston|-29.06|167.96|anz|Norfolkský ostrov||au-et|Norfolku
+HM|T|AU|0|Heardův ostrov a McDonaldovy ostrovy|Heard Island and McDonald Islands|(neobydleno)|(uninhabited)|-53.08|73.50|ant|Heardův ostrov|Heard Island|au-et|Heardova ostrova
+SJ|T|NO|1|Špicberky|Svalbard|Longyearbyen|Longyearbyen|78.22|15.65|neu|Svalbard||no-sv|Špicberků
+AX|T|FI|1|Alandy|Åland Islands|Mariehamn|Mariehamn|60.10|19.94|neu|Ålandy;Alandské ostrovy|Aland;Åland|fi-ar|Aland
+HK|T|CN|1|Hongkong|Hong Kong|Hongkong|Hong Kong|22.28|114.16|eas|Hong Kong||cn-sar|Hongkongu
+MO|T|CN|1|Macao|Macau|Macao|Macau|22.20|113.54|eas|Macau|Macao|cn-sar|Macaa
+IC|T|ES|1|Kanárské ostrovy|Canary Islands|Las Palmas de Gran Canaria|Las Palmas de Gran Canaria|28.12|-15.43|naf|Kanáry|Canaries|es-ac|Kanárských ostrovů
+XCE|T|ES|1|Ceuta|Ceuta|Ceuta|Ceuta|35.89|-5.32|naf|||es-acity|Ceuty
+XML|T|ES|1|Melilla|Melilla|Melilla|Melilla|35.29|-2.94|naf|||es-acity|Melilly
+XAZ|T|PT|1|Azory|Azores|Ponta Delgada|Ponta Delgada|37.74|-25.67|seu|Azorské ostrovy|Açores|pt-ar|Azor
+XMD|T|PT|1|Madeira|Madeira|Funchal|Funchal|32.65|-16.91|seu|||pt-ar|Madeiry
+EH|D|MA|0|Západní Sahara|Western Sahara|Laáyoune|Laayoune|27.15|-13.20|naf|Saharská arabská demokratická republika;SADR|Sahrawi Republic|eh|Západní Sahary

@@ -1,0 +1,10909 @@
+{
+ "meta": {
+  "generated": "2026-12-19",
+  "sources": {
+   "borders": "Natural Earth 1:50m Admin 0 – Countries (public domain), naturalearthdata.com",
+   "gdp": "World Bank WDI, NY.GDP.PCAP.PP.CD (GDP per capita, PPP, current international $)"
+  },
+  "regions": {
+   "naf": {
+    "cs": "Severní Afrika",
+    "en": "Northern Africa",
+    "continent": "africa"
+   },
+   "waf": {
+    "cs": "Západní Afrika",
+    "en": "Western Africa",
+    "continent": "africa"
+   },
+   "maf": {
+    "cs": "Střední Afrika",
+    "en": "Middle Africa",
+    "continent": "africa"
+   },
+   "eaf": {
+    "cs": "Východní Afrika",
+    "en": "Eastern Africa",
+    "continent": "africa"
+   },
+   "saf": {
+    "cs": "Jižní Afrika (region)",
+    "en": "Southern Africa",
+    "continent": "africa"
+   },
+   "nam": {
+    "cs": "Angloamerika",
+    "en": "Northern America",
+    "continent": "namerica"
+   },
+   "cam": {
+    "cs": "Střední Amerika",
+    "en": "Central America",
+    "continent": "namerica"
+   },
+   "car": {
+    "cs": "Karibik",
+    "en": "Caribbean",
+    "continent": "namerica"
+   },
+   "sam": {
+    "cs": "Jižní Amerika",
+    "en": "South America",
+    "continent": "samerica"
+   },
+   "cas": {
+    "cs": "Střední Asie",
+    "en": "Central Asia",
+    "continent": "asia"
+   },
+   "eas": {
+    "cs": "Východní Asie",
+    "en": "Eastern Asia",
+    "continent": "asia"
+   },
+   "sas": {
+    "cs": "Jižní Asie",
+    "en": "Southern Asia",
+    "continent": "asia"
+   },
+   "sea": {
+    "cs": "Jihovýchodní Asie",
+    "en": "South-Eastern Asia",
+    "continent": "asia"
+   },
+   "was": {
+    "cs": "Jihozápadní Asie (Blízký východ)",
+    "en": "Western Asia (Middle East)",
+    "continent": "asia"
+   },
+   "neu": {
+    "cs": "Severní Evropa",
+    "en": "Northern Europe",
+    "continent": "europe"
+   },
+   "weu": {
+    "cs": "Západní Evropa",
+    "en": "Western Europe",
+    "continent": "europe"
+   },
+   "ceu": {
+    "cs": "Střední Evropa",
+    "en": "Central Europe",
+    "continent": "europe"
+   },
+   "seu": {
+    "cs": "Jižní Evropa",
+    "en": "Southern Europe",
+    "continent": "europe"
+   },
+   "see": {
+    "cs": "Jihovýchodní Evropa (Balkán)",
+    "en": "South-Eastern Europe (Balkans)",
+    "continent": "europe"
+   },
+   "eeu": {
+    "cs": "Východní Evropa",
+    "en": "Eastern Europe",
+    "continent": "europe"
+   },
+   "anz": {
+    "cs": "Austrálie a Nový Zéland",
+    "en": "Australia and New Zealand",
+    "continent": "oceania"
+   },
+   "mel": {
+    "cs": "Melanésie",
+    "en": "Melanesia",
+    "continent": "oceania"
+   },
+   "mic": {
+    "cs": "Mikronésie",
+    "en": "Micronesia",
+    "continent": "oceania"
+   },
+   "pol": {
+    "cs": "Polynésie",
+    "en": "Polynesia",
+    "continent": "oceania"
+   },
+   "ant": {
+    "cs": "Subantarktické ostrovy",
+    "en": "Sub-Antarctic islands",
+    "continent": "antarctica"
+   }
+  },
+  "continents": {
+   "africa": {
+    "cs": "Afrika",
+    "en": "Africa"
+   },
+   "namerica": {
+    "cs": "Severní Amerika",
+    "en": "North America"
+   },
+   "samerica": {
+    "cs": "Jižní Amerika",
+    "en": "South America"
+   },
+   "asia": {
+    "cs": "Asie",
+    "en": "Asia"
+   },
+   "europe": {
+    "cs": "Evropa",
+    "en": "Europe"
+   },
+   "oceania": {
+    "cs": "Austrálie a Oceánie",
+    "en": "Oceania"
+   },
+   "antarctica": {
+    "cs": "Antarktida",
+    "en": "Antarctica"
+   }
+  },
+  "statuses": {
+   "dk-at": {
+    "cs": "autonomní území Dánského království",
+    "en": "autonomous territory of the Kingdom of Denmark"
+   },
+   "us-ui": {
+    "cs": "nezačleněné území USA",
+    "en": "unincorporated territory of the United States"
+   },
+   "us-cw": {
+    "cs": "nezačleněné území USA se statusem společenství (commonwealth)",
+    "en": "unincorporated U.S. territory (commonwealth)"
+   },
+   "fr-dom": {
+    "cs": "zámořský departement a region Francie",
+    "en": "overseas department and region of France"
+   },
+   "fr-com": {
+    "cs": "zámořské společenství Francie",
+    "en": "overseas collectivity of France"
+   },
+   "fr-nc": {
+    "cs": "zvláštní společenství Francie (sui generis)",
+    "en": "sui generis collectivity of France"
+   },
+   "fr-taaf": {
+    "cs": "zámořské území Francie",
+    "en": "overseas territory of France"
+   },
+   "uk-ot": {
+    "cs": "britské zámořské území",
+    "en": "British Overseas Territory"
+   },
+   "uk-ot-fk": {
+    "cs": "britské zámořské území; nárokuje ho Argentina",
+    "en": "British Overseas Territory; claimed by Argentina"
+   },
+   "uk-ot-io": {
+    "cs": "britské zámořské území; dohoda z r. 2025 o předání suverenity Mauriciu",
+    "en": "British Overseas Territory; 2025 agreement to transfer sovereignty to Mauritius"
+   },
+   "uk-cd": {
+    "cs": "korunní závislé území britské koruny (není součástí Spojeného království)",
+    "en": "Crown Dependency (not part of the United Kingdom)"
+   },
+   "nl-cc": {
+    "cs": "konstituční země Nizozemského království",
+    "en": "constituent country of the Kingdom of the Netherlands"
+   },
+   "nl-sm": {
+    "cs": "zvláštní obce Nizozemska (Bonaire, Sint Eustatius, Saba)",
+    "en": "special municipalities of the Netherlands (Bonaire, Sint Eustatius, Saba)"
+   },
+   "nz-fa": {
+    "cs": "stát ve volném přidružení k Novému Zélandu",
+    "en": "self-governing state in free association with New Zealand"
+   },
+   "nz-t": {
+    "cs": "závislé území Nového Zélandu",
+    "en": "dependent territory of New Zealand"
+   },
+   "au-et": {
+    "cs": "vnější území Austrálie",
+    "en": "external territory of Australia"
+   },
+   "no-sv": {
+    "cs": "součást Norska se zvláštním režimem (Špicberská smlouva)",
+    "en": "part of Norway under a special regime (Svalbard Treaty)"
+   },
+   "fi-ar": {
+    "cs": "autonomní oblast Finska",
+    "en": "autonomous region of Finland"
+   },
+   "cn-sar": {
+    "cs": "zvláštní administrativní oblast Číny",
+    "en": "Special Administrative Region of China"
+   },
+   "es-ac": {
+    "cs": "autonomní společenství Španělska",
+    "en": "autonomous community of Spain"
+   },
+   "es-acity": {
+    "cs": "autonomní město Španělska v severní Africe",
+    "en": "Spanish autonomous city in North Africa"
+   },
+   "pt-ar": {
+    "cs": "autonomní oblast Portugalska",
+    "en": "autonomous region of Portugal"
+   },
+   "eh": {
+    "cs": "sporné nesamosprávné území – většinu spravuje Maroko, nárokuje ho Saharská arabská demokratická republika",
+    "en": "disputed non-self-governing territory – mostly administered by Morocco, claimed by the Sahrawi Republic"
+   },
+   "partial": {
+    "cs": "částečně uznaný stát",
+    "en": "partially recognised state"
+   }
+  },
+  "groups": {
+   "EU": {
+    "cs": "EU",
+    "en": "EU",
+    "src": "europa.eu",
+    "year": 2025
+   },
+   "EURO": {
+    "cs": "eurozóna",
+    "en": "euro area",
+    "src": "ECB",
+    "year": 2026
+   },
+   "EUOR": {
+    "cs": "nejvzdálenější region EU",
+    "en": "EU outermost region",
+    "src": "europa.eu",
+    "year": 2025
+   },
+   "OCT": {
+    "cs": "zámořské země a území přidružené k EU",
+    "en": "EU overseas country or territory (OCT)",
+    "src": "europa.eu",
+    "year": 2025
+   },
+   "EFTA": {
+    "cs": "EFTA",
+    "en": "EFTA",
+    "src": "efta.int",
+    "year": 2025
+   },
+   "OECD": {
+    "cs": "OECD",
+    "en": "OECD",
+    "src": "oecd.org",
+    "year": 2025
+   },
+   "G7": {
+    "cs": "G7",
+    "en": "G7",
+    "src": "oficiální web organizace",
+    "year": 2025
+   },
+   "G20": {
+    "cs": "G20",
+    "en": "G20",
+    "src": "g20.org",
+    "year": 2025
+   },
+   "BRICS": {
+    "cs": "BRICS",
+    "en": "BRICS",
+    "src": "oficiální web organizace",
+    "year": 2025
+   },
+   "OPEC": {
+    "cs": "OPEC",
+    "en": "OPEC",
+    "src": "opec.org",
+    "year": 2025
+   },
+   "GCC": {
+    "cs": "Rada pro spolupráci v Zálivu (GCC)",
+    "en": "Gulf Cooperation Council (GCC)",
+    "src": "gcc-sg.org",
+    "year": 2025
+   },
+   "ASEAN": {
+    "cs": "ASEAN",
+    "en": "ASEAN",
+    "src": "asean.org",
+    "year": 2025
+   },
+   "RCEP": {
+    "cs": "RCEP",
+    "en": "RCEP",
+    "src": "oficiální web organizace",
+    "year": 2025
+   },
+   "CPTPP": {
+    "cs": "CPTPP",
+    "en": "CPTPP",
+    "src": "oficiální web organizace",
+    "year": 2025
+   },
+   "APEC": {
+    "cs": "APEC",
+    "en": "APEC",
+    "src": "apec.org",
+    "year": 2025
+   },
+   "USMCA": {
+    "cs": "USMCA",
+    "en": "USMCA",
+    "src": "oficiální web organizace",
+    "year": 2025
+   },
+   "MERCOSUR": {
+    "cs": "Mercosur",
+    "en": "Mercosur",
+    "src": "mercosur.int",
+    "year": 2025
+   },
+   "CAN": {
+    "cs": "Andské společenství",
+    "en": "Andean Community",
+    "src": "comunidadandina.org",
+    "year": 2025
+   },
+   "PACIFIC": {
+    "cs": "Tichomořská aliance",
+    "en": "Pacific Alliance",
+    "src": "oficiální web organizace",
+    "year": 2025
+   },
+   "CARICOM": {
+    "cs": "CARICOM",
+    "en": "CARICOM",
+    "src": "caricom.org",
+    "year": 2025
+   },
+   "EAEU": {
+    "cs": "Euroasijská hospodářská unie",
+    "en": "Eurasian Economic Union",
+    "src": "eaeunion.org",
+    "year": 2025
+   },
+   "ECOWAS": {
+    "cs": "ECOWAS",
+    "en": "ECOWAS",
+    "src": "ecowas.int",
+    "year": 2025
+   },
+   "AES": {
+    "cs": "Aliance sahelských států",
+    "en": "Alliance of Sahel States",
+    "src": "oficiální web organizace",
+    "year": 2025
+   },
+   "UEMOA": {
+    "cs": "UEMOA (frank CFA)",
+    "en": "WAEMU (CFA franc)",
+    "src": "uemoa.int",
+    "year": 2025
+   },
+   "CEMAC": {
+    "cs": "CEMAC (frank CFA)",
+    "en": "CEMAC (CFA franc)",
+    "src": "cemac.int",
+    "year": 2025
+   },
+   "SADC": {
+    "cs": "SADC",
+    "en": "SADC",
+    "src": "sadc.int",
+    "year": 2025
+   },
+   "SACU": {
+    "cs": "Jihoafrická celní unie (SACU)",
+    "en": "Southern African Customs Union (SACU)",
+    "src": "sacu.int",
+    "year": 2025
+   },
+   "EAC": {
+    "cs": "Východoafrické společenství (EAC)",
+    "en": "East African Community (EAC)",
+    "src": "eac.int",
+    "year": 2025
+   }
+  }
+ },
+ "countries": [
+  {
+   "code": "AL",
+   "type": "S",
+   "name": {
+    "cs": "Albánie",
+    "en": "Albania"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Tirana",
+    "en": "Tirana",
+    "lat": 41.33,
+    "lon": 19.82
+   },
+   "region": "see",
+   "continent": "europe",
+   "neighbors": [
+    "GR",
+    "ME",
+    "MK",
+    "XK"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 28194,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "AD",
+   "type": "S",
+   "name": {
+    "cs": "Andorra",
+    "en": "Andorra"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Andorra la Vella",
+    "en": "Andorra la Vella",
+    "lat": 42.51,
+    "lon": 1.52
+   },
+   "region": "seu",
+   "continent": "europe",
+   "neighbors": [
+    "ES",
+    "FR"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": {
+    "value": 79567,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "AT",
+   "type": "S",
+   "name": {
+    "cs": "Rakousko",
+    "en": "Austria"
+   },
+   "aliases": {
+    "cs": [],
+    "en": [
+     "Österreich"
+    ]
+   },
+   "capital": {
+    "cs": "Vídeň",
+    "en": "Vienna",
+    "lat": 48.21,
+    "lon": 16.37
+   },
+   "region": "ceu",
+   "continent": "europe",
+   "neighbors": [
+    "CH",
+    "CZ",
+    "DE",
+    "HU",
+    "IT",
+    "LI",
+    "SI",
+    "SK"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "EURO",
+    "OECD"
+   ],
+   "gdp": {
+    "value": 77597,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "BY",
+   "type": "S",
+   "name": {
+    "cs": "Bělorusko",
+    "en": "Belarus"
+   },
+   "aliases": {
+    "cs": [
+     "Bělorus"
+    ],
+    "en": [
+     "Byelorussia"
+    ]
+   },
+   "capital": {
+    "cs": "Minsk",
+    "en": "Minsk",
+    "lat": 53.9,
+    "lon": 27.57
+   },
+   "region": "eeu",
+   "continent": "europe",
+   "neighbors": [
+    "LT",
+    "LV",
+    "PL",
+    "RU",
+    "UA"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EAEU"
+   ],
+   "gdp": {
+    "value": 34729,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "BE",
+   "type": "S",
+   "name": {
+    "cs": "Belgie",
+    "en": "Belgium"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Brusel",
+    "en": "Brussels",
+    "lat": 50.85,
+    "lon": 4.35
+   },
+   "region": "weu",
+   "continent": "europe",
+   "neighbors": [
+    "DE",
+    "FR",
+    "LU",
+    "NL"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "EURO",
+    "OECD"
+   ],
+   "gdp": {
+    "value": 74816,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "BA",
+   "type": "S",
+   "name": {
+    "cs": "Bosna a Hercegovina",
+    "en": "Bosnia and Herzegovina"
+   },
+   "aliases": {
+    "cs": [
+     "Bosna",
+     "BaH"
+    ],
+    "en": [
+     "Bosnia",
+     "BiH"
+    ]
+   },
+   "capital": {
+    "cs": "Sarajevo",
+    "en": "Sarajevo",
+    "lat": 43.86,
+    "lon": 18.41
+   },
+   "region": "see",
+   "continent": "europe",
+   "neighbors": [
+    "HR",
+    "ME",
+    "RS"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 26554,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "BG",
+   "type": "S",
+   "name": {
+    "cs": "Bulharsko",
+    "en": "Bulgaria"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Sofie",
+    "en": "Sofia",
+    "lat": 42.7,
+    "lon": 23.32
+   },
+   "region": "see",
+   "continent": "europe",
+   "neighbors": [
+    "GR",
+    "MK",
+    "RO",
+    "RS",
+    "TR"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "EURO"
+   ],
+   "gdp": {
+    "value": 44675,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "HR",
+   "type": "S",
+   "name": {
+    "cs": "Chorvatsko",
+    "en": "Croatia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Záhřeb",
+    "en": "Zagreb",
+    "lat": 45.81,
+    "lon": 15.98
+   },
+   "region": "see",
+   "continent": "europe",
+   "neighbors": [
+    "BA",
+    "HU",
+    "ME",
+    "RS",
+    "SI"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "EURO"
+   ],
+   "gdp": {
+    "value": 51538,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "CY",
+   "type": "S",
+   "name": {
+    "cs": "Kypr",
+    "en": "Cyprus"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Nikósie",
+    "en": "Nicosia",
+    "lat": 35.17,
+    "lon": 33.36
+   },
+   "region": "seu",
+   "continent": "europe",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "EURO"
+   ],
+   "gdp": {
+    "value": 67815,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "CZ",
+   "type": "S",
+   "name": {
+    "cs": "Česko",
+    "en": "Czechia"
+   },
+   "aliases": {
+    "cs": [
+     "Česká republika",
+     "ČR"
+    ],
+    "en": [
+     "Czech Republic"
+    ]
+   },
+   "capital": {
+    "cs": "Praha",
+    "en": "Prague",
+    "lat": 50.08,
+    "lon": 14.44
+   },
+   "region": "ceu",
+   "continent": "europe",
+   "neighbors": [
+    "AT",
+    "DE",
+    "PL",
+    "SK"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "OECD"
+   ],
+   "gdp": {
+    "value": 60344,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: automobily, autodíly, počítače",
+     "en": "Main exports: cars, vehicle parts, computers",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "DK",
+   "type": "S",
+   "name": {
+    "cs": "Dánsko",
+    "en": "Denmark"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Kodaň",
+    "en": "Copenhagen",
+    "lat": 55.68,
+    "lon": 12.57
+   },
+   "gen": "Kodaně",
+   "region": "neu",
+   "continent": "europe",
+   "neighbors": [
+    "DE"
+   ],
+   "dependents": [
+    "GL",
+    "FO"
+   ],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "OECD"
+   ],
+   "gdp": {
+    "value": 84733,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "EE",
+   "type": "S",
+   "name": {
+    "cs": "Estonsko",
+    "en": "Estonia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Tallinn",
+    "en": "Tallinn",
+    "lat": 59.44,
+    "lon": 24.75
+   },
+   "region": "neu",
+   "continent": "europe",
+   "neighbors": [
+    "LV",
+    "RU"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "EURO",
+    "OECD"
+   ],
+   "gdp": {
+    "value": 52466,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "FI",
+   "type": "S",
+   "name": {
+    "cs": "Finsko",
+    "en": "Finland"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Helsinky",
+    "en": "Helsinki",
+    "lat": 60.17,
+    "lon": 24.94
+   },
+   "gen": "Helsinek",
+   "region": "neu",
+   "continent": "europe",
+   "neighbors": [
+    "NO",
+    "RU",
+    "SE"
+   ],
+   "dependents": [
+    "AX"
+   ],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "EURO",
+    "OECD"
+   ],
+   "gdp": {
+    "value": 66193,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "FR",
+   "type": "S",
+   "name": {
+    "cs": "Francie",
+    "en": "France"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Paříž",
+    "en": "Paris",
+    "lat": 48.86,
+    "lon": 2.35
+   },
+   "gen": "Paříže",
+   "region": "weu",
+   "continent": "europe",
+   "neighbors": [
+    "AD",
+    "BE",
+    "CH",
+    "DE",
+    "ES",
+    "IT",
+    "LU",
+    "MC"
+   ],
+   "dependents": [
+    "NC",
+    "PF",
+    "WF",
+    "PM",
+    "BL",
+    "MF",
+    "GF",
+    "GP",
+    "MQ",
+    "RE",
+    "YT",
+    "TF"
+   ],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "EURO",
+    "OECD",
+    "G7",
+    "G20"
+   ],
+   "gdp": {
+    "value": 63974,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "Nejnavštěvovanější země světa",
+     "en": "World's most visited country",
+     "src": "UN Tourism",
+     "year": 2023
+    },
+    {
+     "kind": "rank",
+     "cs": "1. vývozce vína (podle hodnoty)",
+     "en": "World's No. 1 wine exporter (by value)",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "DE",
+   "type": "S",
+   "name": {
+    "cs": "Německo",
+    "en": "Germany"
+   },
+   "aliases": {
+    "cs": [
+     "Spolková republika Německo",
+     "SRN"
+    ],
+    "en": [
+     "Deutschland"
+    ]
+   },
+   "capital": {
+    "cs": "Berlín",
+    "en": "Berlin",
+    "lat": 52.52,
+    "lon": 13.4
+   },
+   "region": "ceu",
+   "continent": "europe",
+   "neighbors": [
+    "AT",
+    "BE",
+    "CH",
+    "CZ",
+    "DK",
+    "FR",
+    "LU",
+    "NL",
+    "PL"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "EURO",
+    "OECD",
+    "G7",
+    "G20"
+   ],
+   "gdp": {
+    "value": 76387,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "1. vývozce automobilů (podle hodnoty)",
+     "en": "World's No. 1 car exporter (by value)",
+     "src": "OEC",
+     "year": 2022
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: automobily, léčiva, autodíly",
+     "en": "Main exports: cars, pharmaceuticals, vehicle parts",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "GR",
+   "type": "S",
+   "name": {
+    "cs": "Řecko",
+    "en": "Greece"
+   },
+   "aliases": {
+    "cs": [],
+    "en": [
+     "Hellas"
+    ]
+   },
+   "capital": {
+    "cs": "Athény",
+    "en": "Athens",
+    "lat": 37.98,
+    "lon": 23.73
+   },
+   "region": "seu",
+   "continent": "europe",
+   "neighbors": [
+    "AL",
+    "BG",
+    "MK",
+    "TR"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "EURO",
+    "OECD"
+   ],
+   "gdp": {
+    "value": 45458,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "HU",
+   "type": "S",
+   "name": {
+    "cs": "Maďarsko",
+    "en": "Hungary"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Budapešť",
+    "en": "Budapest",
+    "lat": 47.5,
+    "lon": 19.04
+   },
+   "region": "ceu",
+   "continent": "europe",
+   "neighbors": [
+    "AT",
+    "HR",
+    "RO",
+    "RS",
+    "SI",
+    "SK",
+    "UA"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "OECD"
+   ],
+   "gdp": {
+    "value": 49839,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "IS",
+   "type": "S",
+   "name": {
+    "cs": "Island",
+    "en": "Iceland"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Reykjavík",
+    "en": "Reykjavík",
+    "lat": 64.15,
+    "lon": -21.94
+   },
+   "region": "neu",
+   "continent": "europe",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EFTA",
+    "OECD"
+   ],
+   "gdp": {
+    "value": 83299,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ryby, hliník",
+     "en": "Main exports: fish, aluminium",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "IE",
+   "type": "S",
+   "name": {
+    "cs": "Irsko",
+    "en": "Ireland"
+   },
+   "aliases": {
+    "cs": [],
+    "en": [
+     "Eire"
+    ]
+   },
+   "capital": {
+    "cs": "Dublin",
+    "en": "Dublin",
+    "lat": 53.35,
+    "lon": -6.26
+   },
+   "region": "weu",
+   "continent": "europe",
+   "neighbors": [
+    "GB"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "EURO",
+    "OECD"
+   ],
+   "gdp": {
+    "value": 146528,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: léčiva a farmaceutické látky",
+     "en": "Main exports: pharmaceuticals",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "IT",
+   "type": "S",
+   "name": {
+    "cs": "Itálie",
+    "en": "Italy"
+   },
+   "aliases": {
+    "cs": [],
+    "en": [
+     "Italia"
+    ]
+   },
+   "capital": {
+    "cs": "Řím",
+    "en": "Rome",
+    "lat": 41.9,
+    "lon": 12.5
+   },
+   "region": "seu",
+   "continent": "europe",
+   "neighbors": [
+    "AT",
+    "CH",
+    "FR",
+    "SI",
+    "SM",
+    "VA"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "EURO",
+    "OECD",
+    "G7",
+    "G20"
+   ],
+   "gdp": {
+    "value": 62967,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "XK",
+   "type": "P",
+   "name": {
+    "cs": "Kosovo",
+    "en": "Kosovo"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Priština",
+    "en": "Pristina",
+    "lat": 42.66,
+    "lon": 21.17
+   },
+   "region": "see",
+   "continent": "europe",
+   "status": "partial",
+   "neighbors": [
+    "AL",
+    "ME",
+    "MK",
+    "RS"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 19212,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "LV",
+   "type": "S",
+   "name": {
+    "cs": "Lotyšsko",
+    "en": "Latvia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Riga",
+    "en": "Riga",
+    "lat": 56.95,
+    "lon": 24.11
+   },
+   "region": "neu",
+   "continent": "europe",
+   "neighbors": [
+    "BY",
+    "EE",
+    "LT",
+    "RU"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "EURO",
+    "OECD"
+   ],
+   "gdp": {
+    "value": 46682,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "LI",
+   "type": "S",
+   "name": {
+    "cs": "Lichtenštejnsko",
+    "en": "Liechtenstein"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Vaduz",
+    "en": "Vaduz",
+    "lat": 47.14,
+    "lon": 9.52
+   },
+   "region": "ceu",
+   "continent": "europe",
+   "neighbors": [
+    "AT",
+    "CH"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "EFTA"
+   ],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "LT",
+   "type": "S",
+   "name": {
+    "cs": "Litva",
+    "en": "Lithuania"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Vilnius",
+    "en": "Vilnius",
+    "lat": 54.69,
+    "lon": 25.28
+   },
+   "region": "neu",
+   "continent": "europe",
+   "neighbors": [
+    "BY",
+    "LV",
+    "PL",
+    "RU"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "EURO",
+    "OECD"
+   ],
+   "gdp": {
+    "value": 57407,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "LU",
+   "type": "S",
+   "name": {
+    "cs": "Lucembursko",
+    "en": "Luxembourg"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Lucemburk",
+    "en": "Luxembourg",
+    "lat": 49.61,
+    "lon": 6.13
+   },
+   "region": "weu",
+   "continent": "europe",
+   "neighbors": [
+    "BE",
+    "DE",
+    "FR"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "EURO",
+    "OECD"
+   ],
+   "gdp": {
+    "value": 156657,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "MT",
+   "type": "S",
+   "name": {
+    "cs": "Malta",
+    "en": "Malta"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Valletta",
+    "en": "Valletta",
+    "lat": 35.9,
+    "lon": 14.51
+   },
+   "region": "seu",
+   "continent": "europe",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "EU",
+    "EURO"
+   ],
+   "gdp": {
+    "value": 72347,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "MD",
+   "type": "S",
+   "name": {
+    "cs": "Moldavsko",
+    "en": "Moldova"
+   },
+   "aliases": {
+    "cs": [
+     "Moldávie",
+     "Moldova"
+    ],
+    "en": [
+     "Moldavia"
+    ]
+   },
+   "capital": {
+    "cs": "Kišiněv",
+    "en": "Chișinău",
+    "lat": 47.01,
+    "lon": 28.86
+   },
+   "region": "eeu",
+   "continent": "europe",
+   "neighbors": [
+    "RO",
+    "UA"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 19856,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "MC",
+   "type": "S",
+   "name": {
+    "cs": "Monako",
+    "en": "Monaco"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Monako",
+    "en": "Monaco",
+    "lat": 43.73,
+    "lon": 7.42
+   },
+   "region": "weu",
+   "continent": "europe",
+   "neighbors": [
+    "FR"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "ME",
+   "type": "S",
+   "name": {
+    "cs": "Černá Hora",
+    "en": "Montenegro"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Podgorica",
+    "en": "Podgorica",
+    "lat": 42.44,
+    "lon": 19.26
+   },
+   "region": "see",
+   "continent": "europe",
+   "neighbors": [
+    "AL",
+    "BA",
+    "HR",
+    "RS",
+    "XK"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 35850,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "NL",
+   "type": "S",
+   "name": {
+    "cs": "Nizozemsko",
+    "en": "Netherlands"
+   },
+   "aliases": {
+    "cs": [
+     "Holandsko"
+    ],
+    "en": [
+     "Holland",
+     "The Netherlands"
+    ]
+   },
+   "capital": {
+    "cs": "Amsterdam",
+    "en": "Amsterdam",
+    "lat": 52.37,
+    "lon": 4.9
+   },
+   "gen": "Amsterdamu",
+   "region": "weu",
+   "continent": "europe",
+   "neighbors": [
+    "BE",
+    "DE"
+   ],
+   "dependents": [
+    "AW",
+    "CW",
+    "SX",
+    "BQ"
+   ],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "EURO",
+    "OECD"
+   ],
+   "gdp": {
+    "value": 86665,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "info",
+     "cs": "Rotterdam – největší přístav Evropy",
+     "en": "Rotterdam – Europe's largest port",
+     "src": "Port of Rotterdam",
+     "year": 2023
+    }
+   ]
+  },
+  {
+   "code": "MK",
+   "type": "S",
+   "name": {
+    "cs": "Severní Makedonie",
+    "en": "North Macedonia"
+   },
+   "aliases": {
+    "cs": [
+     "Makedonie"
+    ],
+    "en": [
+     "Macedonia"
+    ]
+   },
+   "capital": {
+    "cs": "Skopje",
+    "en": "Skopje",
+    "lat": 42,
+    "lon": 21.43
+   },
+   "region": "see",
+   "continent": "europe",
+   "neighbors": [
+    "AL",
+    "BG",
+    "GR",
+    "RS",
+    "XK"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 29683,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "NO",
+   "type": "S",
+   "name": {
+    "cs": "Norsko",
+    "en": "Norway"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Oslo",
+    "en": "Oslo",
+    "lat": 59.91,
+    "lon": 10.75
+   },
+   "gen": "Osla",
+   "region": "neu",
+   "continent": "europe",
+   "neighbors": [
+    "FI",
+    "RU",
+    "SE"
+   ],
+   "dependents": [
+    "SJ"
+   ],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EFTA",
+    "OECD"
+   ],
+   "gdp": {
+    "value": 104044,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "1. vývozce lososa na světě",
+     "en": "World's No. 1 salmon exporter",
+     "src": "OEC",
+     "year": 2022
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: zemní plyn, ropa, ryby",
+     "en": "Main exports: natural gas, crude petroleum, fish",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "PL",
+   "type": "S",
+   "name": {
+    "cs": "Polsko",
+    "en": "Poland"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Varšava",
+    "en": "Warsaw",
+    "lat": 52.23,
+    "lon": 21.01
+   },
+   "region": "ceu",
+   "continent": "europe",
+   "neighbors": [
+    "BY",
+    "CZ",
+    "DE",
+    "LT",
+    "RU",
+    "SK",
+    "UA"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "OECD"
+   ],
+   "gdp": {
+    "value": 54591,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "PT",
+   "type": "S",
+   "name": {
+    "cs": "Portugalsko",
+    "en": "Portugal"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Lisabon",
+    "en": "Lisbon",
+    "lat": 38.72,
+    "lon": -9.14
+   },
+   "gen": "Lisabonu",
+   "region": "seu",
+   "continent": "europe",
+   "neighbors": [
+    "ES"
+   ],
+   "dependents": [
+    "XAZ",
+    "XMD"
+   ],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "EURO",
+    "OECD"
+   ],
+   "gdp": {
+    "value": 50637,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "RO",
+   "type": "S",
+   "name": {
+    "cs": "Rumunsko",
+    "en": "Romania"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Bukurešť",
+    "en": "Bucharest",
+    "lat": 44.43,
+    "lon": 26.1
+   },
+   "region": "see",
+   "continent": "europe",
+   "neighbors": [
+    "BG",
+    "HU",
+    "MD",
+    "RS",
+    "UA"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU"
+   ],
+   "gdp": {
+    "value": 51195,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "RU",
+   "type": "S",
+   "name": {
+    "cs": "Rusko",
+    "en": "Russia"
+   },
+   "aliases": {
+    "cs": [
+     "Ruská federace"
+    ],
+    "en": [
+     "Russian Federation"
+    ]
+   },
+   "capital": {
+    "cs": "Moskva",
+    "en": "Moscow",
+    "lat": 55.76,
+    "lon": 37.62
+   },
+   "region": "eeu",
+   "continent": "europe",
+   "neighbors": [
+    "AZ",
+    "BY",
+    "CN",
+    "EE",
+    "FI",
+    "GE",
+    "KP",
+    "KZ",
+    "LT",
+    "LV",
+    "MN",
+    "NO",
+    "PL",
+    "UA"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "G20",
+    "BRICS",
+    "APEC",
+    "EAEU"
+   ],
+   "gdp": {
+    "value": 49568,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "1. vývozce pšenice na světě",
+     "en": "World's No. 1 wheat exporter",
+     "src": "FAO",
+     "year": 2022
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ropa, ropné produkty, zemní plyn",
+     "en": "Main exports: crude petroleum, refined petroleum, natural gas",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "SM",
+   "type": "S",
+   "name": {
+    "cs": "San Marino",
+    "en": "San Marino"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "San Marino",
+    "en": "San Marino",
+    "lat": 43.94,
+    "lon": 12.45
+   },
+   "region": "seu",
+   "continent": "europe",
+   "neighbors": [
+    "IT"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": {
+    "value": 78810,
+    "year": 2023,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "RS",
+   "type": "S",
+   "name": {
+    "cs": "Srbsko",
+    "en": "Serbia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Bělehrad",
+    "en": "Belgrade",
+    "lat": 44.79,
+    "lon": 20.45
+   },
+   "region": "see",
+   "continent": "europe",
+   "neighbors": [
+    "BA",
+    "BG",
+    "HR",
+    "HU",
+    "ME",
+    "MK",
+    "RO",
+    "XK"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 34447,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "SK",
+   "type": "S",
+   "name": {
+    "cs": "Slovensko",
+    "en": "Slovakia"
+   },
+   "aliases": {
+    "cs": [
+     "Slovenská republika"
+    ],
+    "en": [
+     "Slovak Republic"
+    ]
+   },
+   "capital": {
+    "cs": "Bratislava",
+    "en": "Bratislava",
+    "lat": 48.15,
+    "lon": 17.11
+   },
+   "region": "ceu",
+   "continent": "europe",
+   "neighbors": [
+    "AT",
+    "CZ",
+    "HU",
+    "PL",
+    "UA"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "EURO",
+    "OECD"
+   ],
+   "gdp": {
+    "value": 49303,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "Nejvíce vyrobených aut na obyvatele na světě",
+     "en": "Most cars produced per capita in the world",
+     "src": "OICA",
+     "year": 2023
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: automobily, autodíly",
+     "en": "Main exports: cars, vehicle parts",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "SI",
+   "type": "S",
+   "name": {
+    "cs": "Slovinsko",
+    "en": "Slovenia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Lublaň",
+    "en": "Ljubljana",
+    "lat": 46.06,
+    "lon": 14.51
+   },
+   "region": "ceu",
+   "continent": "europe",
+   "neighbors": [
+    "AT",
+    "HR",
+    "HU",
+    "IT"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "EURO",
+    "OECD"
+   ],
+   "gdp": {
+    "value": 59764,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "ES",
+   "type": "S",
+   "name": {
+    "cs": "Španělsko",
+    "en": "Spain"
+   },
+   "aliases": {
+    "cs": [],
+    "en": [
+     "España"
+    ]
+   },
+   "capital": {
+    "cs": "Madrid",
+    "en": "Madrid",
+    "lat": 40.42,
+    "lon": -3.7
+   },
+   "gen": "Madridu",
+   "region": "seu",
+   "continent": "europe",
+   "neighbors": [
+    "AD",
+    "FR",
+    "PT"
+   ],
+   "dependents": [
+    "IC",
+    "XCE",
+    "XML"
+   ],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "EURO",
+    "OECD"
+   ],
+   "gdp": {
+    "value": 59964,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "1. producent olivového oleje na světě",
+     "en": "World's No. 1 olive oil producer",
+     "src": "FAO",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "SE",
+   "type": "S",
+   "name": {
+    "cs": "Švédsko",
+    "en": "Sweden"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Stockholm",
+    "en": "Stockholm",
+    "lat": 59.33,
+    "lon": 18.07
+   },
+   "region": "neu",
+   "continent": "europe",
+   "neighbors": [
+    "FI",
+    "NO"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EU",
+    "OECD"
+   ],
+   "gdp": {
+    "value": 73347,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "CH",
+   "type": "S",
+   "name": {
+    "cs": "Švýcarsko",
+    "en": "Switzerland"
+   },
+   "aliases": {
+    "cs": [],
+    "en": [
+     "Swiss Confederation"
+    ]
+   },
+   "capital": {
+    "cs": "Bern",
+    "en": "Bern",
+    "lat": 46.95,
+    "lon": 7.45
+   },
+   "region": "ceu",
+   "continent": "europe",
+   "neighbors": [
+    "AT",
+    "DE",
+    "FR",
+    "IT",
+    "LI"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EFTA",
+    "OECD"
+   ],
+   "gdp": {
+    "value": 102567,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: zlato, léčiva",
+     "en": "Main exports: gold, pharmaceuticals",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "UA",
+   "type": "S",
+   "name": {
+    "cs": "Ukrajina",
+    "en": "Ukraine"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Kyjev",
+    "en": "Kyiv",
+    "lat": 50.45,
+    "lon": 30.52
+   },
+   "region": "eeu",
+   "continent": "europe",
+   "neighbors": [
+    "BY",
+    "HU",
+    "MD",
+    "PL",
+    "RO",
+    "RU",
+    "SK"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 18905,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "1. vývozce slunečnicového oleje",
+     "en": "World's No. 1 sunflower oil exporter",
+     "src": "OEC",
+     "year": 2021
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: kukuřice, slunečnicový olej, pšenice",
+     "en": "Main exports: corn, sunflower oil, wheat",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "GB",
+   "type": "S",
+   "name": {
+    "cs": "Spojené království",
+    "en": "United Kingdom"
+   },
+   "aliases": {
+    "cs": [
+     "Velká Británie",
+     "Británie",
+     "UK"
+    ],
+    "en": [
+     "UK",
+     "Great Britain",
+     "Britain"
+    ]
+   },
+   "capital": {
+    "cs": "Londýn",
+    "en": "London",
+    "lat": 51.51,
+    "lon": -0.13
+   },
+   "gen": "Londýna",
+   "region": "weu",
+   "continent": "europe",
+   "neighbors": [
+    "IE"
+   ],
+   "dependents": [
+    "BM",
+    "KY",
+    "VG",
+    "AI",
+    "MS",
+    "TC",
+    "FK",
+    "GS",
+    "SH",
+    "PN",
+    "IO",
+    "GI",
+    "JE",
+    "GG",
+    "IM"
+   ],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OECD",
+    "G7",
+    "G20",
+    "CPTPP"
+   ],
+   "gdp": {
+    "value": 64693,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "VA",
+   "type": "S",
+   "name": {
+    "cs": "Vatikán",
+    "en": "Vatican City"
+   },
+   "aliases": {
+    "cs": [
+     "Svatý stolec",
+     "Městský stát Vatikán"
+    ],
+    "en": [
+     "Holy See",
+     "Vatican"
+    ]
+   },
+   "capital": {
+    "cs": "Vatikán",
+    "en": "Vatican City",
+    "lat": 41.9,
+    "lon": 12.45
+   },
+   "region": "seu",
+   "continent": "europe",
+   "neighbors": [
+    "IT"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "AF",
+   "type": "S",
+   "name": {
+    "cs": "Afghánistán",
+    "en": "Afghanistan"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Kábul",
+    "en": "Kabul",
+    "lat": 34.53,
+    "lon": 69.17
+   },
+   "region": "sas",
+   "continent": "asia",
+   "neighbors": [
+    "CN",
+    "IR",
+    "PK",
+    "TJ",
+    "TM",
+    "UZ"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 2236,
+    "year": 2024,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "AM",
+   "type": "S",
+   "name": {
+    "cs": "Arménie",
+    "en": "Armenia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Jerevan",
+    "en": "Yerevan",
+    "lat": 40.18,
+    "lon": 44.51
+   },
+   "region": "was",
+   "continent": "asia",
+   "neighbors": [
+    "AZ",
+    "GE",
+    "IR",
+    "TR"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EAEU"
+   ],
+   "gdp": {
+    "value": 24732,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "AZ",
+   "type": "S",
+   "name": {
+    "cs": "Ázerbájdžán",
+    "en": "Azerbaijan"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Baku",
+    "en": "Baku",
+    "lat": 40.41,
+    "lon": 49.87
+   },
+   "region": "was",
+   "continent": "asia",
+   "neighbors": [
+    "AM",
+    "GE",
+    "IR",
+    "RU",
+    "TR"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 26121,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ropa, zemní plyn",
+     "en": "Main exports: crude petroleum, natural gas",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "BH",
+   "type": "S",
+   "name": {
+    "cs": "Bahrajn",
+    "en": "Bahrain"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Manáma",
+    "en": "Manama",
+    "lat": 26.23,
+    "lon": 50.59
+   },
+   "region": "was",
+   "continent": "asia",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "GCC"
+   ],
+   "gdp": {
+    "value": 70869,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "BD",
+   "type": "S",
+   "name": {
+    "cs": "Bangladéš",
+    "en": "Bangladesh"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Dháka",
+    "en": "Dhaka",
+    "lat": 23.81,
+    "lon": 90.41
+   },
+   "region": "sas",
+   "continent": "asia",
+   "neighbors": [
+    "IN",
+    "MM"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 10154,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "2. vývozce oděvů na světě",
+     "en": "World's No. 2 clothing exporter",
+     "src": "WTO",
+     "year": 2023
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: oděvy (trička, svetry, kalhoty)",
+     "en": "Main exports: apparel (T-shirts, sweaters, trousers)",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "BT",
+   "type": "S",
+   "name": {
+    "cs": "Bhútán",
+    "en": "Bhutan"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Thimphu",
+    "en": "Thimphu",
+    "lat": 27.47,
+    "lon": 89.64
+   },
+   "region": "sas",
+   "continent": "asia",
+   "neighbors": [
+    "CN",
+    "IN"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 19751,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: elektřina (vodní energie), ferroslitiny",
+     "en": "Main exports: electricity (hydropower), ferroalloys",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "BN",
+   "type": "S",
+   "name": {
+    "cs": "Brunej",
+    "en": "Brunei"
+   },
+   "aliases": {
+    "cs": [
+     "Brunej Darussalam"
+    ],
+    "en": [
+     "Brunei Darussalam"
+    ]
+   },
+   "capital": {
+    "cs": "Bandar Seri Begawan",
+    "en": "Bandar Seri Begawan",
+    "lat": 4.9,
+    "lon": 114.94
+   },
+   "region": "sea",
+   "continent": "asia",
+   "neighbors": [
+    "MY"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "ASEAN",
+    "RCEP",
+    "CPTPP",
+    "APEC"
+   ],
+   "gdp": {
+    "value": 92719,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "KH",
+   "type": "S",
+   "name": {
+    "cs": "Kambodža",
+    "en": "Cambodia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Phnompenh",
+    "en": "Phnom Penh",
+    "lat": 11.56,
+    "lon": 104.92
+   },
+   "region": "sea",
+   "continent": "asia",
+   "neighbors": [
+    "LA",
+    "TH",
+    "VN"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "ASEAN",
+    "RCEP"
+   ],
+   "gdp": {
+    "value": 8543,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: oděvy a obuv",
+     "en": "Main exports: apparel and footwear",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "CN",
+   "type": "S",
+   "name": {
+    "cs": "Čína",
+    "en": "China"
+   },
+   "aliases": {
+    "cs": [
+     "Čínská lidová republika",
+     "ČLR"
+    ],
+    "en": [
+     "People's Republic of China",
+     "PRC"
+    ]
+   },
+   "capital": {
+    "cs": "Peking",
+    "en": "Beijing",
+    "lat": 39.9,
+    "lon": 116.41
+   },
+   "gen": "Pekingu",
+   "region": "eas",
+   "continent": "asia",
+   "neighbors": [
+    "AF",
+    "BT",
+    "IN",
+    "KG",
+    "KP",
+    "KZ",
+    "LA",
+    "MM",
+    "MN",
+    "NP",
+    "PK",
+    "RU",
+    "TJ",
+    "VN"
+   ],
+   "dependents": [
+    "HK",
+    "MO"
+   ],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "G20",
+    "BRICS",
+    "RCEP",
+    "APEC"
+   ],
+   "gdp": {
+    "value": 29333,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "1. vývozce zboží na světě",
+     "en": "World's largest merchandise exporter",
+     "src": "WTO",
+     "year": 2023
+    },
+    {
+     "kind": "rank",
+     "cs": "1. producent oceli a vzácných zemin",
+     "en": "World's No. 1 producer of steel and rare earths",
+     "src": "worldsteel; USGS",
+     "year": 2024
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: elektronika, počítače, integrované obvody",
+     "en": "Main exports: electronics, computers, integrated circuits",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "GE",
+   "type": "S",
+   "name": {
+    "cs": "Gruzie",
+    "en": "Georgia"
+   },
+   "aliases": {
+    "cs": [
+     "Sakartvelo"
+    ],
+    "en": []
+   },
+   "capital": {
+    "cs": "Tbilisi",
+    "en": "Tbilisi",
+    "lat": 41.72,
+    "lon": 44.79
+   },
+   "region": "was",
+   "continent": "asia",
+   "neighbors": [
+    "AM",
+    "AZ",
+    "RU",
+    "TR"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 29682,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "IN",
+   "type": "S",
+   "name": {
+    "cs": "Indie",
+    "en": "India"
+   },
+   "aliases": {
+    "cs": [],
+    "en": [
+     "Bharat"
+    ]
+   },
+   "capital": {
+    "cs": "Nové Dillí",
+    "en": "New Delhi",
+    "lat": 28.61,
+    "lon": 77.21
+   },
+   "region": "sas",
+   "continent": "asia",
+   "neighbors": [
+    "BD",
+    "BT",
+    "CN",
+    "MM",
+    "NP",
+    "PK"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "G20",
+    "BRICS"
+   ],
+   "gdp": {
+    "value": 11825,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "Nejlidnatější stát světa",
+     "en": "World's most populous country",
+     "src": "OSN (UN DESA)",
+     "year": 2023
+    },
+    {
+     "kind": "rank",
+     "cs": "1. producent mléka a 1. vývozce rýže",
+     "en": "World's No. 1 milk producer and rice exporter",
+     "src": "FAO; OEC",
+     "year": 2022
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ropné produkty, diamanty, léčiva",
+     "en": "Main exports: refined petroleum, diamonds, pharmaceuticals",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "ID",
+   "type": "S",
+   "name": {
+    "cs": "Indonésie",
+    "en": "Indonesia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Jakarta",
+    "en": "Jakarta",
+    "lat": -6.21,
+    "lon": 106.85
+   },
+   "region": "sea",
+   "continent": "asia",
+   "neighbors": [
+    "MY",
+    "PG",
+    "TL"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "G20",
+    "BRICS",
+    "ASEAN",
+    "RCEP",
+    "APEC"
+   ],
+   "gdp": {
+    "value": 17660,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "1. producent palmového oleje a niklu",
+     "en": "World's No. 1 producer of palm oil and nickel",
+     "src": "FAO; USGS",
+     "year": 2024
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: uhlí, palmový olej, ferroslitiny (nikl)",
+     "en": "Main exports: coal, palm oil, ferroalloys (nickel)",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "IR",
+   "type": "S",
+   "name": {
+    "cs": "Írán",
+    "en": "Iran"
+   },
+   "aliases": {
+    "cs": [],
+    "en": [
+     "Persia"
+    ]
+   },
+   "capital": {
+    "cs": "Teherán",
+    "en": "Tehran",
+    "lat": 35.69,
+    "lon": 51.39
+   },
+   "region": "was",
+   "continent": "asia",
+   "neighbors": [
+    "AF",
+    "AM",
+    "AZ",
+    "IQ",
+    "PK",
+    "TM",
+    "TR"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "BRICS",
+    "OPEC"
+   ],
+   "gdp": {
+    "value": 20086,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "IQ",
+   "type": "S",
+   "name": {
+    "cs": "Irák",
+    "en": "Iraq"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Bagdád",
+    "en": "Baghdad",
+    "lat": 33.31,
+    "lon": 44.37
+   },
+   "region": "was",
+   "continent": "asia",
+   "neighbors": [
+    "IR",
+    "JO",
+    "KW",
+    "SA",
+    "SY",
+    "TR"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OPEC"
+   ],
+   "gdp": {
+    "value": 12857,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ropa",
+     "en": "Main exports: crude petroleum",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "IL",
+   "type": "S",
+   "name": {
+    "cs": "Izrael",
+    "en": "Israel"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Jeruzalém",
+    "en": "Jerusalem",
+    "lat": 31.77,
+    "lon": 35.22
+   },
+   "region": "was",
+   "continent": "asia",
+   "neighbors": [
+    "EG",
+    "JO",
+    "LB",
+    "PS",
+    "SY"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OECD"
+   ],
+   "gdp": {
+    "value": 60286,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "JP",
+   "type": "S",
+   "name": {
+    "cs": "Japonsko",
+    "en": "Japan"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Tokio",
+    "en": "Tokyo",
+    "lat": 35.68,
+    "lon": 139.69
+   },
+   "region": "eas",
+   "continent": "asia",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OECD",
+    "G7",
+    "G20",
+    "RCEP",
+    "CPTPP",
+    "APEC"
+   ],
+   "gdp": {
+    "value": 55422,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: automobily, integrované obvody, stroje",
+     "en": "Main exports: cars, integrated circuits, machinery",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "JO",
+   "type": "S",
+   "name": {
+    "cs": "Jordánsko",
+    "en": "Jordan"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Ammán",
+    "en": "Amman",
+    "lat": 31.95,
+    "lon": 35.93
+   },
+   "region": "was",
+   "continent": "asia",
+   "neighbors": [
+    "IL",
+    "IQ",
+    "PS",
+    "SA",
+    "SY"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 12632,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "KZ",
+   "type": "S",
+   "name": {
+    "cs": "Kazachstán",
+    "en": "Kazakhstan"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Astana",
+    "en": "Astana",
+    "lat": 51.17,
+    "lon": 71.45
+   },
+   "region": "cas",
+   "continent": "asia",
+   "neighbors": [
+    "CN",
+    "KG",
+    "RU",
+    "TM",
+    "UZ"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EAEU"
+   ],
+   "gdp": {
+    "value": 44293,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "1. producent uranu na světě",
+     "en": "World's No. 1 uranium producer",
+     "src": "World Nuclear Association",
+     "year": 2023
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ropa, ferroslitiny, rafinovaná měď",
+     "en": "Main exports: crude petroleum, ferroalloys, refined copper",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "KW",
+   "type": "S",
+   "name": {
+    "cs": "Kuvajt",
+    "en": "Kuwait"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Kuvajt",
+    "en": "Kuwait City",
+    "lat": 29.38,
+    "lon": 47.99
+   },
+   "region": "was",
+   "continent": "asia",
+   "neighbors": [
+    "IQ",
+    "SA"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OPEC",
+    "GCC"
+   ],
+   "gdp": {
+    "value": 56468,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ropa, ropné produkty",
+     "en": "Main exports: crude petroleum, refined petroleum",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "KG",
+   "type": "S",
+   "name": {
+    "cs": "Kyrgyzstán",
+    "en": "Kyrgyzstan"
+   },
+   "aliases": {
+    "cs": [
+     "Kirgizstán",
+     "Kyrgyzsko"
+    ],
+    "en": [
+     "Kirghizia",
+     "Kyrgyz Republic"
+    ]
+   },
+   "capital": {
+    "cs": "Biškek",
+    "en": "Bishkek",
+    "lat": 42.87,
+    "lon": 74.59
+   },
+   "region": "cas",
+   "continent": "asia",
+   "neighbors": [
+    "CN",
+    "KZ",
+    "TJ",
+    "UZ"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EAEU"
+   ],
+   "gdp": {
+    "value": 9220,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: zlato",
+     "en": "Main exports: gold",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "LA",
+   "type": "S",
+   "name": {
+    "cs": "Laos",
+    "en": "Laos"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Vientiane",
+    "en": "Vientiane",
+    "lat": 17.98,
+    "lon": 102.63
+   },
+   "region": "sea",
+   "continent": "asia",
+   "neighbors": [
+    "CN",
+    "KH",
+    "MM",
+    "TH",
+    "VN"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "ASEAN",
+    "RCEP"
+   ],
+   "gdp": {
+    "value": 10412,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "LB",
+   "type": "S",
+   "name": {
+    "cs": "Libanon",
+    "en": "Lebanon"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Bejrút",
+    "en": "Beirut",
+    "lat": 33.89,
+    "lon": 35.5
+   },
+   "region": "was",
+   "continent": "asia",
+   "neighbors": [
+    "IL",
+    "SY"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 11985,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "MY",
+   "type": "S",
+   "name": {
+    "cs": "Malajsie",
+    "en": "Malaysia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Kuala Lumpur",
+    "en": "Kuala Lumpur",
+    "lat": 3.14,
+    "lon": 101.69
+   },
+   "region": "sea",
+   "continent": "asia",
+   "neighbors": [
+    "BN",
+    "ID",
+    "TH"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "ASEAN",
+    "RCEP",
+    "CPTPP",
+    "APEC"
+   ],
+   "gdp": {
+    "value": 41529,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "2. producent palmového oleje na světě",
+     "en": "World's No. 2 palm oil producer",
+     "src": "FAO",
+     "year": 2022
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: integrované obvody, ropné produkty, palmový olej",
+     "en": "Main exports: integrated circuits, refined petroleum, palm oil",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "MV",
+   "type": "S",
+   "name": {
+    "cs": "Maledivy",
+    "en": "Maldives"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Male",
+    "en": "Malé",
+    "lat": 4.18,
+    "lon": 73.51
+   },
+   "region": "sas",
+   "continent": "asia",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": {
+    "value": 28637,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "MN",
+   "type": "S",
+   "name": {
+    "cs": "Mongolsko",
+    "en": "Mongolia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Ulánbátar",
+    "en": "Ulaanbaatar",
+    "lat": 47.89,
+    "lon": 106.91
+   },
+   "region": "eas",
+   "continent": "asia",
+   "neighbors": [
+    "CN",
+    "RU"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 20775,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: uhlí, měděná ruda",
+     "en": "Main exports: coal, copper ore",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "MM",
+   "type": "S",
+   "name": {
+    "cs": "Myanmar",
+    "en": "Myanmar"
+   },
+   "aliases": {
+    "cs": [
+     "Barma"
+    ],
+    "en": [
+     "Burma"
+    ]
+   },
+   "capital": {
+    "cs": "Neipyijto",
+    "en": "Naypyidaw",
+    "lat": 19.76,
+    "lon": 96.08
+   },
+   "region": "sea",
+   "continent": "asia",
+   "neighbors": [
+    "BD",
+    "CN",
+    "IN",
+    "LA",
+    "TH"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "ASEAN",
+    "RCEP"
+   ],
+   "gdp": {
+    "value": 6012,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "NP",
+   "type": "S",
+   "name": {
+    "cs": "Nepál",
+    "en": "Nepal"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Káthmándú",
+    "en": "Kathmandu",
+    "lat": 27.72,
+    "lon": 85.32
+   },
+   "region": "sas",
+   "continent": "asia",
+   "neighbors": [
+    "CN",
+    "IN"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 6175,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "KP",
+   "type": "S",
+   "name": {
+    "cs": "Severní Korea",
+    "en": "North Korea"
+   },
+   "aliases": {
+    "cs": [
+     "KLDR",
+     "Korejská lidově demokratická republika"
+    ],
+    "en": [
+     "DPRK",
+     "Democratic People's Republic of Korea"
+    ]
+   },
+   "capital": {
+    "cs": "Pchjongjang",
+    "en": "Pyongyang",
+    "lat": 39.04,
+    "lon": 125.76
+   },
+   "region": "eas",
+   "continent": "asia",
+   "neighbors": [
+    "CN",
+    "KR",
+    "RU"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "OM",
+   "type": "S",
+   "name": {
+    "cs": "Omán",
+    "en": "Oman"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Maskat",
+    "en": "Muscat",
+    "lat": 23.59,
+    "lon": 58.41
+   },
+   "region": "was",
+   "continent": "asia",
+   "neighbors": [
+    "AE",
+    "SA",
+    "YE"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "GCC"
+   ],
+   "gdp": {
+    "value": 42248,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ropa, zemní plyn",
+     "en": "Main exports: crude petroleum, natural gas",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "PK",
+   "type": "S",
+   "name": {
+    "cs": "Pákistán",
+    "en": "Pakistan"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Islámábád",
+    "en": "Islamabad",
+    "lat": 33.68,
+    "lon": 73.05
+   },
+   "region": "sas",
+   "continent": "asia",
+   "neighbors": [
+    "AF",
+    "CN",
+    "IN",
+    "IR"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 6577,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "PS",
+   "type": "P",
+   "name": {
+    "cs": "Palestina",
+    "en": "Palestine"
+   },
+   "aliases": {
+    "cs": [
+     "Stát Palestina"
+    ],
+    "en": [
+     "State of Palestine"
+    ]
+   },
+   "capital": {
+    "cs": "Ramalláh",
+    "en": "Ramallah",
+    "lat": 31.9,
+    "lon": 35.2
+   },
+   "region": "was",
+   "continent": "asia",
+   "status": "partial",
+   "neighbors": [
+    "EG",
+    "IL",
+    "JO"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 5000,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "PH",
+   "type": "S",
+   "name": {
+    "cs": "Filipíny",
+    "en": "Philippines"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Manila",
+    "en": "Manila",
+    "lat": 14.6,
+    "lon": 120.98
+   },
+   "region": "sea",
+   "continent": "asia",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "ASEAN",
+    "RCEP",
+    "APEC"
+   ],
+   "gdp": {
+    "value": 12577,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: integrované obvody, elektronika",
+     "en": "Main exports: integrated circuits, electronics",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "QA",
+   "type": "S",
+   "name": {
+    "cs": "Katar",
+    "en": "Qatar"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Dauhá",
+    "en": "Doha",
+    "lat": 25.29,
+    "lon": 51.53
+   },
+   "region": "was",
+   "continent": "asia",
+   "neighbors": [
+    "SA"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "GCC"
+   ],
+   "gdp": {
+    "value": 133383,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "Jeden ze 3 největších vývozců LNG",
+     "en": "One of the 3 largest LNG exporters",
+     "src": "IGU",
+     "year": 2023
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: zemní plyn (LNG), ropa",
+     "en": "Main exports: natural gas (LNG), crude petroleum",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "SA",
+   "type": "S",
+   "name": {
+    "cs": "Saúdská Arábie",
+    "en": "Saudi Arabia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Rijád",
+    "en": "Riyadh",
+    "lat": 24.71,
+    "lon": 46.68
+   },
+   "region": "was",
+   "continent": "asia",
+   "neighbors": [
+    "AE",
+    "IQ",
+    "JO",
+    "KW",
+    "OM",
+    "QA",
+    "YE"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "G20",
+    "OPEC",
+    "GCC"
+   ],
+   "gdp": {
+    "value": 73849,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "1. vývozce ropy na světě",
+     "en": "World's No. 1 crude oil exporter",
+     "src": "OEC",
+     "year": 2022
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ropa, ropné produkty",
+     "en": "Main exports: crude petroleum, refined petroleum",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "SG",
+   "type": "S",
+   "name": {
+    "cs": "Singapur",
+    "en": "Singapore"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Singapur",
+    "en": "Singapore",
+    "lat": 1.29,
+    "lon": 103.85
+   },
+   "region": "sea",
+   "continent": "asia",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "ASEAN",
+    "RCEP",
+    "CPTPP",
+    "APEC"
+   ],
+   "gdp": {
+    "value": 163354,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: integrované obvody, ropné produkty",
+     "en": "Main exports: integrated circuits, refined petroleum",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "KR",
+   "type": "S",
+   "name": {
+    "cs": "Jižní Korea",
+    "en": "South Korea"
+   },
+   "aliases": {
+    "cs": [
+     "Korejská republika"
+    ],
+    "en": [
+     "Republic of Korea",
+     "Korea"
+    ]
+   },
+   "capital": {
+    "cs": "Soul",
+    "en": "Seoul",
+    "lat": 37.57,
+    "lon": 126.98
+   },
+   "region": "eas",
+   "continent": "asia",
+   "neighbors": [
+    "KP"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OECD",
+    "G20",
+    "RCEP",
+    "APEC"
+   ],
+   "gdp": {
+    "value": 63441,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: integrované obvody, automobily, ropné produkty",
+     "en": "Main exports: integrated circuits, cars, refined petroleum",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "LK",
+   "type": "S",
+   "name": {
+    "cs": "Srí Lanka",
+    "en": "Sri Lanka"
+   },
+   "aliases": {
+    "cs": [
+     "Cejlon"
+    ],
+    "en": [
+     "Ceylon"
+    ]
+   },
+   "capital": {
+    "cs": "Šrí Džajavardanapura Kótte",
+    "en": "Sri Jayawardenepura Kotte",
+    "lat": 6.89,
+    "lon": 79.92
+   },
+   "region": "sas",
+   "continent": "asia",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 17065,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "SY",
+   "type": "S",
+   "name": {
+    "cs": "Sýrie",
+    "en": "Syria"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Damašek",
+    "en": "Damascus",
+    "lat": 33.51,
+    "lon": 36.29
+   },
+   "region": "was",
+   "continent": "asia",
+   "neighbors": [
+    "IL",
+    "IQ",
+    "JO",
+    "LB",
+    "TR"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 4905,
+    "year": 2022,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "TW",
+   "type": "P",
+   "name": {
+    "cs": "Tchaj-wan",
+    "en": "Taiwan"
+   },
+   "aliases": {
+    "cs": [
+     "Tchajwan",
+     "Čínská republika"
+    ],
+    "en": [
+     "Republic of China",
+     "ROC"
+    ]
+   },
+   "capital": {
+    "cs": "Tchaj-pej",
+    "en": "Taipei",
+    "lat": 25.03,
+    "lon": 121.57
+   },
+   "region": "eas",
+   "continent": "asia",
+   "status": "partial",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "APEC"
+   ],
+   "gdp": null,
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: integrované obvody (čipy), počítače",
+     "en": "Main exports: integrated circuits (chips), computers",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "TJ",
+   "type": "S",
+   "name": {
+    "cs": "Tádžikistán",
+    "en": "Tajikistan"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Dušanbe",
+    "en": "Dushanbe",
+    "lat": 38.56,
+    "lon": 68.79
+   },
+   "region": "cas",
+   "continent": "asia",
+   "neighbors": [
+    "AF",
+    "CN",
+    "KG",
+    "UZ"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 5923,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "TH",
+   "type": "S",
+   "name": {
+    "cs": "Thajsko",
+    "en": "Thailand"
+   },
+   "aliases": {
+    "cs": [],
+    "en": [
+     "Siam"
+    ]
+   },
+   "capital": {
+    "cs": "Bangkok",
+    "en": "Bangkok",
+    "lat": 13.76,
+    "lon": 100.5
+   },
+   "region": "sea",
+   "continent": "asia",
+   "neighbors": [
+    "KH",
+    "LA",
+    "MM",
+    "MY"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "ASEAN",
+    "RCEP",
+    "APEC"
+   ],
+   "gdp": {
+    "value": 26250,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "1. vývozce přírodního kaučuku",
+     "en": "World's No. 1 natural rubber exporter",
+     "src": "OEC",
+     "year": 2022
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: počítače, automobily, integrované obvody",
+     "en": "Main exports: computers, cars, integrated circuits",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "TL",
+   "type": "S",
+   "name": {
+    "cs": "Východní Timor",
+    "en": "Timor-Leste"
+   },
+   "aliases": {
+    "cs": [
+     "Timor-Leste"
+    ],
+    "en": [
+     "East Timor"
+    ]
+   },
+   "capital": {
+    "cs": "Dili",
+    "en": "Dili",
+    "lat": -8.56,
+    "lon": 125.57
+   },
+   "region": "sea",
+   "continent": "asia",
+   "neighbors": [
+    "ID"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "ASEAN"
+   ],
+   "gdp": {
+    "value": 4923,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "TR",
+   "type": "S",
+   "name": {
+    "cs": "Turecko",
+    "en": "Türkiye"
+   },
+   "aliases": {
+    "cs": [],
+    "en": [
+     "Turkey",
+     "Turkiye"
+    ]
+   },
+   "capital": {
+    "cs": "Ankara",
+    "en": "Ankara",
+    "lat": 39.93,
+    "lon": 32.86
+   },
+   "region": "was",
+   "continent": "asia",
+   "neighbors": [
+    "AM",
+    "AZ",
+    "BG",
+    "GE",
+    "GR",
+    "IQ",
+    "IR",
+    "SY"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OECD",
+    "G20"
+   ],
+   "gdp": {
+    "value": 45446,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "1. producent lískových ořechů na světě",
+     "en": "World's No. 1 hazelnut producer",
+     "src": "FAO",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "TM",
+   "type": "S",
+   "name": {
+    "cs": "Turkmenistán",
+    "en": "Turkmenistan"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Ašchabad",
+    "en": "Ashgabat",
+    "lat": 37.96,
+    "lon": 58.33
+   },
+   "region": "cas",
+   "continent": "asia",
+   "neighbors": [
+    "AF",
+    "IR",
+    "KZ",
+    "UZ"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 22602,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: zemní plyn",
+     "en": "Main exports: natural gas",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "AE",
+   "type": "S",
+   "name": {
+    "cs": "Spojené arabské emiráty",
+    "en": "United Arab Emirates"
+   },
+   "aliases": {
+    "cs": [
+     "SAE",
+     "Emiráty"
+    ],
+    "en": [
+     "UAE",
+     "Emirates"
+    ]
+   },
+   "capital": {
+    "cs": "Abú Zabí",
+    "en": "Abu Dhabi",
+    "lat": 24.45,
+    "lon": 54.38
+   },
+   "region": "was",
+   "continent": "asia",
+   "neighbors": [
+    "OM",
+    "SA"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "BRICS",
+    "OPEC",
+    "GCC"
+   ],
+   "gdp": {
+    "value": 84730,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "UZ",
+   "type": "S",
+   "name": {
+    "cs": "Uzbekistán",
+    "en": "Uzbekistan"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Taškent",
+    "en": "Tashkent",
+    "lat": 41.3,
+    "lon": 69.24
+   },
+   "region": "cas",
+   "continent": "asia",
+   "neighbors": [
+    "AF",
+    "KG",
+    "KZ",
+    "TJ",
+    "TM"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 15609,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: zlato",
+     "en": "Main exports: gold",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "VN",
+   "type": "S",
+   "name": {
+    "cs": "Vietnam",
+    "en": "Vietnam"
+   },
+   "aliases": {
+    "cs": [],
+    "en": [
+     "Viet Nam"
+    ]
+   },
+   "capital": {
+    "cs": "Hanoj",
+    "en": "Hanoi",
+    "lat": 21.03,
+    "lon": 105.85
+   },
+   "region": "sea",
+   "continent": "asia",
+   "neighbors": [
+    "CN",
+    "KH",
+    "LA"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "ASEAN",
+    "RCEP",
+    "CPTPP",
+    "APEC"
+   ],
+   "gdp": {
+    "value": 18088,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "2. producent kávy na světě",
+     "en": "World's No. 2 coffee producer",
+     "src": "FAO",
+     "year": 2022
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: telefony a elektronika, integrované obvody",
+     "en": "Main exports: telephones and electronics, integrated circuits",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "YE",
+   "type": "S",
+   "name": {
+    "cs": "Jemen",
+    "en": "Yemen"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Saná",
+    "en": "Sanaa",
+    "lat": 15.37,
+    "lon": 44.19
+   },
+   "region": "was",
+   "continent": "asia",
+   "neighbors": [
+    "OM",
+    "SA"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "DZ",
+   "type": "S",
+   "name": {
+    "cs": "Alžírsko",
+    "en": "Algeria"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Alžír",
+    "en": "Algiers",
+    "lat": 36.75,
+    "lon": 3.06
+   },
+   "region": "naf",
+   "continent": "africa",
+   "neighbors": [
+    "EH",
+    "LY",
+    "MA",
+    "ML",
+    "MR",
+    "NE",
+    "TN"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OPEC"
+   ],
+   "gdp": {
+    "value": 18586,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: zemní plyn, ropa",
+     "en": "Main exports: natural gas, crude petroleum",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "AO",
+   "type": "S",
+   "name": {
+    "cs": "Angola",
+    "en": "Angola"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Luanda",
+    "en": "Luanda",
+    "lat": -8.84,
+    "lon": 13.23
+   },
+   "region": "maf",
+   "continent": "africa",
+   "neighbors": [
+    "CD",
+    "CG",
+    "NA",
+    "ZM"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "SADC"
+   ],
+   "gdp": {
+    "value": 10251,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ropa, diamanty",
+     "en": "Main exports: crude petroleum, diamonds",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "BJ",
+   "type": "S",
+   "name": {
+    "cs": "Benin",
+    "en": "Benin"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Porto-Novo",
+    "en": "Porto-Novo",
+    "lat": 6.5,
+    "lon": 2.6
+   },
+   "region": "waf",
+   "continent": "africa",
+   "neighbors": [
+    "BF",
+    "NE",
+    "NG",
+    "TG"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "ECOWAS",
+    "UEMOA"
+   ],
+   "gdp": {
+    "value": 5686,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "BW",
+   "type": "S",
+   "name": {
+    "cs": "Botswana",
+    "en": "Botswana"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Gaborone",
+    "en": "Gaborone",
+    "lat": -24.65,
+    "lon": 25.91
+   },
+   "region": "saf",
+   "continent": "africa",
+   "neighbors": [
+    "NA",
+    "ZA",
+    "ZW"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "SADC",
+    "SACU"
+   ],
+   "gdp": {
+    "value": 20698,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: diamanty",
+     "en": "Main exports: diamonds",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "BF",
+   "type": "S",
+   "name": {
+    "cs": "Burkina Faso",
+    "en": "Burkina Faso"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Ouagadougou",
+    "en": "Ouagadougou",
+    "lat": 12.37,
+    "lon": -1.52
+   },
+   "region": "waf",
+   "continent": "africa",
+   "neighbors": [
+    "BJ",
+    "CI",
+    "GH",
+    "ML",
+    "NE",
+    "TG"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "AES",
+    "UEMOA"
+   ],
+   "gdp": {
+    "value": 3072,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: zlato",
+     "en": "Main exports: gold",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "BI",
+   "type": "S",
+   "name": {
+    "cs": "Burundi",
+    "en": "Burundi"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Gitega",
+    "en": "Gitega",
+    "lat": -3.43,
+    "lon": 29.93
+   },
+   "region": "eaf",
+   "continent": "africa",
+   "neighbors": [
+    "CD",
+    "RW",
+    "TZ"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EAC"
+   ],
+   "gdp": {
+    "value": 1248,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "CV",
+   "type": "S",
+   "name": {
+    "cs": "Kapverdy",
+    "en": "Cabo Verde"
+   },
+   "aliases": {
+    "cs": [
+     "Kapverdské ostrovy"
+    ],
+    "en": [
+     "Cape Verde"
+    ]
+   },
+   "capital": {
+    "cs": "Praia",
+    "en": "Praia",
+    "lat": 14.93,
+    "lon": -23.51
+   },
+   "region": "waf",
+   "continent": "africa",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "ECOWAS"
+   ],
+   "gdp": {
+    "value": 12165,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "CM",
+   "type": "S",
+   "name": {
+    "cs": "Kamerun",
+    "en": "Cameroon"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Yaoundé",
+    "en": "Yaoundé",
+    "lat": 3.85,
+    "lon": 11.5
+   },
+   "region": "maf",
+   "continent": "africa",
+   "neighbors": [
+    "CF",
+    "CG",
+    "GA",
+    "GQ",
+    "NG",
+    "TD"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "CEMAC"
+   ],
+   "gdp": {
+    "value": 5803,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "CF",
+   "type": "S",
+   "name": {
+    "cs": "Středoafrická republika",
+    "en": "Central African Republic"
+   },
+   "aliases": {
+    "cs": [
+     "SAR"
+    ],
+    "en": [
+     "CAR"
+    ]
+   },
+   "capital": {
+    "cs": "Bangui",
+    "en": "Bangui",
+    "lat": 4.39,
+    "lon": 18.56
+   },
+   "region": "maf",
+   "continent": "africa",
+   "neighbors": [
+    "CD",
+    "CG",
+    "CM",
+    "SD",
+    "SS",
+    "TD"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "CEMAC"
+   ],
+   "gdp": {
+    "value": 2044,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "TD",
+   "type": "S",
+   "name": {
+    "cs": "Čad",
+    "en": "Chad"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "N'Djamena",
+    "en": "N'Djamena",
+    "lat": 12.13,
+    "lon": 15.06
+   },
+   "region": "maf",
+   "continent": "africa",
+   "neighbors": [
+    "CF",
+    "CM",
+    "LY",
+    "NE",
+    "NG",
+    "SD"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "CEMAC"
+   ],
+   "gdp": {
+    "value": 2890,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ropa, zlato",
+     "en": "Main exports: crude petroleum, gold",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "KM",
+   "type": "S",
+   "name": {
+    "cs": "Komory",
+    "en": "Comoros"
+   },
+   "aliases": {
+    "cs": [
+     "Komorské ostrovy"
+    ],
+    "en": [
+     "Comoro Islands"
+    ]
+   },
+   "capital": {
+    "cs": "Moroni",
+    "en": "Moroni",
+    "lat": -11.7,
+    "lon": 43.26
+   },
+   "region": "eaf",
+   "continent": "africa",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "SADC"
+   ],
+   "gdp": {
+    "value": 4237,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "CG",
+   "type": "S",
+   "name": {
+    "cs": "Kongo",
+    "en": "Republic of the Congo"
+   },
+   "aliases": {
+    "cs": [
+     "Konžská republika",
+     "Kongo-Brazzaville"
+    ],
+    "en": [
+     "Congo",
+     "Congo-Brazzaville"
+    ]
+   },
+   "capital": {
+    "cs": "Brazzaville",
+    "en": "Brazzaville",
+    "lat": -4.27,
+    "lon": 15.27
+   },
+   "region": "maf",
+   "continent": "africa",
+   "neighbors": [
+    "AO",
+    "CD",
+    "CF",
+    "CM",
+    "GA"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OPEC",
+    "CEMAC"
+   ],
+   "gdp": {
+    "value": 7248,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ropa",
+     "en": "Main exports: crude petroleum",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "CD",
+   "type": "S",
+   "name": {
+    "cs": "Demokratická republika Kongo",
+    "en": "DR Congo"
+   },
+   "aliases": {
+    "cs": [
+     "DR Kongo",
+     "DRK",
+     "Kongo-Kinshasa",
+     "Zair"
+    ],
+    "en": [
+     "Democratic Republic of the Congo",
+     "DRC",
+     "Congo-Kinshasa",
+     "Zaire"
+    ]
+   },
+   "capital": {
+    "cs": "Kinshasa",
+    "en": "Kinshasa",
+    "lat": -4.44,
+    "lon": 15.27
+   },
+   "region": "maf",
+   "continent": "africa",
+   "neighbors": [
+    "AO",
+    "BI",
+    "CF",
+    "CG",
+    "RW",
+    "SS",
+    "TZ",
+    "UG",
+    "ZM"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "SADC",
+    "EAC"
+   ],
+   "gdp": {
+    "value": 1919,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "1. producent kobaltu a 2. producent mědi",
+     "en": "World's No. 1 cobalt and No. 2 copper producer",
+     "src": "USGS",
+     "year": 2024
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: měď, kobalt",
+     "en": "Main exports: copper, cobalt",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "CI",
+   "type": "S",
+   "name": {
+    "cs": "Pobřeží slonoviny",
+    "en": "Côte d'Ivoire"
+   },
+   "aliases": {
+    "cs": [
+     "Côte d'Ivoire"
+    ],
+    "en": [
+     "Ivory Coast"
+    ]
+   },
+   "capital": {
+    "cs": "Yamoussoukro",
+    "en": "Yamoussoukro",
+    "lat": 6.83,
+    "lon": -5.29
+   },
+   "region": "waf",
+   "continent": "africa",
+   "neighbors": [
+    "BF",
+    "GH",
+    "GN",
+    "LR",
+    "ML"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "ECOWAS",
+    "UEMOA"
+   ],
+   "gdp": {
+    "value": 8209,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "1. producent kakaových bobů na světě",
+     "en": "World's No. 1 cocoa bean producer",
+     "src": "FAO",
+     "year": 2022
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: kakaové boby, zlato, ropa",
+     "en": "Main exports: cocoa beans, gold, crude petroleum",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "DJ",
+   "type": "S",
+   "name": {
+    "cs": "Džibutsko",
+    "en": "Djibouti"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Džibuti",
+    "en": "Djibouti",
+    "lat": 11.59,
+    "lon": 43.15
+   },
+   "region": "eaf",
+   "continent": "africa",
+   "neighbors": [
+    "ER",
+    "ET",
+    "SO"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 8322,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "EG",
+   "type": "S",
+   "name": {
+    "cs": "Egypt",
+    "en": "Egypt"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Káhira",
+    "en": "Cairo",
+    "lat": 30.04,
+    "lon": 31.24
+   },
+   "region": "naf",
+   "continent": "africa",
+   "neighbors": [
+    "IL",
+    "LY",
+    "PS",
+    "SD"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "BRICS"
+   ],
+   "gdp": {
+    "value": 20204,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "GQ",
+   "type": "S",
+   "name": {
+    "cs": "Rovníková Guinea",
+    "en": "Equatorial Guinea"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Malabo",
+    "en": "Malabo",
+    "lat": 3.75,
+    "lon": 8.78
+   },
+   "region": "maf",
+   "continent": "africa",
+   "neighbors": [
+    "CM",
+    "GA"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OPEC",
+    "CEMAC"
+   ],
+   "gdp": {
+    "value": 16133,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ropa, zemní plyn",
+     "en": "Main exports: crude petroleum, natural gas",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "ER",
+   "type": "S",
+   "name": {
+    "cs": "Eritrea",
+    "en": "Eritrea"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Asmara",
+    "en": "Asmara",
+    "lat": 15.32,
+    "lon": 38.93
+   },
+   "region": "eaf",
+   "continent": "africa",
+   "neighbors": [
+    "DJ",
+    "ET",
+    "SD"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "SZ",
+   "type": "S",
+   "name": {
+    "cs": "Eswatini",
+    "en": "Eswatini"
+   },
+   "aliases": {
+    "cs": [
+     "Svazijsko"
+    ],
+    "en": [
+     "Swaziland"
+    ]
+   },
+   "capital": {
+    "cs": "Mbabane",
+    "en": "Mbabane",
+    "lat": -26.31,
+    "lon": 31.14
+   },
+   "region": "saf",
+   "continent": "africa",
+   "neighbors": [
+    "MZ",
+    "ZA"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "SADC",
+    "SACU"
+   ],
+   "gdp": {
+    "value": 12602,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "ET",
+   "type": "S",
+   "name": {
+    "cs": "Etiopie",
+    "en": "Ethiopia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Addis Abeba",
+    "en": "Addis Ababa",
+    "lat": 9.03,
+    "lon": 38.74
+   },
+   "region": "eaf",
+   "continent": "africa",
+   "neighbors": [
+    "DJ",
+    "ER",
+    "KE",
+    "SD",
+    "SO",
+    "SS"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "BRICS"
+   ],
+   "gdp": {
+    "value": 3622,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "1. producent kávy v Africe",
+     "en": "Africa's No. 1 coffee producer",
+     "src": "FAO",
+     "year": 2022
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: káva, zlato, olejniny",
+     "en": "Main exports: coffee, gold, oilseeds",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "GA",
+   "type": "S",
+   "name": {
+    "cs": "Gabon",
+    "en": "Gabon"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Libreville",
+    "en": "Libreville",
+    "lat": 0.42,
+    "lon": 9.47
+   },
+   "region": "maf",
+   "continent": "africa",
+   "neighbors": [
+    "CG",
+    "CM",
+    "GQ"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OPEC",
+    "CEMAC"
+   ],
+   "gdp": {
+    "value": 22383,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ropa, manganová ruda",
+     "en": "Main exports: crude petroleum, manganese ore",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "GM",
+   "type": "S",
+   "name": {
+    "cs": "Gambie",
+    "en": "Gambia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": [
+     "The Gambia"
+    ]
+   },
+   "capital": {
+    "cs": "Banjul",
+    "en": "Banjul",
+    "lat": 13.45,
+    "lon": -16.58
+   },
+   "region": "waf",
+   "continent": "africa",
+   "neighbors": [
+    "SN"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "ECOWAS"
+   ],
+   "gdp": {
+    "value": 3715,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "GH",
+   "type": "S",
+   "name": {
+    "cs": "Ghana",
+    "en": "Ghana"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Akkra",
+    "en": "Accra",
+    "lat": 5.6,
+    "lon": -0.19
+   },
+   "region": "waf",
+   "continent": "africa",
+   "neighbors": [
+    "BF",
+    "CI",
+    "TG"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "ECOWAS"
+   ],
+   "gdp": {
+    "value": 8610,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "2. producent kakaových bobů na světě",
+     "en": "World's No. 2 cocoa bean producer",
+     "src": "FAO",
+     "year": 2022
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: zlato, ropa, kakao",
+     "en": "Main exports: gold, crude petroleum, cocoa",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "GN",
+   "type": "S",
+   "name": {
+    "cs": "Guinea",
+    "en": "Guinea"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Konakry",
+    "en": "Conakry",
+    "lat": 9.64,
+    "lon": -13.58
+   },
+   "region": "waf",
+   "continent": "africa",
+   "neighbors": [
+    "CI",
+    "GW",
+    "LR",
+    "ML",
+    "SL",
+    "SN"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "ECOWAS"
+   ],
+   "gdp": {
+    "value": 7787,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "Největší zásoby bauxitu na světě",
+     "en": "World's largest bauxite reserves",
+     "src": "USGS",
+     "year": 2024
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: bauxit (hliníková ruda), zlato",
+     "en": "Main exports: bauxite (aluminium ore), gold",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "GW",
+   "type": "S",
+   "name": {
+    "cs": "Guinea-Bissau",
+    "en": "Guinea-Bissau"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Bissau",
+    "en": "Bissau",
+    "lat": 11.86,
+    "lon": -15.6
+   },
+   "region": "waf",
+   "continent": "africa",
+   "neighbors": [
+    "GN",
+    "SN"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "ECOWAS",
+    "UEMOA"
+   ],
+   "gdp": {
+    "value": 3282,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "KE",
+   "type": "S",
+   "name": {
+    "cs": "Keňa",
+    "en": "Kenya"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Nairobi",
+    "en": "Nairobi",
+    "lat": -1.29,
+    "lon": 36.82
+   },
+   "region": "eaf",
+   "continent": "africa",
+   "neighbors": [
+    "ET",
+    "SO",
+    "SS",
+    "TZ",
+    "UG"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EAC"
+   ],
+   "gdp": {
+    "value": 7016,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: čaj, řezané květiny",
+     "en": "Main exports: tea, cut flowers",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "LS",
+   "type": "S",
+   "name": {
+    "cs": "Lesotho",
+    "en": "Lesotho"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Maseru",
+    "en": "Maseru",
+    "lat": -29.31,
+    "lon": 27.48
+   },
+   "region": "saf",
+   "continent": "africa",
+   "neighbors": [
+    "ZA"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "SADC",
+    "SACU"
+   ],
+   "gdp": {
+    "value": 3243,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "LR",
+   "type": "S",
+   "name": {
+    "cs": "Libérie",
+    "en": "Liberia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Monrovia",
+    "en": "Monrovia",
+    "lat": 6.3,
+    "lon": -10.8
+   },
+   "region": "waf",
+   "continent": "africa",
+   "neighbors": [
+    "CI",
+    "GN",
+    "SL"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "ECOWAS"
+   ],
+   "gdp": {
+    "value": 1982,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "LY",
+   "type": "S",
+   "name": {
+    "cs": "Libye",
+    "en": "Libya"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Tripolis",
+    "en": "Tripoli",
+    "lat": 32.89,
+    "lon": 13.19
+   },
+   "region": "naf",
+   "continent": "africa",
+   "neighbors": [
+    "DZ",
+    "EG",
+    "NE",
+    "SD",
+    "TD",
+    "TN"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OPEC"
+   ],
+   "gdp": {
+    "value": 17247,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ropa, zemní plyn",
+     "en": "Main exports: crude petroleum, natural gas",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "MG",
+   "type": "S",
+   "name": {
+    "cs": "Madagaskar",
+    "en": "Madagascar"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Antananarivo",
+    "en": "Antananarivo",
+    "lat": -18.88,
+    "lon": 47.51
+   },
+   "region": "eaf",
+   "continent": "africa",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "SADC"
+   ],
+   "gdp": {
+    "value": 1952,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "1. producent vanilky na světě",
+     "en": "World's No. 1 vanilla producer",
+     "src": "FAO",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "MW",
+   "type": "S",
+   "name": {
+    "cs": "Malawi",
+    "en": "Malawi"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Lilongwe",
+    "en": "Lilongwe",
+    "lat": -13.96,
+    "lon": 33.79
+   },
+   "region": "eaf",
+   "continent": "africa",
+   "neighbors": [
+    "MZ",
+    "TZ",
+    "ZM"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "SADC"
+   ],
+   "gdp": {
+    "value": 1910,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "ML",
+   "type": "S",
+   "name": {
+    "cs": "Mali",
+    "en": "Mali"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Bamako",
+    "en": "Bamako",
+    "lat": 12.64,
+    "lon": -8
+   },
+   "region": "waf",
+   "continent": "africa",
+   "neighbors": [
+    "BF",
+    "CI",
+    "DZ",
+    "GN",
+    "MR",
+    "NE",
+    "SN"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "AES",
+    "UEMOA"
+   ],
+   "gdp": {
+    "value": 3503,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: zlato",
+     "en": "Main exports: gold",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "MR",
+   "type": "S",
+   "name": {
+    "cs": "Mauritánie",
+    "en": "Mauritania"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Nuakšott",
+    "en": "Nouakchott",
+    "lat": 18.08,
+    "lon": -15.98
+   },
+   "region": "waf",
+   "continent": "africa",
+   "neighbors": [
+    "DZ",
+    "EH",
+    "ML",
+    "SN"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 7614,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: železná ruda, zlato, ryby",
+     "en": "Main exports: iron ore, gold, fish",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "MU",
+   "type": "S",
+   "name": {
+    "cs": "Mauricius",
+    "en": "Mauritius"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Port Louis",
+    "en": "Port Louis",
+    "lat": -20.16,
+    "lon": 57.5
+   },
+   "region": "eaf",
+   "continent": "africa",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "SADC"
+   ],
+   "gdp": {
+    "value": 36239,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "MA",
+   "type": "S",
+   "name": {
+    "cs": "Maroko",
+    "en": "Morocco"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Rabat",
+    "en": "Rabat",
+    "lat": 34.02,
+    "lon": -6.83
+   },
+   "gen": "Rabatu",
+   "region": "naf",
+   "continent": "africa",
+   "neighbors": [
+    "DZ",
+    "EH"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 11215,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "Největší zásoby fosfátů na světě",
+     "en": "World's largest phosphate rock reserves",
+     "src": "USGS",
+     "year": 2024
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: automobily, hnojiva, fosforečnany",
+     "en": "Main exports: cars, fertilizers, phosphates",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "MZ",
+   "type": "S",
+   "name": {
+    "cs": "Mosambik",
+    "en": "Mozambique"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Maputo",
+    "en": "Maputo",
+    "lat": -25.97,
+    "lon": 32.57
+   },
+   "region": "eaf",
+   "continent": "africa",
+   "neighbors": [
+    "MW",
+    "SZ",
+    "TZ",
+    "ZA",
+    "ZM",
+    "ZW"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "SADC"
+   ],
+   "gdp": {
+    "value": 1704,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: uhlí, hliník",
+     "en": "Main exports: coal, aluminium",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "NA",
+   "type": "S",
+   "name": {
+    "cs": "Namibie",
+    "en": "Namibia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Windhoek",
+    "en": "Windhoek",
+    "lat": -22.56,
+    "lon": 17.08
+   },
+   "region": "saf",
+   "continent": "africa",
+   "neighbors": [
+    "AO",
+    "BW",
+    "ZA",
+    "ZM"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "SADC",
+    "SACU"
+   ],
+   "gdp": {
+    "value": 11986,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "NE",
+   "type": "S",
+   "name": {
+    "cs": "Niger",
+    "en": "Niger"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Niamey",
+    "en": "Niamey",
+    "lat": 13.51,
+    "lon": 2.11
+   },
+   "region": "waf",
+   "continent": "africa",
+   "neighbors": [
+    "BF",
+    "BJ",
+    "DZ",
+    "LY",
+    "ML",
+    "NG",
+    "TD"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "AES",
+    "UEMOA"
+   ],
+   "gdp": {
+    "value": 2175,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "NG",
+   "type": "S",
+   "name": {
+    "cs": "Nigérie",
+    "en": "Nigeria"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Abuja",
+    "en": "Abuja",
+    "lat": 9.08,
+    "lon": 7.4
+   },
+   "region": "waf",
+   "continent": "africa",
+   "neighbors": [
+    "BJ",
+    "CM",
+    "NE",
+    "TD"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OPEC",
+    "ECOWAS"
+   ],
+   "gdp": {
+    "value": 9532,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ropa, zemní plyn",
+     "en": "Main exports: crude petroleum, natural gas",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "RW",
+   "type": "S",
+   "name": {
+    "cs": "Rwanda",
+    "en": "Rwanda"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Kigali",
+    "en": "Kigali",
+    "lat": -1.94,
+    "lon": 30.06
+   },
+   "region": "eaf",
+   "continent": "africa",
+   "neighbors": [
+    "BI",
+    "CD",
+    "TZ",
+    "UG"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EAC"
+   ],
+   "gdp": {
+    "value": 4164,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "ST",
+   "type": "S",
+   "name": {
+    "cs": "Svatý Tomáš a Princův ostrov",
+    "en": "São Tomé and Príncipe"
+   },
+   "aliases": {
+    "cs": [
+     "Sao Tome a Principe"
+    ],
+    "en": [
+     "Sao Tome and Principe"
+    ]
+   },
+   "capital": {
+    "cs": "São Tomé",
+    "en": "São Tomé",
+    "lat": 0.34,
+    "lon": 6.73
+   },
+   "region": "maf",
+   "continent": "africa",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": {
+    "value": 6388,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "SN",
+   "type": "S",
+   "name": {
+    "cs": "Senegal",
+    "en": "Senegal"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Dakar",
+    "en": "Dakar",
+    "lat": 14.72,
+    "lon": -17.47
+   },
+   "region": "waf",
+   "continent": "africa",
+   "neighbors": [
+    "GM",
+    "GN",
+    "GW",
+    "ML",
+    "MR"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "ECOWAS",
+    "UEMOA"
+   ],
+   "gdp": {
+    "value": 6184,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "SC",
+   "type": "S",
+   "name": {
+    "cs": "Seychely",
+    "en": "Seychelles"
+   },
+   "aliases": {
+    "cs": [
+     "Seychelské ostrovy"
+    ],
+    "en": []
+   },
+   "capital": {
+    "cs": "Victoria",
+    "en": "Victoria",
+    "lat": -4.62,
+    "lon": 55.45
+   },
+   "region": "eaf",
+   "continent": "africa",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "SADC"
+   ],
+   "gdp": {
+    "value": 35854,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "SL",
+   "type": "S",
+   "name": {
+    "cs": "Sierra Leone",
+    "en": "Sierra Leone"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Freetown",
+    "en": "Freetown",
+    "lat": 8.48,
+    "lon": -13.23
+   },
+   "region": "waf",
+   "continent": "africa",
+   "neighbors": [
+    "GN",
+    "LR"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "ECOWAS"
+   ],
+   "gdp": {
+    "value": 3717,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "SO",
+   "type": "S",
+   "name": {
+    "cs": "Somálsko",
+    "en": "Somalia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Mogadišu",
+    "en": "Mogadishu",
+    "lat": 2.05,
+    "lon": 45.32
+   },
+   "region": "eaf",
+   "continent": "africa",
+   "neighbors": [
+    "DJ",
+    "ET",
+    "KE"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EAC"
+   ],
+   "gdp": {
+    "value": 1659,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "ZA",
+   "type": "S",
+   "name": {
+    "cs": "Jihoafrická republika",
+    "en": "South Africa"
+   },
+   "aliases": {
+    "cs": [
+     "JAR"
+    ],
+    "en": [
+     "RSA",
+     "Republic of South Africa"
+    ]
+   },
+   "capital": {
+    "cs": "Pretorie",
+    "en": "Pretoria",
+    "lat": -25.75,
+    "lon": 28.19
+   },
+   "region": "saf",
+   "continent": "africa",
+   "neighbors": [
+    "BW",
+    "LS",
+    "MZ",
+    "NA",
+    "SZ",
+    "ZW"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "G20",
+    "BRICS",
+    "SADC",
+    "SACU"
+   ],
+   "gdp": {
+    "value": 16540,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "1. producent platiny na světě",
+     "en": "World's No. 1 platinum producer",
+     "src": "USGS",
+     "year": 2024
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: zlato, platina, uhlí",
+     "en": "Main exports: gold, platinum, coal",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "SS",
+   "type": "S",
+   "name": {
+    "cs": "Jižní Súdán",
+    "en": "South Sudan"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Džuba",
+    "en": "Juba",
+    "lat": 4.85,
+    "lon": 31.58
+   },
+   "region": "eaf",
+   "continent": "africa",
+   "neighbors": [
+    "CD",
+    "CF",
+    "ET",
+    "KE",
+    "SD",
+    "UG"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EAC"
+   ],
+   "gdp": null,
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ropa",
+     "en": "Main exports: crude petroleum",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "SD",
+   "type": "S",
+   "name": {
+    "cs": "Súdán",
+    "en": "Sudan"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Chartúm",
+    "en": "Khartoum",
+    "lat": 15.5,
+    "lon": 32.56
+   },
+   "region": "naf",
+   "continent": "africa",
+   "neighbors": [
+    "CF",
+    "EG",
+    "ER",
+    "ET",
+    "LY",
+    "SS",
+    "TD"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 2192,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "TZ",
+   "type": "S",
+   "name": {
+    "cs": "Tanzanie",
+    "en": "Tanzania"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Dodoma",
+    "en": "Dodoma",
+    "lat": -6.16,
+    "lon": 35.75
+   },
+   "region": "eaf",
+   "continent": "africa",
+   "neighbors": [
+    "BI",
+    "CD",
+    "KE",
+    "MW",
+    "MZ",
+    "RW",
+    "UG",
+    "ZM"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "SADC",
+    "EAC"
+   ],
+   "gdp": {
+    "value": 4471,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "TG",
+   "type": "S",
+   "name": {
+    "cs": "Togo",
+    "en": "Togo"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Lomé",
+    "en": "Lomé",
+    "lat": 6.13,
+    "lon": 1.22
+   },
+   "region": "waf",
+   "continent": "africa",
+   "neighbors": [
+    "BF",
+    "BJ",
+    "GH"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "ECOWAS",
+    "UEMOA"
+   ],
+   "gdp": {
+    "value": 4079,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "TN",
+   "type": "S",
+   "name": {
+    "cs": "Tunisko",
+    "en": "Tunisia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Tunis",
+    "en": "Tunis",
+    "lat": 36.81,
+    "lon": 10.18
+   },
+   "region": "naf",
+   "continent": "africa",
+   "neighbors": [
+    "DZ",
+    "LY"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 15233,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "UG",
+   "type": "S",
+   "name": {
+    "cs": "Uganda",
+    "en": "Uganda"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Kampala",
+    "en": "Kampala",
+    "lat": 0.35,
+    "lon": 32.58
+   },
+   "region": "eaf",
+   "continent": "africa",
+   "neighbors": [
+    "CD",
+    "KE",
+    "RW",
+    "SS",
+    "TZ"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EAC"
+   ],
+   "gdp": {
+    "value": 3488,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "ZM",
+   "type": "S",
+   "name": {
+    "cs": "Zambie",
+    "en": "Zambia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Lusaka",
+    "en": "Lusaka",
+    "lat": -15.39,
+    "lon": 28.32
+   },
+   "region": "eaf",
+   "continent": "africa",
+   "neighbors": [
+    "AO",
+    "CD",
+    "MW",
+    "MZ",
+    "NA",
+    "TZ",
+    "ZW"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "SADC"
+   ],
+   "gdp": {
+    "value": 4448,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: měď",
+     "en": "Main exports: copper",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "ZW",
+   "type": "S",
+   "name": {
+    "cs": "Zimbabwe",
+    "en": "Zimbabwe"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Harare",
+    "en": "Harare",
+    "lat": -17.83,
+    "lon": 31.05
+   },
+   "region": "eaf",
+   "continent": "africa",
+   "neighbors": [
+    "BW",
+    "MZ",
+    "ZA",
+    "ZM"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "SADC"
+   ],
+   "gdp": {
+    "value": 6485,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "AG",
+   "type": "S",
+   "name": {
+    "cs": "Antigua a Barbuda",
+    "en": "Antigua and Barbuda"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Saint John's",
+    "en": "Saint John's",
+    "lat": 17.12,
+    "lon": -61.85
+   },
+   "region": "car",
+   "continent": "namerica",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "CARICOM"
+   ],
+   "gdp": {
+    "value": 34835,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "AR",
+   "type": "S",
+   "name": {
+    "cs": "Argentina",
+    "en": "Argentina"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Buenos Aires",
+    "en": "Buenos Aires",
+    "lat": -34.6,
+    "lon": -58.38
+   },
+   "region": "sam",
+   "continent": "samerica",
+   "neighbors": [
+    "BO",
+    "BR",
+    "CL",
+    "PY",
+    "UY"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "G20",
+    "MERCOSUR"
+   ],
+   "gdp": {
+    "value": 32616,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: sójový šrot, kukuřice, sójový olej",
+     "en": "Main exports: soybean meal, corn, soybean oil",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "BS",
+   "type": "S",
+   "name": {
+    "cs": "Bahamy",
+    "en": "Bahamas"
+   },
+   "aliases": {
+    "cs": [
+     "Bahamské ostrovy"
+    ],
+    "en": [
+     "The Bahamas"
+    ]
+   },
+   "capital": {
+    "cs": "Nassau",
+    "en": "Nassau",
+    "lat": 25.05,
+    "lon": -77.35
+   },
+   "region": "car",
+   "continent": "namerica",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "CARICOM"
+   ],
+   "gdp": {
+    "value": 46120,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "BB",
+   "type": "S",
+   "name": {
+    "cs": "Barbados",
+    "en": "Barbados"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Bridgetown",
+    "en": "Bridgetown",
+    "lat": 13.1,
+    "lon": -59.62
+   },
+   "region": "car",
+   "continent": "namerica",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "CARICOM"
+   ],
+   "gdp": {
+    "value": 25906,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "BZ",
+   "type": "S",
+   "name": {
+    "cs": "Belize",
+    "en": "Belize"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Belmopan",
+    "en": "Belmopan",
+    "lat": 17.25,
+    "lon": -88.77
+   },
+   "region": "cam",
+   "continent": "namerica",
+   "neighbors": [
+    "GT",
+    "MX"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "CARICOM"
+   ],
+   "gdp": {
+    "value": 14849,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "BO",
+   "type": "S",
+   "name": {
+    "cs": "Bolívie",
+    "en": "Bolivia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Sucre",
+    "en": "Sucre",
+    "lat": -19.04,
+    "lon": -65.26
+   },
+   "region": "sam",
+   "continent": "samerica",
+   "neighbors": [
+    "AR",
+    "BR",
+    "CL",
+    "PE",
+    "PY"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "MERCOSUR",
+    "CAN"
+   ],
+   "gdp": {
+    "value": 12873,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: zlato, zemní plyn, zinek",
+     "en": "Main exports: gold, natural gas, zinc",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "BR",
+   "type": "S",
+   "name": {
+    "cs": "Brazílie",
+    "en": "Brazil"
+   },
+   "aliases": {
+    "cs": [],
+    "en": [
+     "Brasil"
+    ]
+   },
+   "capital": {
+    "cs": "Brasília",
+    "en": "Brasília",
+    "lat": -15.79,
+    "lon": -47.88
+   },
+   "region": "sam",
+   "continent": "samerica",
+   "neighbors": [
+    "AR",
+    "BO",
+    "CO",
+    "GF",
+    "GY",
+    "PE",
+    "PY",
+    "SR",
+    "UY",
+    "VE"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "G20",
+    "BRICS",
+    "MERCOSUR"
+   ],
+   "gdp": {
+    "value": 23433,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "1. producent kávy, sóji a cukrové třtiny",
+     "en": "World's No. 1 producer of coffee, soybeans and sugar cane",
+     "src": "FAO",
+     "year": 2022
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: sójové boby, železná ruda, ropa",
+     "en": "Main exports: soybeans, iron ore, crude petroleum",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "CA",
+   "type": "S",
+   "name": {
+    "cs": "Kanada",
+    "en": "Canada"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Ottawa",
+    "en": "Ottawa",
+    "lat": 45.42,
+    "lon": -75.7
+   },
+   "region": "nam",
+   "continent": "namerica",
+   "neighbors": [
+    "US"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OECD",
+    "G7",
+    "G20",
+    "CPTPP",
+    "APEC",
+    "USMCA"
+   ],
+   "gdp": {
+    "value": 66783,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "1. producent potaše na světě",
+     "en": "World's No. 1 potash producer",
+     "src": "USGS",
+     "year": 2024
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ropa, automobily, zemní plyn",
+     "en": "Main exports: crude petroleum, cars, natural gas",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "CL",
+   "type": "S",
+   "name": {
+    "cs": "Chile",
+    "en": "Chile"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Santiago",
+    "en": "Santiago",
+    "lat": -33.45,
+    "lon": -70.67
+   },
+   "region": "sam",
+   "continent": "samerica",
+   "neighbors": [
+    "AR",
+    "BO",
+    "PE"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OECD",
+    "CPTPP",
+    "APEC",
+    "PACIFIC"
+   ],
+   "gdp": {
+    "value": 37774,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "1. producent mědi na světě",
+     "en": "World's No. 1 copper producer",
+     "src": "USGS",
+     "year": 2024
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: měď (ruda i rafinovaná), lithium",
+     "en": "Main exports: copper (ore and refined), lithium",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "CO",
+   "type": "S",
+   "name": {
+    "cs": "Kolumbie",
+    "en": "Colombia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Bogotá",
+    "en": "Bogotá",
+    "lat": 4.71,
+    "lon": -74.07
+   },
+   "region": "sam",
+   "continent": "samerica",
+   "neighbors": [
+    "BR",
+    "EC",
+    "PA",
+    "PE",
+    "VE"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OECD",
+    "CAN",
+    "PACIFIC"
+   ],
+   "gdp": {
+    "value": 22625,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ropa, uhlí, káva",
+     "en": "Main exports: crude petroleum, coal, coffee",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "CR",
+   "type": "S",
+   "name": {
+    "cs": "Kostarika",
+    "en": "Costa Rica"
+   },
+   "aliases": {
+    "cs": [
+     "Costa Rica"
+    ],
+    "en": []
+   },
+   "capital": {
+    "cs": "San José",
+    "en": "San José",
+    "lat": 9.93,
+    "lon": -84.08
+   },
+   "region": "cam",
+   "continent": "namerica",
+   "neighbors": [
+    "NI",
+    "PA"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OECD"
+   ],
+   "gdp": {
+    "value": 33815,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "CU",
+   "type": "S",
+   "name": {
+    "cs": "Kuba",
+    "en": "Cuba"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Havana",
+    "en": "Havana",
+    "lat": 23.11,
+    "lon": -82.37
+   },
+   "region": "car",
+   "continent": "namerica",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "DM",
+   "type": "S",
+   "name": {
+    "cs": "Dominika",
+    "en": "Dominica"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Roseau",
+    "en": "Roseau",
+    "lat": 15.3,
+    "lon": -61.39
+   },
+   "region": "car",
+   "continent": "namerica",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "CARICOM"
+   ],
+   "gdp": {
+    "value": 22861,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "DO",
+   "type": "S",
+   "name": {
+    "cs": "Dominikánská republika",
+    "en": "Dominican Republic"
+   },
+   "aliases": {
+    "cs": [
+     "Dominikána"
+    ],
+    "en": []
+   },
+   "capital": {
+    "cs": "Santo Domingo",
+    "en": "Santo Domingo",
+    "lat": 18.49,
+    "lon": -69.93
+   },
+   "region": "car",
+   "continent": "namerica",
+   "neighbors": [
+    "HT"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 28721,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "EC",
+   "type": "S",
+   "name": {
+    "cs": "Ekvádor",
+    "en": "Ecuador"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Quito",
+    "en": "Quito",
+    "lat": -0.18,
+    "lon": -78.47
+   },
+   "region": "sam",
+   "continent": "samerica",
+   "neighbors": [
+    "CO",
+    "PE"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "CAN"
+   ],
+   "gdp": {
+    "value": 16757,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ropa, krevety, banány",
+     "en": "Main exports: crude petroleum, shrimp, bananas",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "SV",
+   "type": "S",
+   "name": {
+    "cs": "Salvador",
+    "en": "El Salvador"
+   },
+   "aliases": {
+    "cs": [
+     "El Salvador"
+    ],
+    "en": [
+     "Salvador"
+    ]
+   },
+   "capital": {
+    "cs": "San Salvador",
+    "en": "San Salvador",
+    "lat": 13.69,
+    "lon": -89.22
+   },
+   "region": "cam",
+   "continent": "namerica",
+   "neighbors": [
+    "GT",
+    "HN"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 14101,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "GD",
+   "type": "S",
+   "name": {
+    "cs": "Grenada",
+    "en": "Grenada"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Saint George's",
+    "en": "Saint George's",
+    "lat": 12.06,
+    "lon": -61.75
+   },
+   "region": "car",
+   "continent": "namerica",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "CARICOM"
+   ],
+   "gdp": {
+    "value": 21791,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "GT",
+   "type": "S",
+   "name": {
+    "cs": "Guatemala",
+    "en": "Guatemala"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Guatemala",
+    "en": "Guatemala City",
+    "lat": 14.63,
+    "lon": -90.51
+   },
+   "region": "cam",
+   "continent": "namerica",
+   "neighbors": [
+    "BZ",
+    "HN",
+    "MX",
+    "SV"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 15197,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "GY",
+   "type": "S",
+   "name": {
+    "cs": "Guyana",
+    "en": "Guyana"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Georgetown",
+    "en": "Georgetown",
+    "lat": 6.8,
+    "lon": -58.16
+   },
+   "region": "sam",
+   "continent": "samerica",
+   "neighbors": [
+    "BR",
+    "SR",
+    "VE"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "CARICOM"
+   ],
+   "gdp": {
+    "value": 97877,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ropa, zlato",
+     "en": "Main exports: crude petroleum, gold",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "HT",
+   "type": "S",
+   "name": {
+    "cs": "Haiti",
+    "en": "Haiti"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Port-au-Prince",
+    "en": "Port-au-Prince",
+    "lat": 18.59,
+    "lon": -72.31
+   },
+   "region": "car",
+   "continent": "namerica",
+   "neighbors": [
+    "DO"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "CARICOM"
+   ],
+   "gdp": {
+    "value": 3134,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "HN",
+   "type": "S",
+   "name": {
+    "cs": "Honduras",
+    "en": "Honduras"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Tegucigalpa",
+    "en": "Tegucigalpa",
+    "lat": 14.07,
+    "lon": -87.19
+   },
+   "region": "cam",
+   "continent": "namerica",
+   "neighbors": [
+    "GT",
+    "NI",
+    "SV"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 7871,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "JM",
+   "type": "S",
+   "name": {
+    "cs": "Jamajka",
+    "en": "Jamaica"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Kingston",
+    "en": "Kingston",
+    "lat": 18.02,
+    "lon": -76.8
+   },
+   "region": "car",
+   "continent": "namerica",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "CARICOM"
+   ],
+   "gdp": {
+    "value": 13307,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: oxid hlinitý (alumina), ropné produkty",
+     "en": "Main exports: aluminium oxide (alumina), refined petroleum",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "MX",
+   "type": "S",
+   "name": {
+    "cs": "Mexiko",
+    "en": "Mexico"
+   },
+   "aliases": {
+    "cs": [
+     "Spojené státy mexické"
+    ],
+    "en": [
+     "United Mexican States"
+    ]
+   },
+   "capital": {
+    "cs": "Ciudad de México",
+    "en": "Mexico City",
+    "lat": 19.43,
+    "lon": -99.13
+   },
+   "region": "cam",
+   "continent": "namerica",
+   "neighbors": [
+    "BZ",
+    "GT",
+    "US"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OECD",
+    "G20",
+    "CPTPP",
+    "APEC",
+    "USMCA",
+    "PACIFIC"
+   ],
+   "gdp": {
+    "value": 25902,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "1. producent stříbra na světě",
+     "en": "World's No. 1 silver producer",
+     "src": "USGS",
+     "year": 2024
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: automobily, počítače, ropa",
+     "en": "Main exports: cars, computers, crude petroleum",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "NI",
+   "type": "S",
+   "name": {
+    "cs": "Nikaragua",
+    "en": "Nicaragua"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Managua",
+    "en": "Managua",
+    "lat": 12.11,
+    "lon": -86.24
+   },
+   "region": "cam",
+   "continent": "namerica",
+   "neighbors": [
+    "CR",
+    "HN"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 9284,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "PA",
+   "type": "S",
+   "name": {
+    "cs": "Panama",
+    "en": "Panama"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Panama",
+    "en": "Panama City",
+    "lat": 8.98,
+    "lon": -79.52
+   },
+   "region": "cam",
+   "continent": "namerica",
+   "neighbors": [
+    "CO",
+    "CR"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 43913,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "PY",
+   "type": "S",
+   "name": {
+    "cs": "Paraguay",
+    "en": "Paraguay"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Asunción",
+    "en": "Asunción",
+    "lat": -25.26,
+    "lon": -57.58
+   },
+   "region": "sam",
+   "continent": "samerica",
+   "neighbors": [
+    "AR",
+    "BO",
+    "BR"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "MERCOSUR"
+   ],
+   "gdp": {
+    "value": 20181,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: sójové boby, elektřina",
+     "en": "Main exports: soybeans, electricity",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "PE",
+   "type": "S",
+   "name": {
+    "cs": "Peru",
+    "en": "Peru"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Lima",
+    "en": "Lima",
+    "lat": -12.05,
+    "lon": -77.04
+   },
+   "region": "sam",
+   "continent": "samerica",
+   "neighbors": [
+    "BO",
+    "BR",
+    "CL",
+    "CO",
+    "EC"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "CPTPP",
+    "APEC",
+    "CAN",
+    "PACIFIC"
+   ],
+   "gdp": {
+    "value": 18816,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: měděná ruda, zlato",
+     "en": "Main exports: copper ore, gold",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "KN",
+   "type": "S",
+   "name": {
+    "cs": "Svatý Kryštof a Nevis",
+    "en": "Saint Kitts and Nevis"
+   },
+   "aliases": {
+    "cs": [],
+    "en": [
+     "St Kitts and Nevis"
+    ]
+   },
+   "capital": {
+    "cs": "Basseterre",
+    "en": "Basseterre",
+    "lat": 17.3,
+    "lon": -62.72
+   },
+   "region": "car",
+   "continent": "namerica",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "CARICOM"
+   ],
+   "gdp": {
+    "value": 36574,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "LC",
+   "type": "S",
+   "name": {
+    "cs": "Svatá Lucie",
+    "en": "Saint Lucia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": [
+     "St Lucia"
+    ]
+   },
+   "capital": {
+    "cs": "Castries",
+    "en": "Castries",
+    "lat": 14.01,
+    "lon": -60.99
+   },
+   "region": "car",
+   "continent": "namerica",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "CARICOM"
+   ],
+   "gdp": {
+    "value": 28674,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "VC",
+   "type": "S",
+   "name": {
+    "cs": "Svatý Vincenc a Grenadiny",
+    "en": "Saint Vincent and the Grenadines"
+   },
+   "aliases": {
+    "cs": [],
+    "en": [
+     "St Vincent and the Grenadines"
+    ]
+   },
+   "capital": {
+    "cs": "Kingstown",
+    "en": "Kingstown",
+    "lat": 13.16,
+    "lon": -61.23
+   },
+   "region": "car",
+   "continent": "namerica",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "CARICOM"
+   ],
+   "gdp": {
+    "value": 22634,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "SR",
+   "type": "S",
+   "name": {
+    "cs": "Surinam",
+    "en": "Suriname"
+   },
+   "aliases": {
+    "cs": [],
+    "en": [
+     "Surinam"
+    ]
+   },
+   "capital": {
+    "cs": "Paramaribo",
+    "en": "Paramaribo",
+    "lat": 5.85,
+    "lon": -55.2
+   },
+   "region": "sam",
+   "continent": "samerica",
+   "neighbors": [
+    "BR",
+    "GF",
+    "GY"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "CARICOM"
+   ],
+   "gdp": {
+    "value": 22992,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: zlato",
+     "en": "Main exports: gold",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "TT",
+   "type": "S",
+   "name": {
+    "cs": "Trinidad a Tobago",
+    "en": "Trinidad and Tobago"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Port of Spain",
+    "en": "Port of Spain",
+    "lat": 10.66,
+    "lon": -61.51
+   },
+   "region": "car",
+   "continent": "namerica",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "CARICOM"
+   ],
+   "gdp": {
+    "value": 37335,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: zemní plyn, amoniak, ropné produkty",
+     "en": "Main exports: natural gas, ammonia, refined petroleum",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "US",
+   "type": "S",
+   "name": {
+    "cs": "Spojené státy americké",
+    "en": "United States"
+   },
+   "aliases": {
+    "cs": [
+     "USA",
+     "Spojené státy",
+     "Amerika"
+    ],
+    "en": [
+     "USA",
+     "US",
+     "United States of America",
+     "America"
+    ]
+   },
+   "capital": {
+    "cs": "Washington",
+    "en": "Washington, D.C.",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "gen": "Washingtonu",
+   "region": "nam",
+   "continent": "namerica",
+   "neighbors": [
+    "CA",
+    "MX"
+   ],
+   "dependents": [
+    "PR",
+    "GU",
+    "VI",
+    "AS",
+    "MP"
+   ],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OECD",
+    "G7",
+    "G20",
+    "APEC",
+    "USMCA"
+   ],
+   "gdp": {
+    "value": 90027,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "Největší ekonomika světa (nominální HDP)",
+     "en": "World's largest economy (nominal GDP)",
+     "src": "World Bank",
+     "year": 2023
+    },
+    {
+     "kind": "rank",
+     "cs": "1. producent ropy a zemního plynu",
+     "en": "World's No. 1 producer of crude oil and natural gas",
+     "src": "EIA",
+     "year": 2023
+    },
+    {
+     "kind": "rank",
+     "cs": "1. vývozce LNG na světě",
+     "en": "World's No. 1 LNG exporter",
+     "src": "EIA",
+     "year": 2023
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ropné produkty, ropa, zemní plyn",
+     "en": "Main exports: refined petroleum, crude petroleum, natural gas",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "UY",
+   "type": "S",
+   "name": {
+    "cs": "Uruguay",
+    "en": "Uruguay"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Montevideo",
+    "en": "Montevideo",
+    "lat": -34.9,
+    "lon": -56.16
+   },
+   "region": "sam",
+   "continent": "samerica",
+   "neighbors": [
+    "AR",
+    "BR"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "MERCOSUR"
+   ],
+   "gdp": {
+    "value": 38315,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: hovězí maso, buničina, sója",
+     "en": "Main exports: beef, wood pulp, soybeans",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "VE",
+   "type": "S",
+   "name": {
+    "cs": "Venezuela",
+    "en": "Venezuela"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Caracas",
+    "en": "Caracas",
+    "lat": 10.48,
+    "lon": -66.9
+   },
+   "region": "sam",
+   "continent": "samerica",
+   "neighbors": [
+    "BR",
+    "CO",
+    "GY"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OPEC"
+   ],
+   "gdp": null,
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ropa",
+     "en": "Main exports: crude petroleum",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "AU",
+   "type": "S",
+   "name": {
+    "cs": "Austrálie",
+    "en": "Australia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Canberra",
+    "en": "Canberra",
+    "lat": -35.28,
+    "lon": 149.13
+   },
+   "gen": "Canberry",
+   "region": "anz",
+   "continent": "oceania",
+   "neighbors": [],
+   "dependents": [
+    "CX",
+    "CC",
+    "NF",
+    "HM"
+   ],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OECD",
+    "G20",
+    "RCEP",
+    "CPTPP",
+    "APEC"
+   ],
+   "gdp": {
+    "value": 72198,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "1. vývozce železné rudy a 1. producent lithia",
+     "en": "World's No. 1 iron ore exporter and lithium producer",
+     "src": "OEC; USGS",
+     "year": 2024
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: železná ruda, uhlí, zemní plyn (LNG)",
+     "en": "Main exports: iron ore, coal, natural gas (LNG)",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "FJ",
+   "type": "S",
+   "name": {
+    "cs": "Fidži",
+    "en": "Fiji"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Suva",
+    "en": "Suva",
+    "lat": -18.14,
+    "lon": 178.44
+   },
+   "region": "mel",
+   "continent": "oceania",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 16287,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "KI",
+   "type": "S",
+   "name": {
+    "cs": "Kiribati",
+    "en": "Kiribati"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Jižní Tarawa",
+    "en": "South Tarawa",
+    "lat": 1.33,
+    "lon": 172.98
+   },
+   "region": "mic",
+   "continent": "oceania",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": {
+    "value": 3904,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "MH",
+   "type": "S",
+   "name": {
+    "cs": "Marshallovy ostrovy",
+    "en": "Marshall Islands"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Majuro",
+    "en": "Majuro",
+    "lat": 7.09,
+    "lon": 171.38
+   },
+   "region": "mic",
+   "continent": "oceania",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": {
+    "value": 8867,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "FM",
+   "type": "S",
+   "name": {
+    "cs": "Mikronésie",
+    "en": "Micronesia"
+   },
+   "aliases": {
+    "cs": [
+     "Federativní státy Mikronésie"
+    ],
+    "en": [
+     "Federated States of Micronesia"
+    ]
+   },
+   "capital": {
+    "cs": "Palikir",
+    "en": "Palikir",
+    "lat": 6.92,
+    "lon": 158.16
+   },
+   "region": "mic",
+   "continent": "oceania",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": {
+    "value": 4678,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "NR",
+   "type": "S",
+   "name": {
+    "cs": "Nauru",
+    "en": "Nauru"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Yaren",
+    "en": "Yaren",
+    "lat": -0.55,
+    "lon": 166.92
+   },
+   "region": "mic",
+   "continent": "oceania",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": {
+    "value": 14200,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "NZ",
+   "type": "S",
+   "name": {
+    "cs": "Nový Zéland",
+    "en": "New Zealand"
+   },
+   "aliases": {
+    "cs": [],
+    "en": [
+     "Aotearoa"
+    ]
+   },
+   "capital": {
+    "cs": "Wellington",
+    "en": "Wellington",
+    "lat": -41.29,
+    "lon": 174.78
+   },
+   "gen": "Wellingtonu",
+   "region": "anz",
+   "continent": "oceania",
+   "neighbors": [],
+   "dependents": [
+    "CK",
+    "NU",
+    "TK"
+   ],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OECD",
+    "RCEP",
+    "CPTPP",
+    "APEC"
+   ],
+   "gdp": {
+    "value": 57350,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "rank",
+     "cs": "1. vývozce sušeného mléka na světě",
+     "en": "World's No. 1 milk powder exporter",
+     "src": "OEC",
+     "year": 2022
+    },
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: mléčné výrobky, maso, dřevo",
+     "en": "Main exports: dairy products, meat, wood",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "PW",
+   "type": "S",
+   "name": {
+    "cs": "Palau",
+    "en": "Palau"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Ngerulmud",
+    "en": "Ngerulmud",
+    "lat": 7.5,
+    "lon": 134.62
+   },
+   "region": "mic",
+   "continent": "oceania",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": {
+    "value": 22978,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "PG",
+   "type": "S",
+   "name": {
+    "cs": "Papua-Nová Guinea",
+    "en": "Papua New Guinea"
+   },
+   "aliases": {
+    "cs": [
+     "Papua Nová Guinea"
+    ],
+    "en": [
+     "PNG"
+    ]
+   },
+   "capital": {
+    "cs": "Port Moresby",
+    "en": "Port Moresby",
+    "lat": -9.44,
+    "lon": 147.18
+   },
+   "region": "mel",
+   "continent": "oceania",
+   "neighbors": [
+    "ID"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "APEC"
+   ],
+   "gdp": {
+    "value": 5243,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: zlato, zemní plyn (LNG), měď",
+     "en": "Main exports: gold, natural gas (LNG), copper",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "WS",
+   "type": "S",
+   "name": {
+    "cs": "Samoa",
+    "en": "Samoa"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Apia",
+    "en": "Apia",
+    "lat": -13.83,
+    "lon": -171.76
+   },
+   "region": "pol",
+   "continent": "oceania",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 9319,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "SB",
+   "type": "S",
+   "name": {
+    "cs": "Šalamounovy ostrovy",
+    "en": "Solomon Islands"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Honiara",
+    "en": "Honiara",
+    "lat": -9.43,
+    "lon": 159.95
+   },
+   "region": "mel",
+   "continent": "oceania",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 2788,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: surové dřevo",
+     "en": "Main exports: rough wood",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "TO",
+   "type": "S",
+   "name": {
+    "cs": "Tonga",
+    "en": "Tonga"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Nukualofa",
+    "en": "Nukuʻalofa",
+    "lat": -21.14,
+    "lon": -175.2
+   },
+   "region": "pol",
+   "continent": "oceania",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": {
+    "value": 8832,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "TV",
+   "type": "S",
+   "name": {
+    "cs": "Tuvalu",
+    "en": "Tuvalu"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Funafuti",
+    "en": "Funafuti",
+    "lat": -8.52,
+    "lon": 179.2
+   },
+   "region": "pol",
+   "continent": "oceania",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": {
+    "value": 7263,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "VU",
+   "type": "S",
+   "name": {
+    "cs": "Vanuatu",
+    "en": "Vanuatu"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Port Vila",
+    "en": "Port Vila",
+    "lat": -17.73,
+    "lon": 168.32
+   },
+   "region": "mel",
+   "continent": "oceania",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 4552,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "GL",
+   "type": "T",
+   "owner": "DK",
+   "name": {
+    "cs": "Grónsko",
+    "en": "Greenland"
+   },
+   "aliases": {
+    "cs": [],
+    "en": [
+     "Kalaallit Nunaat"
+    ]
+   },
+   "capital": {
+    "cs": "Nuuk",
+    "en": "Nuuk",
+    "lat": 64.18,
+    "lon": -51.72
+   },
+   "gen": "Grónska",
+   "region": "nam",
+   "continent": "namerica",
+   "status": "dk-at",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OCT"
+   ],
+   "gdp": {
+    "value": 78906,
+    "year": 2023,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ryby a mořské plody (přes 90 % vývozu)",
+     "en": "Main exports: fish and seafood (over 90% of exports)",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "FO",
+   "type": "T",
+   "owner": "DK",
+   "name": {
+    "cs": "Faerské ostrovy",
+    "en": "Faroe Islands"
+   },
+   "aliases": {
+    "cs": [
+     "Faery"
+    ],
+    "en": [
+     "Faroes"
+    ]
+   },
+   "capital": {
+    "cs": "Tórshavn",
+    "en": "Tórshavn",
+    "lat": 62.01,
+    "lon": -6.77
+   },
+   "gen": "Faerských ostrovů",
+   "region": "neu",
+   "continent": "europe",
+   "status": "dk-at",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": {
+    "value": 85738,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: ryby a rybí výrobky (přes 90 % vývozu)",
+     "en": "Main exports: fish and fish products (over 90% of exports)",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "PR",
+   "type": "T",
+   "owner": "US",
+   "name": {
+    "cs": "Portoriko",
+    "en": "Puerto Rico"
+   },
+   "aliases": {
+    "cs": [
+     "Puerto Rico"
+    ],
+    "en": []
+   },
+   "capital": {
+    "cs": "San Juan",
+    "en": "San Juan",
+    "lat": 18.47,
+    "lon": -66.11
+   },
+   "gen": "Portorika",
+   "region": "car",
+   "continent": "namerica",
+   "status": "us-cw",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": {
+    "value": 52196,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "info",
+     "cs": "Hospodářství tahne farmaceutický průmysl",
+     "en": "Economy driven by pharmaceutical manufacturing",
+     "src": "CIA World Factbook",
+     "year": 2024
+    }
+   ]
+  },
+  {
+   "code": "GU",
+   "type": "T",
+   "owner": "US",
+   "name": {
+    "cs": "Guam",
+    "en": "Guam"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Hagåtña",
+    "en": "Hagåtña",
+    "lat": 13.48,
+    "lon": 144.75
+   },
+   "gen": "Guamu",
+   "region": "mic",
+   "continent": "oceania",
+   "status": "us-ui",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "VI",
+   "type": "T",
+   "owner": "US",
+   "name": {
+    "cs": "Americké Panenské ostrovy",
+    "en": "U.S. Virgin Islands"
+   },
+   "aliases": {
+    "cs": [],
+    "en": [
+     "United States Virgin Islands"
+    ]
+   },
+   "capital": {
+    "cs": "Charlotte Amalie",
+    "en": "Charlotte Amalie",
+    "lat": 18.34,
+    "lon": -64.93
+   },
+   "gen": "Amerických Panenských ostrovů",
+   "region": "car",
+   "continent": "namerica",
+   "status": "us-ui",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": {
+    "value": 49785,
+    "year": 2022,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "AS",
+   "type": "T",
+   "owner": "US",
+   "name": {
+    "cs": "Americká Samoa",
+    "en": "American Samoa"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Pago Pago",
+    "en": "Pago Pago",
+    "lat": -14.28,
+    "lon": -170.7
+   },
+   "gen": "Americké Samoy",
+   "region": "pol",
+   "continent": "oceania",
+   "status": "us-ui",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "MP",
+   "type": "T",
+   "owner": "US",
+   "name": {
+    "cs": "Severní Mariany",
+    "en": "Northern Mariana Islands"
+   },
+   "aliases": {
+    "cs": [
+     "Severní Mariánské ostrovy"
+    ],
+    "en": []
+   },
+   "capital": {
+    "cs": "Saipan",
+    "en": "Saipan",
+    "lat": 15.21,
+    "lon": 145.75
+   },
+   "gen": "Severních Marian",
+   "region": "mic",
+   "continent": "oceania",
+   "status": "us-cw",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "NC",
+   "type": "T",
+   "owner": "FR",
+   "name": {
+    "cs": "Nová Kaledonie",
+    "en": "New Caledonia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Nouméa",
+    "en": "Nouméa",
+    "lat": -22.27,
+    "lon": 166.44
+   },
+   "gen": "Nové Kaledonie",
+   "region": "mel",
+   "continent": "oceania",
+   "status": "fr-nc",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OCT"
+   ],
+   "gdp": null,
+   "facts": [
+    {
+     "kind": "export",
+     "cs": "Hlavní vývoz: nikl (ferronikl, niklová ruda)",
+     "en": "Main exports: nickel (ferronickel, nickel ore)",
+     "src": "OEC",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "code": "PF",
+   "type": "T",
+   "owner": "FR",
+   "name": {
+    "cs": "Francouzská Polynésie",
+    "en": "French Polynesia"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Papeete",
+    "en": "Papeete",
+    "lat": -17.53,
+    "lon": -149.57
+   },
+   "gen": "Francouzské Polynésie",
+   "region": "pol",
+   "continent": "oceania",
+   "status": "fr-com",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "OCT"
+   ],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "WF",
+   "type": "T",
+   "owner": "FR",
+   "name": {
+    "cs": "Wallis a Futuna",
+    "en": "Wallis and Futuna"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Mata-Utu",
+    "en": "Mata-Utu",
+    "lat": -13.28,
+    "lon": -176.17
+   },
+   "gen": "Wallisu a Futuny",
+   "region": "pol",
+   "continent": "oceania",
+   "status": "fr-com",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "OCT"
+   ],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "PM",
+   "type": "T",
+   "owner": "FR",
+   "name": {
+    "cs": "Saint-Pierre a Miquelon",
+    "en": "Saint Pierre and Miquelon"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Saint-Pierre",
+    "en": "Saint-Pierre",
+    "lat": 46.78,
+    "lon": -56.18
+   },
+   "gen": "Saint-Pierre a Miquelonu",
+   "region": "nam",
+   "continent": "namerica",
+   "status": "fr-com",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "OCT"
+   ],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "BL",
+   "type": "T",
+   "owner": "FR",
+   "name": {
+    "cs": "Svatý Bartoloměj",
+    "en": "Saint Barthélemy"
+   },
+   "aliases": {
+    "cs": [
+     "Saint-Barthélemy"
+    ],
+    "en": [
+     "St Barts"
+    ]
+   },
+   "capital": {
+    "cs": "Gustavia",
+    "en": "Gustavia",
+    "lat": 17.9,
+    "lon": -62.85
+   },
+   "gen": "Svatého Bartoloměje",
+   "region": "car",
+   "continent": "namerica",
+   "status": "fr-com",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "OCT"
+   ],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "MF",
+   "type": "T",
+   "owner": "FR",
+   "name": {
+    "cs": "Svatý Martin (francouzská část)",
+    "en": "Saint Martin (French part)"
+   },
+   "aliases": {
+    "cs": [
+     "Svatý Martin",
+     "Saint-Martin"
+    ],
+    "en": [
+     "Saint Martin",
+     "Saint-Martin"
+    ]
+   },
+   "capital": {
+    "cs": "Marigot",
+    "en": "Marigot",
+    "lat": 18.07,
+    "lon": -63.08
+   },
+   "gen": "Svatého Martina (francouzské části)",
+   "region": "car",
+   "continent": "namerica",
+   "status": "fr-com",
+   "neighbors": [
+    "SX"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "EUOR"
+   ],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "GF",
+   "type": "T",
+   "owner": "FR",
+   "integral": true,
+   "name": {
+    "cs": "Francouzská Guyana",
+    "en": "French Guiana"
+   },
+   "aliases": {
+    "cs": [
+     "Guyane"
+    ],
+    "en": [
+     "Guyane"
+    ]
+   },
+   "capital": {
+    "cs": "Cayenne",
+    "en": "Cayenne",
+    "lat": 4.92,
+    "lon": -52.33
+   },
+   "gen": "Francouzské Guyany",
+   "region": "sam",
+   "continent": "samerica",
+   "status": "fr-dom",
+   "neighbors": [
+    "BR",
+    "SR"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EUOR"
+   ],
+   "gdp": null,
+   "facts": [
+    {
+     "kind": "info",
+     "cs": "Kosmodrom Kourou – hlavní evropská startovací rampa",
+     "en": "Kourou spaceport – Europe’s main launch site",
+     "src": "ESA",
+     "year": 2024
+    }
+   ]
+  },
+  {
+   "code": "GP",
+   "type": "T",
+   "owner": "FR",
+   "integral": true,
+   "name": {
+    "cs": "Guadeloupe",
+    "en": "Guadeloupe"
+   },
+   "aliases": {
+    "cs": [
+     "Guadalupe"
+    ],
+    "en": []
+   },
+   "capital": {
+    "cs": "Basse-Terre",
+    "en": "Basse-Terre",
+    "lat": 16,
+    "lon": -61.73
+   },
+   "gen": "Guadeloupu",
+   "region": "car",
+   "continent": "namerica",
+   "status": "fr-dom",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "EUOR"
+   ],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "MQ",
+   "type": "T",
+   "owner": "FR",
+   "integral": true,
+   "name": {
+    "cs": "Martinik",
+    "en": "Martinique"
+   },
+   "aliases": {
+    "cs": [
+     "Martinique"
+    ],
+    "en": []
+   },
+   "capital": {
+    "cs": "Fort-de-France",
+    "en": "Fort-de-France",
+    "lat": 14.62,
+    "lon": -61.06
+   },
+   "gen": "Martiniku",
+   "region": "car",
+   "continent": "namerica",
+   "status": "fr-dom",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "EUOR"
+   ],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "RE",
+   "type": "T",
+   "owner": "FR",
+   "integral": true,
+   "name": {
+    "cs": "Réunion",
+    "en": "Réunion"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Saint-Denis",
+    "en": "Saint-Denis",
+    "lat": -20.88,
+    "lon": 55.45
+   },
+   "gen": "Réunionu",
+   "region": "eaf",
+   "continent": "africa",
+   "status": "fr-dom",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "EUOR"
+   ],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "YT",
+   "type": "T",
+   "owner": "FR",
+   "integral": true,
+   "name": {
+    "cs": "Mayotte",
+    "en": "Mayotte"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Mamoudzou",
+    "en": "Mamoudzou",
+    "lat": -12.78,
+    "lon": 45.23
+   },
+   "gen": "Mayotte",
+   "region": "eaf",
+   "continent": "africa",
+   "status": "fr-dom",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "EUOR"
+   ],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "TF",
+   "type": "T",
+   "owner": "FR",
+   "name": {
+    "cs": "Francouzská jižní a antarktická území",
+    "en": "French Southern and Antarctic Lands"
+   },
+   "aliases": {
+    "cs": [
+     "Kergueleny"
+    ],
+    "en": [
+     "Kerguelen Islands",
+     "TAAF"
+    ]
+   },
+   "capital": {
+    "cs": "Port-aux-Français",
+    "en": "Port-aux-Français",
+    "lat": -49.35,
+    "lon": 70.22
+   },
+   "gen": "Francouzských jižních a antarktických území",
+   "region": "ant",
+   "continent": "antarctica",
+   "status": "fr-taaf",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "OCT"
+   ],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "BM",
+   "type": "T",
+   "owner": "GB",
+   "name": {
+    "cs": "Bermudy",
+    "en": "Bermuda"
+   },
+   "aliases": {
+    "cs": [
+     "Bermudské ostrovy"
+    ],
+    "en": []
+   },
+   "capital": {
+    "cs": "Hamilton",
+    "en": "Hamilton",
+    "lat": 32.29,
+    "lon": -64.78
+   },
+   "gen": "Bermud",
+   "region": "nam",
+   "continent": "namerica",
+   "status": "uk-ot",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": {
+    "value": 122932,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "info",
+     "cs": "Mezinárodní finanční a pojišťovací (zajišťovací) centrum",
+     "en": "International finance and reinsurance centre",
+     "src": "CIA World Factbook",
+     "year": 2024
+    }
+   ]
+  },
+  {
+   "code": "KY",
+   "type": "T",
+   "owner": "GB",
+   "name": {
+    "cs": "Kajmanské ostrovy",
+    "en": "Cayman Islands"
+   },
+   "aliases": {
+    "cs": [
+     "Kajmany"
+    ],
+    "en": [
+     "Caymans"
+    ]
+   },
+   "capital": {
+    "cs": "George Town",
+    "en": "George Town",
+    "lat": 19.29,
+    "lon": -81.37
+   },
+   "gen": "Kajmanských ostrovů",
+   "region": "car",
+   "continent": "namerica",
+   "status": "uk-ot",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": {
+    "value": 96050,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "info",
+     "cs": "Mezinárodní offshore finanční centrum",
+     "en": "International offshore financial centre",
+     "src": "CIA World Factbook",
+     "year": 2024
+    }
+   ]
+  },
+  {
+   "code": "VG",
+   "type": "T",
+   "owner": "GB",
+   "name": {
+    "cs": "Britské Panenské ostrovy",
+    "en": "British Virgin Islands"
+   },
+   "aliases": {
+    "cs": [],
+    "en": [
+     "BVI"
+    ]
+   },
+   "capital": {
+    "cs": "Road Town",
+    "en": "Road Town",
+    "lat": 18.43,
+    "lon": -64.62
+   },
+   "gen": "Britských Panenských ostrovů",
+   "region": "car",
+   "continent": "namerica",
+   "status": "uk-ot",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "AI",
+   "type": "T",
+   "owner": "GB",
+   "name": {
+    "cs": "Anguilla",
+    "en": "Anguilla"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "The Valley",
+    "en": "The Valley",
+    "lat": 18.22,
+    "lon": -63.05
+   },
+   "gen": "Anguilly",
+   "region": "car",
+   "continent": "namerica",
+   "status": "uk-ot",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "MS",
+   "type": "T",
+   "owner": "GB",
+   "name": {
+    "cs": "Montserrat",
+    "en": "Montserrat"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Brades",
+    "en": "Brades",
+    "lat": 16.79,
+    "lon": -62.21
+   },
+   "gen": "Montserratu",
+   "region": "car",
+   "continent": "namerica",
+   "status": "uk-ot",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "CARICOM"
+   ],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "TC",
+   "type": "T",
+   "owner": "GB",
+   "name": {
+    "cs": "Turks a Caicos",
+    "en": "Turks and Caicos Islands"
+   },
+   "aliases": {
+    "cs": [
+     "Ostrovy Turks a Caicos"
+    ],
+    "en": [
+     "Turks and Caicos"
+    ]
+   },
+   "capital": {
+    "cs": "Cockburn Town",
+    "en": "Cockburn Town",
+    "lat": 21.46,
+    "lon": -71.14
+   },
+   "gen": "ostrovů Turks a Caicos",
+   "region": "car",
+   "continent": "namerica",
+   "status": "uk-ot",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": {
+    "value": 40515,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "FK",
+   "type": "T",
+   "owner": "GB",
+   "name": {
+    "cs": "Falklandy",
+    "en": "Falkland Islands"
+   },
+   "aliases": {
+    "cs": [
+     "Falklandské ostrovy",
+     "Malvíny"
+    ],
+    "en": [
+     "Malvinas",
+     "Falklands"
+    ]
+   },
+   "capital": {
+    "cs": "Stanley",
+    "en": "Stanley",
+    "lat": -51.7,
+    "lon": -57.85
+   },
+   "gen": "Falkland",
+   "region": "sam",
+   "continent": "samerica",
+   "status": "uk-ot-fk",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "GS",
+   "type": "T",
+   "owner": "GB",
+   "name": {
+    "cs": "Jižní Georgie a Jižní Sandwichovy ostrovy",
+    "en": "South Georgia and the South Sandwich Islands"
+   },
+   "aliases": {
+    "cs": [
+     "Jižní Georgie"
+    ],
+    "en": [
+     "South Georgia"
+    ]
+   },
+   "capital": {
+    "cs": "King Edward Point",
+    "en": "King Edward Point",
+    "lat": -54.28,
+    "lon": -36.49
+   },
+   "gen": "Jižní Georgie",
+   "region": "ant",
+   "continent": "antarctica",
+   "status": "uk-ot",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "SH",
+   "type": "T",
+   "owner": "GB",
+   "name": {
+    "cs": "Svatá Helena, Ascension a Tristan da Cunha",
+    "en": "Saint Helena, Ascension and Tristan da Cunha"
+   },
+   "aliases": {
+    "cs": [
+     "Svatá Helena"
+    ],
+    "en": [
+     "Saint Helena",
+     "St Helena"
+    ]
+   },
+   "capital": {
+    "cs": "Jamestown",
+    "en": "Jamestown",
+    "lat": -15.93,
+    "lon": -5.72
+   },
+   "gen": "Svaté Heleny",
+   "region": "waf",
+   "continent": "africa",
+   "status": "uk-ot",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "PN",
+   "type": "T",
+   "owner": "GB",
+   "name": {
+    "cs": "Pitcairnovy ostrovy",
+    "en": "Pitcairn Islands"
+   },
+   "aliases": {
+    "cs": [
+     "Pitcairn"
+    ],
+    "en": [
+     "Pitcairn"
+    ]
+   },
+   "capital": {
+    "cs": "Adamstown",
+    "en": "Adamstown",
+    "lat": -25.07,
+    "lon": -130.1
+   },
+   "gen": "Pitcairnových ostrovů",
+   "region": "pol",
+   "continent": "oceania",
+   "status": "uk-ot",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "IO",
+   "type": "T",
+   "owner": "GB",
+   "name": {
+    "cs": "Britské indickooceánské území",
+    "en": "British Indian Ocean Territory"
+   },
+   "aliases": {
+    "cs": [
+     "Čagoské ostrovy",
+     "Chagos"
+    ],
+    "en": [
+     "Chagos Islands",
+     "Chagos Archipelago"
+    ]
+   },
+   "capital": {
+    "cs": "Diego Garcia",
+    "en": "Diego Garcia",
+    "lat": -7.31,
+    "lon": 72.41
+   },
+   "gen": "Britského indickooceánského území",
+   "region": "eaf",
+   "continent": "africa",
+   "status": "uk-ot-io",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "GI",
+   "type": "T",
+   "owner": "GB",
+   "name": {
+    "cs": "Gibraltar",
+    "en": "Gibraltar"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Gibraltar",
+    "en": "Gibraltar",
+    "lat": 36.14,
+    "lon": -5.35
+   },
+   "gen": "Gibraltaru",
+   "region": "seu",
+   "continent": "europe",
+   "status": "uk-ot",
+   "neighbors": [],
+   "dependents": [],
+   "shape": false,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "JE",
+   "type": "T",
+   "owner": "GB",
+   "name": {
+    "cs": "Jersey",
+    "en": "Jersey"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Saint Helier",
+    "en": "Saint Helier",
+    "lat": 49.19,
+    "lon": -2.11
+   },
+   "gen": "Jersey",
+   "region": "weu",
+   "continent": "europe",
+   "status": "uk-cd",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "GG",
+   "type": "T",
+   "owner": "GB",
+   "name": {
+    "cs": "Guernsey",
+    "en": "Guernsey"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Saint Peter Port",
+    "en": "Saint Peter Port",
+    "lat": 49.46,
+    "lon": -2.54
+   },
+   "gen": "Guernsey",
+   "region": "weu",
+   "continent": "europe",
+   "status": "uk-cd",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "IM",
+   "type": "T",
+   "owner": "GB",
+   "name": {
+    "cs": "Man",
+    "en": "Isle of Man"
+   },
+   "aliases": {
+    "cs": [
+     "Ostrov Man"
+    ],
+    "en": [
+     "Man"
+    ]
+   },
+   "capital": {
+    "cs": "Douglas",
+    "en": "Douglas",
+    "lat": 54.15,
+    "lon": -4.48
+   },
+   "gen": "ostrova Man",
+   "region": "weu",
+   "continent": "europe",
+   "status": "uk-cd",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "AW",
+   "type": "T",
+   "owner": "NL",
+   "name": {
+    "cs": "Aruba",
+    "en": "Aruba"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Oranjestad",
+    "en": "Oranjestad",
+    "lat": 12.52,
+    "lon": -70.03
+   },
+   "gen": "Aruby",
+   "region": "car",
+   "continent": "namerica",
+   "status": "nl-cc",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "OCT"
+   ],
+   "gdp": {
+    "value": 54296,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "CW",
+   "type": "T",
+   "owner": "NL",
+   "name": {
+    "cs": "Curaçao",
+    "en": "Curaçao"
+   },
+   "aliases": {
+    "cs": [
+     "Curacao"
+    ],
+    "en": [
+     "Curacao"
+    ]
+   },
+   "capital": {
+    "cs": "Willemstad",
+    "en": "Willemstad",
+    "lat": 12.11,
+    "lon": -68.93
+   },
+   "gen": "Curaçaa",
+   "region": "car",
+   "continent": "namerica",
+   "status": "nl-cc",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "OCT"
+   ],
+   "gdp": {
+    "value": 35202,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "SX",
+   "type": "T",
+   "owner": "NL",
+   "name": {
+    "cs": "Svatý Martin (nizozemská část)",
+    "en": "Sint Maarten"
+   },
+   "aliases": {
+    "cs": [
+     "Sint Maarten"
+    ],
+    "en": [
+     "Saint Martin (Dutch part)"
+    ]
+   },
+   "capital": {
+    "cs": "Philipsburg",
+    "en": "Philipsburg",
+    "lat": 18.03,
+    "lon": -63.05
+   },
+   "gen": "Svatého Martina (nizozemské části)",
+   "region": "car",
+   "continent": "namerica",
+   "status": "nl-cc",
+   "neighbors": [
+    "MF"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "OCT"
+   ],
+   "gdp": {
+    "value": 56545,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "BQ",
+   "type": "T",
+   "owner": "NL",
+   "integral": true,
+   "name": {
+    "cs": "Karibské Nizozemsko",
+    "en": "Caribbean Netherlands"
+   },
+   "aliases": {
+    "cs": [
+     "Bonaire",
+     "BES ostrovy"
+    ],
+    "en": [
+     "Bonaire",
+     "Bonaire, Sint Eustatius and Saba",
+     "BES islands"
+    ]
+   },
+   "capital": {
+    "cs": "Kralendijk",
+    "en": "Kralendijk",
+    "lat": 12.15,
+    "lon": -68.27
+   },
+   "gen": "Karibského Nizozemska",
+   "region": "car",
+   "continent": "namerica",
+   "status": "nl-sm",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "OCT"
+   ],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "CK",
+   "type": "T",
+   "owner": "NZ",
+   "name": {
+    "cs": "Cookovy ostrovy",
+    "en": "Cook Islands"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Avarua",
+    "en": "Avarua",
+    "lat": -21.21,
+    "lon": -159.78
+   },
+   "gen": "Cookových ostrovů",
+   "region": "pol",
+   "continent": "oceania",
+   "status": "nz-fa",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "NU",
+   "type": "T",
+   "owner": "NZ",
+   "name": {
+    "cs": "Niue",
+    "en": "Niue"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Alofi",
+    "en": "Alofi",
+    "lat": -19.06,
+    "lon": -169.92
+   },
+   "gen": "Niue",
+   "region": "pol",
+   "continent": "oceania",
+   "status": "nz-fa",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "TK",
+   "type": "T",
+   "owner": "NZ",
+   "name": {
+    "cs": "Tokelau",
+    "en": "Tokelau"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Nukunonu",
+    "en": "Nukunonu",
+    "lat": -9.2,
+    "lon": -171.85
+   },
+   "gen": "Tokelau",
+   "region": "pol",
+   "continent": "oceania",
+   "status": "nz-t",
+   "neighbors": [],
+   "dependents": [],
+   "shape": false,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "CX",
+   "type": "T",
+   "owner": "AU",
+   "name": {
+    "cs": "Vánoční ostrov",
+    "en": "Christmas Island"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Flying Fish Cove",
+    "en": "Flying Fish Cove",
+    "lat": -10.42,
+    "lon": 105.68
+   },
+   "gen": "Vánočního ostrova",
+   "region": "anz",
+   "continent": "oceania",
+   "status": "au-et",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "CC",
+   "type": "T",
+   "owner": "AU",
+   "name": {
+    "cs": "Kokosové ostrovy",
+    "en": "Cocos (Keeling) Islands"
+   },
+   "aliases": {
+    "cs": [
+     "Keelingovy ostrovy"
+    ],
+    "en": [
+     "Cocos Islands",
+     "Keeling Islands"
+    ]
+   },
+   "capital": {
+    "cs": "West Island",
+    "en": "West Island",
+    "lat": -12.19,
+    "lon": 96.83
+   },
+   "gen": "Kokosových ostrovů",
+   "region": "anz",
+   "continent": "oceania",
+   "status": "au-et",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "NF",
+   "type": "T",
+   "owner": "AU",
+   "name": {
+    "cs": "Norfolk",
+    "en": "Norfolk Island"
+   },
+   "aliases": {
+    "cs": [
+     "Norfolkský ostrov"
+    ],
+    "en": []
+   },
+   "capital": {
+    "cs": "Kingston",
+    "en": "Kingston",
+    "lat": -29.06,
+    "lon": 167.96
+   },
+   "gen": "Norfolku",
+   "region": "anz",
+   "continent": "oceania",
+   "status": "au-et",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "HM",
+   "type": "T",
+   "owner": "AU",
+   "name": {
+    "cs": "Heardův ostrov a McDonaldovy ostrovy",
+    "en": "Heard Island and McDonald Islands"
+   },
+   "aliases": {
+    "cs": [
+     "Heardův ostrov"
+    ],
+    "en": [
+     "Heard Island"
+    ]
+   },
+   "capital": {
+    "cs": "(neobydleno)",
+    "en": "(uninhabited)",
+    "lat": -53.08,
+    "lon": 73.5
+   },
+   "gen": "Heardova ostrova",
+   "region": "ant",
+   "continent": "antarctica",
+   "status": "au-et",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "SJ",
+   "type": "T",
+   "owner": "NO",
+   "integral": true,
+   "name": {
+    "cs": "Špicberky",
+    "en": "Svalbard"
+   },
+   "aliases": {
+    "cs": [
+     "Svalbard"
+    ],
+    "en": []
+   },
+   "capital": {
+    "cs": "Longyearbyen",
+    "en": "Longyearbyen",
+    "lat": 78.22,
+    "lon": 15.65
+   },
+   "gen": "Špicberků",
+   "region": "neu",
+   "continent": "europe",
+   "status": "no-sv",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "AX",
+   "type": "T",
+   "owner": "FI",
+   "integral": true,
+   "name": {
+    "cs": "Alandy",
+    "en": "Åland Islands"
+   },
+   "aliases": {
+    "cs": [
+     "Ålandy",
+     "Alandské ostrovy"
+    ],
+    "en": [
+     "Aland",
+     "Åland"
+    ]
+   },
+   "capital": {
+    "cs": "Mariehamn",
+    "en": "Mariehamn",
+    "lat": 60.1,
+    "lon": 19.94
+   },
+   "gen": "Aland",
+   "region": "neu",
+   "continent": "europe",
+   "status": "fi-ar",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "HK",
+   "type": "T",
+   "owner": "CN",
+   "integral": true,
+   "name": {
+    "cs": "Hongkong",
+    "en": "Hong Kong"
+   },
+   "aliases": {
+    "cs": [
+     "Hong Kong"
+    ],
+    "en": []
+   },
+   "capital": {
+    "cs": "Hongkong",
+    "en": "Hong Kong",
+    "lat": 22.28,
+    "lon": 114.16
+   },
+   "gen": "Hongkongu",
+   "region": "eas",
+   "continent": "asia",
+   "status": "cn-sar",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "APEC"
+   ],
+   "gdp": {
+    "value": 80523,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": []
+  },
+  {
+   "code": "MO",
+   "type": "T",
+   "owner": "CN",
+   "integral": true,
+   "name": {
+    "cs": "Macao",
+    "en": "Macau"
+   },
+   "aliases": {
+    "cs": [
+     "Macau"
+    ],
+    "en": [
+     "Macao"
+    ]
+   },
+   "capital": {
+    "cs": "Macao",
+    "en": "Macau",
+    "lat": 22.2,
+    "lon": 113.54
+   },
+   "gen": "Macaa",
+   "region": "eas",
+   "continent": "asia",
+   "status": "cn-sar",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [],
+   "gdp": {
+    "value": 135848,
+    "year": 2025,
+    "src": "World Bank (WDI)"
+   },
+   "facts": [
+    {
+     "kind": "info",
+     "cs": "Největší centrum hazardních her na světě podle tržeb",
+     "en": "World's largest gambling centre by revenue",
+     "src": "CIA World Factbook",
+     "year": 2024
+    }
+   ]
+  },
+  {
+   "code": "IC",
+   "type": "T",
+   "owner": "ES",
+   "integral": true,
+   "name": {
+    "cs": "Kanárské ostrovy",
+    "en": "Canary Islands"
+   },
+   "aliases": {
+    "cs": [
+     "Kanáry"
+    ],
+    "en": [
+     "Canaries"
+    ]
+   },
+   "capital": {
+    "cs": "Las Palmas de Gran Canaria",
+    "en": "Las Palmas de Gran Canaria",
+    "lat": 28.12,
+    "lon": -15.43
+   },
+   "gen": "Kanárských ostrovů",
+   "region": "naf",
+   "continent": "africa",
+   "status": "es-ac",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [
+    "EUOR"
+   ],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "XCE",
+   "type": "T",
+   "owner": "ES",
+   "integral": true,
+   "name": {
+    "cs": "Ceuta",
+    "en": "Ceuta"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Ceuta",
+    "en": "Ceuta",
+    "lat": 35.89,
+    "lon": -5.32
+   },
+   "gen": "Ceuty",
+   "region": "naf",
+   "continent": "africa",
+   "status": "es-acity",
+   "neighbors": [],
+   "dependents": [],
+   "shape": false,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "XML",
+   "type": "T",
+   "owner": "ES",
+   "integral": true,
+   "name": {
+    "cs": "Melilla",
+    "en": "Melilla"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Melilla",
+    "en": "Melilla",
+    "lat": 35.29,
+    "lon": -2.94
+   },
+   "gen": "Melilly",
+   "region": "naf",
+   "continent": "africa",
+   "status": "es-acity",
+   "neighbors": [],
+   "dependents": [],
+   "shape": false,
+   "small": true,
+   "groups": [],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "XAZ",
+   "type": "T",
+   "owner": "PT",
+   "integral": true,
+   "name": {
+    "cs": "Azory",
+    "en": "Azores"
+   },
+   "aliases": {
+    "cs": [
+     "Azorské ostrovy"
+    ],
+    "en": [
+     "Açores"
+    ]
+   },
+   "capital": {
+    "cs": "Ponta Delgada",
+    "en": "Ponta Delgada",
+    "lat": 37.74,
+    "lon": -25.67
+   },
+   "gen": "Azor",
+   "region": "seu",
+   "continent": "europe",
+   "status": "pt-ar",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "EUOR"
+   ],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "XMD",
+   "type": "T",
+   "owner": "PT",
+   "integral": true,
+   "name": {
+    "cs": "Madeira",
+    "en": "Madeira"
+   },
+   "aliases": {
+    "cs": [],
+    "en": []
+   },
+   "capital": {
+    "cs": "Funchal",
+    "en": "Funchal",
+    "lat": 32.65,
+    "lon": -16.91
+   },
+   "gen": "Madeiry",
+   "region": "seu",
+   "continent": "europe",
+   "status": "pt-ar",
+   "neighbors": [],
+   "dependents": [],
+   "shape": true,
+   "small": true,
+   "groups": [
+    "EUOR"
+   ],
+   "gdp": null,
+   "facts": []
+  },
+  {
+   "code": "EH",
+   "type": "D",
+   "owner": "MA",
+   "name": {
+    "cs": "Západní Sahara",
+    "en": "Western Sahara"
+   },
+   "aliases": {
+    "cs": [
+     "Saharská arabská demokratická republika",
+     "SADR"
+    ],
+    "en": [
+     "Sahrawi Republic"
+    ]
+   },
+   "capital": {
+    "cs": "Laáyoune",
+    "en": "Laayoune",
+    "lat": 27.15,
+    "lon": -13.2
+   },
+   "gen": "Západní Sahary",
+   "region": "naf",
+   "continent": "africa",
+   "status": "eh",
+   "neighbors": [
+    "DZ",
+    "MR"
+   ],
+   "dependents": [],
+   "shape": true,
+   "small": false,
+   "groups": [],
+   "gdp": null,
+   "facts": [
+    {
+     "kind": "info",
+     "cs": "Ložiska fosfátů (Bou Craa)",
+     "en": "Phosphate deposits (Bou Craa)",
+     "src": "USGS",
+     "year": 2024
+    }
+   ]
+  }
+ ]
+}
