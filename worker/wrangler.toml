@@ -1,6 +1,8 @@
 name = "atlas"
 main = "src/index.ts"
 compatibility_date = "2026-12-01"
+workers_dev = true   # adresa https://atlas.<účet>.workers.dev
+preview_urls = false
 
 # Hra i API běží na jedné adrese (https://atlas.<subdoména>.workers.dev):
 # Worker obslouží /api/*, vše ostatní jsou statické soubory z web/dist (SPA → index.html).
@@ -9,11 +11,11 @@ directory = "../web/dist"
 not_found_handling = "single-page-application"
 run_worker_first = ["/api/*"]
 
-# D1 databáze – database_id doplň z výstupu `npx wrangler d1 create atlas`
+# D1 databáze (vytvořená příkazem `npx wrangler d1 create atlas`; ve vlastním účtu nahraď database_id)
 [[d1_databases]]
 binding = "DB"
 database_name = "atlas"
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "ce3ee19d-b5f9-482a-be84-fc59ffacfe90"
 
 [vars]
 # Originy frontendu oddělené čárkou (prázdné = povolit všechny). Při nasazení jedním Workerem jde o stejný origin, CORS se nepoužije.
