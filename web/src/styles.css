@@ -2,6 +2,8 @@
 :root {
   --bg: #24105e;
   --pix: 'Pixelify Sans Variable', 'Pixelify Sans', 'Inter Variable', system-ui, sans-serif;
+  /* menší nápisy (tlačítka, štítky, skóre): hranaté „herní“ písmo, ale hladké a čitelné */
+  --ui: 'Chakra Petch', 'Inter Variable', system-ui, sans-serif;
   --pink: #ff2e88;
   --orange: #ff9500;
   --yellow: #ffe066;
@@ -37,9 +39,13 @@
 html.projector { --fs: 21px; --muted: rgba(240, 246, 252, 0.78); --line: rgba(255, 255, 255, 0.18); }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html, body, #root { height: 100%; margin: 0; background: var(--bg); color: var(--text); overflow: hidden; }
-h1, h2, .tagline, .daily-title, .prompt-name, .verdict-title, .verdict-pts, .big-score, .hud-score, .logo, .label, .btn, .seg button,
-.tile b, .tile > span, .league-code, .lec-code, .lec-board h2, .rank b, .combo-badge, .panel-head h2, .modal h2, .perfect {
+/* pixelové písmo jen na velké nápisy, kde je dobře čitelné */
+h1, .tagline, .daily-title, .prompt-name, .verdict-title, .big-score, .logo, .lec-board h2, .perfect {
   font-family: var(--pix); letter-spacing: 0.01em;
+}
+h2, .verdict-pts, .hud-score, .label, .btn, .seg button, .tile b, .tile > span, .league-code, .lec-code, .rank b, .combo-badge,
+.panel-head h2, .modal h2 {
+  font-family: var(--ui); font-weight: 700; letter-spacing: 0.01em;
 }
 body {
   font-family: 'Inter Variable', Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;

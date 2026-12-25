@@ -203,6 +203,7 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, off
     const bctx = base.getContext('2d')!, octx = over.getContext('2d')!;
     const proj = geoOrthographic().clipAngle(90).precision(0.8);
     const gpath = geoPath(proj);
+    const areaPath = geoPath(proj); // jen pro výpočet plochy průmětu (bez kreslení)
     const graticule = geoGraticule10();
     let raf = 0, last = performance.now(), alive = true;
 
@@ -300,8 +301,13 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, off
         const lands = PALETTE.map(() => new Path2D());
         const flat: [Shape, Path2D][] = [];
         const lifted: [Shape, Path2D, number][] = [];
+        const disk = Math.PI * r * r;
         for (const sh of list) {
-          if (geoDistance(center, sh.centroid) - sh.rad > vis) continue;
+          const dist = geoDistance(center, sh.centroid);
+          if (dist - sh.rad > vis) continue;
+          // Tvar na hraně viditelné polokoule: d3-geo ho při ořezu občas „převrátí“ a pak vyplní celou kouli
+          // (glóbus na okamžik blikne barvou jedné země). Takový průmět poznáme podle plochy a vynecháme.
+          if (dist + sh.rad > Math.PI / 2 - 0.05 && areaPath.area(sh.f as GeoPermissibleObjects) > disk * 0.5 && sh.area < Math.PI * 0.6) continue;
           const v = s.lifts.get(sh.code) ?? 0;
           if (v > 0 || s.paint[sh.code] || s.flashes.has(sh.code)) {
             const p2 = new Path2D(); gpath.context(p2 as unknown as CanvasRenderingContext2D); gpath(sh.f as GeoPermissibleObjects);
