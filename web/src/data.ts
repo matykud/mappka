@@ -1,9 +1,11 @@
-import raw from '../../data/countries.json';
+// Data zemí (data/countries.json) – plugin countriesJson ve vite.config.ts je vloží jako JSON.parse('…'),
+// což prohlížeč zpracuje rychleji než stejně velký JS objekt.
+import raw from 'virtual:countries';
 import { Atlas, type Data, type SetKey, type Lang, type Country } from '../../shared/game';
 import type { Dict } from './i18n';
 import { BorderIndex, type TopoLike } from '../../shared/geo';
 
-export const atlas = new Atlas(raw as unknown as Data);
+export const atlas = new Atlas(raw as Data);
 export const meta = atlas.data.meta;
 
 export const SET_KEYS: SetKey[] = ['world', 'territories', 'mix'];
@@ -20,6 +22,10 @@ export function typeLabel(c: Country, t: Dict) {
 }
 export const nm = (code: string, lang: Lang) => atlas.get(code).name[lang];
 
+declare const __TOPO_V__: string; // otisk obsahu map z vite.config.ts
+/** Adresy map s otiskem obsahu: prohlížeč je může držet dlouho v cache a po změně dat stáhne novou verzi. */
+export const TOPO_LO = `/world.lo.topo.json?v=${__TOPO_V__}`;
+export const TOPO_HI = `/world.topo.json?v=${__TOPO_V__}`;
 /** TopoJSON se stahuje jednou a sdílí ho glóbus i výpočet vzdáleností v tréninku. */
 const topoCache = new Map<string, Promise<any>>(); // eslint-disable-line @typescript-eslint/no-explicit-any
 export function fetchTopo(url: string) {
@@ -29,7 +35,7 @@ export function fetchTopo(url: string) {
 let borders: Promise<BorderIndex> | null = null;
 /** Nejkratší vzdálenost hranic (km, 0 = sousedí) – v tréninku počítaná lokálně, v denní výzvě ji vrací server. */
 export async function borderDistanceKm(a: string, b: string): Promise<number> {
-  borders ||= fetchTopo('/world.lo.topo.json').then((t) => new BorderIndex(t as TopoLike));
+  borders ||= fetchTopo(TOPO_LO).then((t) => new BorderIndex(t as TopoLike));
   const idx = await borders;
   return Math.round(idx.distanceKm(a, b, (c) => { const x = atlas.get(c).capital; return [x.lon, x.lat]; }));
 }

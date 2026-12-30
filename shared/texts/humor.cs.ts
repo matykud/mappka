@@ -1,0 +1,130 @@
+// Vtipné texty – ČESKY. Jen data, žádná logika (pásma a výběr jsou v shared/humor.ts).
+// Pravidla: nejvýš 70 znaků, tykání, rodově neutrálně („Vedle“, ne „Netrefil jsi“), smích situaci a Čechům na cestách,
+// nikdy národům, menšinám ani hráči. Žádná válka, chudoba, politika, náboženství, katastrofy, ceny ani alkohol.
+// Fakt uvnitř vtipu musí být pravda; nejistý fakt sem nepatří. Země s citlivým tématem zůstávají bez vtipu.
+
+/** Reakce na chybný tip podle pásma vzdálenosti (klíče = DIST_BANDS v shared/humor.ts). Nic neříkají o hledané zemi. */
+export const REACTIONS_CS: Record<'neighbor' | 'b500' | 'b1500' | 'b4000' | 'b8000' | 'far', string[]> = {
+  neighbor: [
+    'Zaklepej o dům vedle.',
+    'Hranice společná, adresa ne.',
+    'Přes plot by to bylo správně.',
+    'Soused. Skoro jako doma.',
+    'Ještě jeden krok přes čáru.',
+    'Tak blízko, že slyšíš sousedovu sekačku.',
+    'Správná ulice, vedlejší dům.',
+    'Teplo, teplo, ale za plotem.',
+  ],
+  b500: [
+    'Tam se dá dojet i na kole.',
+    'Jedna špatná odbočka.',
+    'Navigace hlásí: přepočítávám trasu.',
+    'Na tohle stačí víkendový výlet.',
+    'Skoro. Ještě kousek.',
+    'Vlakem za jedno odpoledne.',
+    'Jen o kousek vedle, žádná ostuda.',
+    'Na dohled. Skoro.',
+  ],
+  b1500: [
+    'Tohle už je výlet na celý den.',
+    'Blízko, ale jedna svačina nestačí.',
+    'Autem s jednou pauzou na benzínce.',
+    'Na tohle si vezmi spacák.',
+    'Noční autobus a ráno jsi tam.',
+    'Teplo, ale svetr ještě nesundávej.',
+    'Kousek to ještě je. Fakt kousek.',
+    'Správný směr, jen moc velký krok.',
+  ],
+  b4000: [
+    'To už chce letenku.',
+    'Kufr si sbal pořádně.',
+    'Bez letadla to dneska nestihneš.',
+    'Tady už se hodí místo u okýnka.',
+    'Autem by to bylo na pár dní.',
+    'Odvážné. A daleko.',
+    'Na tohle se balí na týden.',
+    'Odsud se domů nejezdí na víkend.',
+  ],
+  b8000: [
+    'Na tohle si vezmi film a polštář.',
+    'Odvážný směr, jen trochu dlouhý.',
+    'Cestovka by to prodala jako zájezd snů.',
+    'Tady už pomůže jen dlouhý let.',
+    'Půl světa daleko, ale s odvahou.',
+    'Na tuhle cestu celá série seriálu.',
+    'Tohle už není výlet, to je výprava.',
+    'Daleko. Hodně daleko.',
+  ],
+  far: [
+    'Aspoň planeta sedí.',
+    'Sem už se letí se dvěma přestupy.',
+    'Opačný konec světa. Aspoň s jistotou.',
+    'Glóbus se točí, ale ne až tak.',
+    'Dál už to skoro nejde.',
+    'Skrz zeměkouli by to bylo blíž.',
+    'Směr: úplně jinam.',
+    'Tohle je spíš výlet na jinou polokouli.',
+  ],
+};
+
+/** Reakce na tipnutou zemi (jen když je hledaná země daleko, od 1 500 km). O cíli nic neprozradí. */
+export const GUESSED_CS: Record<string, string> = {
+  IS: 'Tady ti asi zamrzl kompas.',
+  AU: 'Klokani mávají, ale tady to není.',
+  BR: 'Karneval je fajn, ale tady to není.',
+  US: 'Velký kus mapy, ale tady to není.',
+  GL: 'Tady je hlavně led. Cíl ne.',
+  JP: 'Sushi dobré, tip ne.',
+  CA: 'Ani los tady nic nenašel.',
+};
+
+/**
+ * Vtipy o zemích: 3. nápověda (když jsou vtipy zapnuté) a horní řádek karty po kole.
+ * Každý vtip musí zemi jasně vystihnout, aby podle něj šla poznat, a nesmí obsahovat její název.
+ * Země, která tu není, má dál jen věcné texty.
+ */
+export const COUNTRY_QUIPS_CS: Record<string, string[]> = {
+  CZ: ['Houbaření, chalupa v pátek a nadávání na počasí v pondělí.', 'Knedlík ke všemu a hrad skoro na každém kopci.', 'Tady máš doma. Snad to na mapě poznáš.'],
+  SK: ['Tatry na víkend a domluvíš se tu česky bez slovníku.', 'Halušky s bryndzou. Víc k tomu netřeba.', 'Do konce roku 1992 jsme spolu měli jeden stát.'],
+  PL: ['Za hranicí na nákup, k Baltu na dovolenou.', 'Pirohy, bigos a Krakov, kde pod hradem bydlí drak.', 'Odsud byl Koperník, který poslal Zemi kolem Slunce.'],
+  DE: ['Výlet do Drážďan a cesta zpátky s plným kufrem.', 'Preclík, párek s hořčicí a zámek Neuschwanstein.', 'Má devět sousedů. Jedním z nich jsme my.'],
+  AT: ['Sjezdovky v Alpách a sousedé, kteří zdraví Servus.', 'Vídeňský řízek, Sachrův dort a valčík k zákusku.', 'Tady se narodil Mozart. Dnes je z něj čokoládová koule.'],
+  HU: ['Balaton, langoš a koupání, kde dlouho stojíš po pás.', 'Guláš, paprika a lázně s horkou vodou ze země.', 'Jazyk, kterému nerozumí ani jeden soused.'],
+  HR: ['Kemp u Jadranu, ježek v botě a ve čtyři ráno kolona.', 'Odsud pochází kravata i jméno psa dalmatina.', 'Pobřeží jako ozubené kolo a víc než tisíc ostrovů.'],
+  SI: ['Alpy, moře i jeskyně a celé to projedeš za den.', 'Bled: jezero s ostrůvkem a krémový řez navíc.', 'V anglickém názvu se jí schovává slovo love.'],
+  IT: ['Lignano, slunečník v páté řadě a gelato jako odměna.', 'Pizza, těstoviny a celá země ve tvaru boty.', 'Uvnitř ní leží dva celé státy: Vatikán a San Marino.'],
+  FR: ['Bageta pod paží a fotka s Eiffelovkou, kterou má každý.', 'Croissant, palačinky crêpes a sýr na každý den v roce.', 'Sousedí i s Brazílií. Díky kousku země v Jižní Americe.'],
+  ES: ['Siesta ve dvě, večeře v deset a hlad už od šesti.', 'Paella, flamenco a pláže, kde se Češi pečou do ruda.', 'Ostrovy má ve Středomoří i v Atlantiku u Afriky.'],
+  PT: ['Surfaři, Atlantik a žlutá tramvaj, co šplhá do kopce.', 'Pastel de nata a sardinky, které voní celé ulice.', 'Nejzápadnější cíp pevninské Evropy je právě tady.'],
+  GR: ['Letadlo plné Čechů, bílé domky a modré okenice.', 'Gyros, olivy a sýr feta úplně ke všemu.', 'Tady začaly olympijské hry. A ostrovů je tu na tisíce.'],
+  GB: ['Jezdí se vlevo, deštník nosíš pořád a bus má patro.', 'Čaj s mlékem, fish and chips a červené budky.', 'Big Ben není věž, ale zvon, který v ní visí.'],
+  IE: ['Zelené louky, ovce a déšť, který se nepočítá.', 'Trojlístek, harfa ve znaku a všechno v zelené.', 'Ostrov, kterému se říká smaragdový.'],
+  NL: ['Kolo místo auta a tulipány až po obzor.', 'Sýr gouda, větrné mlýny a dřeváky.', 'Asi čtvrtina země leží pod úrovní moře.'],
+  BE: ['Hranolky s majonézou a čokoláda v každé výloze.', 'Vafle, čokoláda a socha čůrajícího chlapečka.', 'Tři úřední jazyky na území menším než Česko.'],
+  CH: ['Hory, jezera a vláček, co vyjede skoro na vrchol.', 'Sýr s dírami, čokoláda a hodinky.', 'Čtyři úřední jazyky a žádné moře.'],
+  DK: ['Kolo, Lego a moře, které není nikde daleko.', 'Lego, malá mořská víla a skořicoví šneci.', 'Patří k němu i Grónsko, největší ostrov světa.'],
+  SE: ['Nábytek z krabice a fika: pauza na kávu se zákuskem.', 'Masové kuličky, brusinky a rudé chaloupky v lese.', 'Tady se předává většina Nobelových cen.'],
+  NO: ['Fjordy tak hluboké, že se z lodi motá hlava.', 'Losos, hnědý sýr brunost a fjord za každým rohem.', 'Pobřeží rozřezané fjordy jako hřeben.'],
+  FI: ['Sauna, jezero, skok do sněhu. A znovu.', 'Sobí maso, borůvky a Santa Claus za polárním kruhem.', 'Má přes sto osmdesát tisíc jezer.'],
+  IS: ['Dovolená v bundě, ale fotky jako z jiné planety.', 'Gejzíry, sopky a koně s vlastním druhem chůze.', 'Ostrov, kde v červnu slunce skoro nezapadne.'],
+  BG: ['Zlaté písky, Černé moře a autobus plný Čechů.', 'Šopský salát a jogurt, na který jsou tu pyšní.', 'Kývnutí hlavou tu znamená ne.'],
+  RO: ['Karpaty a silnice Transfăgărășan v samých serpentinách.', 'Hrad Bran, kde prý bydlel Drákula.', 'Tady se Dunaj rozlije do delty a vlije do moře.'],
+  ME: ['Moře, hory a Kotorská zátoka jako fjord na jihu.', 'Z pláže vidíš velehory. A to je malá země.', 'Platí se tu eurem, i když není v eurozóně.'],
+  AL: ['Tyrkysové moře, hory za zády a byrek k snídani.', 'Dvouhlavý černý orel na rudé vlajce.'],
+  MT: ['Ostrovy dohromady menší než Praha, a jezdí se sem na angličtinu.', 'Jeden z nejmenších států EU, uprostřed Středomoří.'],
+  TR: ['All inclusive, náramek na ruce a pátý zákusek z bufetu.', 'Kebab, baklava a čaj ve skleničce jako tulipán.', 'Jedno město tu leží na dvou světadílech.'],
+  EG: ['Hurghada, šnorchl a spálená záda hned první den.', 'Pyramidy, velbloudi a Nil, podél kterého žije skoro každý.', 'Jediný div antického světa, který stojí dodnes, je tady.'],
+  TN: ['Kuskus, datle a modrobílé městečko u moře.', 'Tady se natáčely Hvězdné války. Tatooine existuje.'],
+  MA: ['Trh v Marrákeši, kde se smlouvá i o pohled.', 'Tajine, mátový čaj a babuše na každém rohu.', 'Od Evropy ho dělí jen Gibraltarský průliv.'],
+  US: ['Road trip, obří kelímek a silnice rovná až za obzor.', 'Burger, hot dog a Socha svobody v přístavu.', 'Padesát států pod vlajkou s padesáti hvězdami.'],
+  CA: ['Javorový sirup na palačinky a los za oknem.', 'Hokej, javorový list na vlajce a dlouhá zima.', 'Druhá největší země světa a nejvíc jezer na Zemi.'],
+  MX: ['Karibské pláže, mayské pyramidy a sombrero na fotku.', 'Tacos, guacamole a chilli, které pálí do zítřka.', 'Odsud pochází kukuřice. Pěstuje se tu tisíce let.'],
+  BR: ['Karneval, Copacabana a fotbal na každém písku.', 'Feijoada, kokosová voda a samba do rána.', 'Největší země Jižní Ameriky a domov Amazonie.'],
+  JP: ['Vlak, co jede na vteřinu, a záchod s víc tlačítky než mobil.', 'Sushi, ramen a hora Fudži v pozadí.', 'Přes čtrnáct tisíc ostrovů, ale skoro všichni žijí na čtyřech.'],
+  CN: ['Fotka z Velké zdi a hůlky, na které si zvykneš na konci.', 'Pekingská kachna, knedlíčky a panda jako plyšák.', 'Zeď, která se táhne přes hory tisíce kilometrů.'],
+  IN: ['Tádž Mahal na fotce a kari, které pálí do večera.', 'Kari, čaj s kořením a placky naan.', 'Šachy prý vznikly právě tady.'],
+  TH: ['Pláže, sloni a masáž, po které nevíš, jak se jmenuješ.', 'Pad thai, mango s lepkavou rýží a tuk-tuk na rohu.', 'Nový rok tu slaví vodní bitvou v ulicích.'],
+  VN: ['Zátoka Ha Long a skály, co trčí přímo z moře.', 'Phở, jarní závitky a rýžová pole jako schody.', 'Na mapě vypadá jako písmeno S podél moře.'],
+  AU: ['Klokani, surf a pavouci, kvůli kterým kontroluješ boty.', 'Grilování na pláži a Vánoce v plavkách.', 'Stát i celý kontinent zároveň.'],
+  NZ: ['Tady se natáčel Pán prstenů a ovcí je víc než lidí.', 'Kiwi je tu pták, ovoce i přezdívka obyvatel.', 'Mezi prvními na světě tu vítají Nový rok.'],
+};

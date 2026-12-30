@@ -1,10 +1,10 @@
-name = "atlas"
+name = "mappka"
 main = "src/index.ts"
 compatibility_date = "2026-12-01"
-workers_dev = true   # adresa https://atlas.<účet>.workers.dev
+workers_dev = true   # adresa https://mappka.<účet>.workers.dev
 preview_urls = false
 
-# Hra i API běží na jedné adrese (https://atlas.<subdoména>.workers.dev):
+# Hra i API běží na jedné adrese (https://mappka.<subdoména>.workers.dev):
 # Worker obslouží /api/*, vše ostatní jsou statické soubory z web/dist (SPA → index.html).
 [assets]
 directory = "../web/dist"

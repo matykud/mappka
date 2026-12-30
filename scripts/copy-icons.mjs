@@ -1,9 +1,10 @@
 // Zkopíruje do web/public jen ty obrázky, které hra opravdu používá:
 //  - 3D emoji (Microsoft Fluent Emoji 3D, MIT, balíček @lobehub/fluent-emoji-3d) → web/public/emoji/<kód>.webp
-//  - vlajky (flag-icons, MIT) → web/public/flags/<iso>.svg
+//  - vlajky (flag-icons, MIT) → web/public/flags/<iso>.png (zmenšené, viz níže)
 // Spuštění: npm run icons   (po změně emoji ve web/src/icons.ts)
 import fs from 'node:fs';
 import path from 'node:path';
+import { createRequire } from 'node:module';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const EMOJI_SRC = path.join(root, 'node_modules/@lobehub/fluent-emoji-3d/assets');
@@ -39,9 +40,17 @@ const topo = JSON.parse(fs.readFileSync(path.join(root, 'web/public/world.lo.top
 const codes = Object.values(topo.objects).flatMap((o) => o.geometries).map((g) => String(g.id ?? g.properties?.code).toLowerCase());
 fs.rmSync(FLAG_OUT, { recursive: true, force: true });
 fs.mkdirSync(FLAG_OUT, { recursive: true });
+// Vlajky jsou ve hře jen 22–24 px široké a některá SVG mají kvůli znakům přes 100 kB (Srbsko 180 kB).
+// Proto se převádějí na malé PNG 72×54 (3× ostřejší než zobrazení, 4:3). PNG místo WebP: zobrazí ho každý prohlížeč
+// a nová přípona obejde případné staré odpovědi v cache (u WebP se v Safari ukazovaly otazníky).
+// sharp přichází s wranglerem (miniflare); kdyby chyběl: npm i -D sharp
+let sharp;
+try { sharp = createRequire(import.meta.url)('sharp'); } catch { console.error('✖ chybí balíček sharp (npm i -D sharp)'); process.exit(1); }
 let flags = 0;
 for (const c of codes) {
   const f = path.join(FLAG_SRC, c + '.svg');
-  if (fs.existsSync(f)) { fs.copyFileSync(f, path.join(FLAG_OUT, c + '.svg')); flags++; }
+  if (!fs.existsSync(f)) continue;
+  await sharp(f, { density: 300 }).resize(72, 54, { fit: 'cover' }).png({ palette: true, quality: 90, compressionLevel: 9 }).toFile(path.join(FLAG_OUT, c + '.png'));
+  flags++;
 }
 console.log(`✔ ${emoji.size} emoji, ${flags} vlajek`);

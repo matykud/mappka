@@ -12,11 +12,11 @@ export function BoardList({ rows, me, live }: { rows: BoardRow[]; me?: { rank: n
   return (
     <ol className="board">
       {rows.map((r) => (
-        <li key={r.rank + r.nickname} className={`${r.me ? 'me' : ''} ${r.rank <= 3 ? 'top' + r.rank : ''}`}>
+        <li key={r.rank + (r.nickname ?? '')} className={`${r.me ? 'me' : ''} ${r.rank <= 3 ? 'top' + r.rank : ''}`}>
           <span className="rk">{r.rank}</span>
           <span className="nm">{r.nickname}{r.me && <em> · {t.you}</em>}</span>
           {live && r.progress != null && (
-            <span className="prog"><span style={{ width: `${(r.progress / 7) * 100}%` }} className={r.done ? 'done' : ''} /></span>
+            <span className="prog"><span style={{ width: `${(r.progress / (r.total || 7)) * 100}%` }} className={r.done ? 'done' : ''} /></span>
           )}
           {!live && r.games != null && r.games > 1 && <span className="muted small">{r.games} {t.games}</span>}
           <b className="num">{fmtNumber(r.score, lang)}</b>

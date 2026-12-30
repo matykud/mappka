@@ -1,5 +1,6 @@
 // Herní logika sdílená klientem (trénink) a Workerem (denní výzva).
 // Bez závislostí – běží v prohlížeči, ve Workeru i v Node (testy).
+import { hintQuip } from './humor.ts';
 
 export type Lang = 'cs' | 'en';
 export type SetKey = 'world' | 'territories' | 'mix';
@@ -26,6 +27,10 @@ export interface Country {
   groups: string[];
   gdp: { value: number; year: number; src: string } | null;
   facts: Fact[];
+  /** Přibližná geografie z mapy (rozloha km², obdélník [západ, jih, východ, sever], těžiště [lon, lat], pobřeží, u území nejbližší velký stát). */
+  geo?: { area: number; bbox: [number, number, number, number]; center: [number, number]; coast: 'sea' | 'none' | 'caspian'; near?: { code: string; km: number } };
+  pop?: { value: number; year: number; src: string } | null;
+  formal?: string | null;
 }
 export interface Meta {
   regions: Record<string, Bi & { continent: string }>;
@@ -38,15 +43,24 @@ export interface Data { meta: Meta; countries: Country[] }
 
 export const ROUNDS = 7;
 export const MAX_ATTEMPTS = 3;
-/** Kolik denních výzev smí hráč odehrát za den v každé sadě (do žebříčku se počítá ta nejlepší). */
-export const DAILY_GAMES = 5;
+/** Časový limit na JEDEN POKUS v denní výzvě (po chybném tipu běží znovu od nuly, nejvýš 3 × 15 s na zemi). Měří ho server. */
+export const ROUND_LIMIT_MS = 15_000;
+/** Tolerance na zpoždění sítě: tip, který dorazí do ROUND_LIMIT_MS + LIMIT_GRACE_MS, ještě platí. */
+export const LIMIT_GRACE_MS = 1_500;
+/** Hra pro třídu: volitelný počet zemí a čas na jeden pokus (0 = bez limitu). */
+export const CLASS_COUNTS = [5, 7, 10, 15] as const;
+export const CLASS_LIMITS = [25_000, 40_000, 0] as const;
+/** Kontinenty, ze kterých se dá skládat hra pro třídu (Antarktida jen v celém světě). */
+export const CLASS_CONTINENTS = ['europe', 'asia', 'africa', 'namerica', 'samerica', 'oceania'] as const;
+/** Verze bodování. 1 = do 26. 12. 2026 (×1,2/×1,4, 5 denních výzev), 2 = od zavedení časového limitu. Žebříčky ukazují jen aktuální verzi. */
+export const SCORE_RULES = 2;
 export const BASE_POINTS = [1000, 600, 300];
 export const HINT_COST = [150, 250, 350];
 export const SPEED_BONUS_MAX = 200;
 export const SPEED_FULL_MS = 3000; // do 3 s plný bonus
 export const SPEED_ZERO_MS = 25000; // od 25 s žádný bonus
-/** Násobek základu podle obtížnosti země (1–3 hvězdy). */
-export const STAR_MULT = [1, 1.2, 1.4];
+/** Násobek základu podle obtížnosti země (1–3 hvězdy). Jediné místo – čte ho výpočet i pravidla. */
+export const STAR_MULT = [1, 1.25, 1.5];
 /** Kombo: každá další trefa na 1. pokus v řadě přidá +10 % (max ×1,5). */
 export const COMBO_STEP = 0.1;
 export const COMBO_MAX = 1.5;
@@ -112,6 +126,19 @@ export function fmtNumber(n: number, lang: Lang): string {
   const s = Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, lang === 'cs' ? '\u00a0' : ',');
   return s;
 }
+/** Násobek s desetinnou čárkou/tečkou: 1,25 / 1.25 (fmtNumber by zaokrouhlil na celé číslo). */
+export function fmtMult(x: number, lang: Lang): string {
+  const s = String(Math.round(x * 100) / 100);
+  return lang === 'cs' ? s.replace('.', ',') : s;
+}
+/** Přibližná poloha: „≈ 28° s. š., 16° z. d.“ / „≈ 28° N, 16° W“. */
+export function fmtLatLon(lon: number, lat: number, lang: Lang): string {
+  const lon180 = ((((lon + 180) % 360) + 360) % 360) - 180; // −180…180
+  lat = Math.max(-90, Math.min(90, lat)); lon = lon180;
+  const la = Math.round(Math.abs(lat)), lo = Math.round(Math.abs(lon));
+  if (lang === 'en') return `≈ ${la}° ${lat >= 0 ? 'N' : 'S'}, ${lo}° ${lon >= 0 ? 'E' : 'W'}`;
+  return `≈ ${la}° ${lat >= 0 ? 's.' : 'j.'} š., ${lo}° ${lon >= 0 ? 'v.' : 'z.'} d.`;
+}
 export function fmtKm(km: number, lang: Lang): string {
   const r = km < 1000 ? Math.round(km / 10) * 10 : Math.round(km / 100) * 100;
   return `${fmtNumber(r, lang)}\u00a0km`;
@@ -136,7 +163,7 @@ export function mulberry32(seed: number) {
 export function pickN<T>(arr: T[], n: number, rnd: () => number): T[] {
   const a = arr.slice();
   for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
-  return a.slice(0, n);
+  return a.slice(0, Math.min(n, a.length));
 }
 
 // ---------- scoring ----------
@@ -163,14 +190,15 @@ export function streakOf(rounds: { outcome?: string; attempts: string[] }[]): nu
   return n;
 }
 export interface RoundScoreInput {
-  hitAttempt: number | null; // 1–3 = trefa na N-tý pokus, null = neúspěch
+  hitAttempt: number | null; // 1–3 = trefa na N-tý pokus, null = neúspěch (i vypršený čas)
   ms: number;
   hints: number;
   stars?: number; // obtížnost cíle 1–3
   streak?: number; // trefy na 1. pokus v řadě PŘED tímto kolem
   nearKm?: number | null; // u neúspěchu: nejmenší vzdálenost hranic ze všech tipů
 }
-export interface RoundScore { base: number; bonus: number; cost: number; points: number; stars: number; combo: number; near: number }
+/** starBonus = kolik bodů přidal násobek obtížnosti (už je obsažen v base). */
+export interface RoundScore { base: number; bonus: number; cost: number; points: number; stars: number; combo: number; near: number; starBonus: number }
 /**
  * Body za kolo (nikdy pod 0):
  *  trefa:     (základ × obtížnost + rychlost) × kombo − nápovědy
@@ -181,12 +209,13 @@ export function roundScore(i: RoundScoreInput): RoundScore {
   const cost = hintCost(i.hints);
   if (!i.hitAttempt) {
     const near = nearPoints(i.nearKm);
-    return { base: 0, bonus: 0, cost, points: Math.max(0, near - cost), stars, combo: 1, near };
+    return { base: 0, bonus: 0, cost, points: Math.max(0, near - cost), stars, combo: 1, near, starBonus: 0 };
   }
-  const base = Math.round(BASE_POINTS[i.hitAttempt - 1] * STAR_MULT[stars - 1]);
+  const raw = BASE_POINTS[i.hitAttempt - 1];
+  const base = Math.round(raw * STAR_MULT[stars - 1]);
   const bonus = speedBonus(i.ms);
   const combo = i.hitAttempt === 1 ? comboMult((i.streak ?? 0) + 1) : 1;
-  return { base, bonus, cost, points: Math.max(0, Math.round((base + bonus) * combo) - cost), stars, combo, near: 0 };
+  return { base, bonus, cost, points: Math.max(0, Math.round((base + bonus) * combo) - cost), stars, combo, near: 0, starBonus: base - raw };
 }
 
 // ---------- obtížnost ----------
@@ -223,6 +252,8 @@ export interface Hint {
   text: Bi;
   highlight?: string[]; // kódy, které se zvýrazní na globusu
   unavailable?: boolean;
+  /** text.cs je vtip o zemi (jen při zapnutých vtipných komentářích); anglický text zůstává věcný */
+  quip?: boolean;
 }
 function seededPick<T>(arr: T[], seed: string): T {
   return arr[hash32(seed) % arr.length];
@@ -238,8 +269,19 @@ function fromPhrase(c: Country, useCapital: boolean, lang: Lang): string {
   return useCapital ? `hl. m. ${c.capital.cs}` : c.name.cs;
 }
 
-export function buildHint(atlas: Atlas, code: string, level: 1 | 2 | 3, seed: string): Hint {
+/** Popisek zdroje v daném jazyce: data mají několik zdrojů popsaných česky, anglická verze nesmí obsahovat češtinu. */
+export function srcLabel(src: string, lang: Lang): string {
+  if (lang === 'cs') return src;
+  return src.replace('oficiální web organizace', 'official website').replace('odhad World Bank', 'World Bank estimate').replace('OSN (UN DESA)', 'UN DESA');
+}
+export function buildHint(atlas: Atlas, code: string, level: 1 | 2 | 3, seed: string, opts: { humor?: boolean } = {}): Hint {
   const h = buildHintRaw(atlas, code, level, seed);
+  // 3. nápověda: při zapnutých vtipech český vtip, podle kterého jde zemi poznat (cena nápovědy se nemění).
+  // Anglicky zůstává věcné vodítko; země bez vtipu má věcné vodítko i česky.
+  if (level === 3 && opts.humor) {
+    const q = hintQuip(code, seed);
+    if (q) { h.text = { cs: q, en: h.text.en }; h.quip = true; }
+  }
   // pojistka: nápověda nikdy nezvýrazní samotný cíl ani nic, co se za něj počítá
   if (h.highlight) {
     h.highlight = h.highlight.filter((x) => x !== code && !atlas.isCorrect(code, x));
@@ -253,11 +295,19 @@ function buildHintRaw(atlas: Atlas, code: string, level: 1 | 2 | 3, seed: string
   const meta = atlas.data.meta;
   const isTerr = !isState(c);
   if (level === 1) {
-    if (isTerr && c.owner) {
-      const o = atlas.get(c.owner);
-      return c.type === 'D'
-        ? { level, text: { cs: `Spravuje ho: ${o.name.cs} (sporné území)`, en: `Administered by: ${o.name.en} (disputed)` }, highlight: [o.code] }
-        : { level, text: { cs: `Patří státu: ${o.name.cs}`, en: `Belongs to: ${o.name.en}` }, highlight: [o.code] };
+    // území: nejdřív KDE leží (u jakého velkého státu, přibližná zeměpisná šířka a délka), vlastník až ve 2. nápovědě
+    if (isTerr) {
+      const near = c.geo?.near ? atlas.get(c.geo.near.code) : null;
+      const [lon, lat] = c.geo?.center ?? [c.capital.lon, c.capital.lat];
+      const pos = { cs: fmtLatLon(lon, lat, 'cs'), en: fmtLatLon(lon, lat, 'en') };
+      if (near && c.geo!.near!.km <= 1500) {
+        const km = c.geo!.near!.km;
+        return { level, text: {
+          cs: km < 50 ? `Leží u státu ${near.name.cs} · ${pos.cs}` : `Nejbližší velký stát: ${near.name.cs} (≈ ${fmtKm(km, 'cs')}) · ${pos.cs}`,
+          en: km < 50 ? `Lies next to ${near.name.en} · ${pos.en}` : `Nearest large country: ${near.name.en} (≈ ${fmtKm(km, 'en')}) · ${pos.en}`,
+        }, highlight: [near.code] };
+      }
+      return { level, text: { cs: `Poloha ${pos.cs} · ${meta.continents[c.continent].cs}`, en: `Location ${pos.en} · ${meta.continents[c.continent].en}` } };
     }
     const dep = hintDependent(atlas, c, seed);
     if (dep) return { level, text: { cs: `Jedno z jeho území: ${dep.name.cs}`, en: `One of its territories: ${dep.name.en}` }, highlight: [dep.code] };
@@ -269,10 +319,15 @@ function buildHintRaw(atlas: Atlas, code: string, level: 1 | 2 | 3, seed: string
       const o = atlas.get(c.owner);
       const km = haversineKm(o.capital.lat, o.capital.lon, c.capital.lat, c.capital.lon);
       const d = dir8(bearingDeg(o.capital.lat, o.capital.lon, c.capital.lat, c.capital.lon));
+      const who = c.type === 'D' ? { cs: `Spravuje ho ${o.name.cs} (sporné území)`, en: `Administered by ${o.name.en} (disputed)` } : { cs: `Patří státu ${o.name.cs}`, en: `Belongs to ${o.name.en}` };
       return { level, text: {
-        cs: `${fmtKm(km, 'cs')} ${DIRECTIONS.cs[d]} od ${fromPhrase(o, true, 'cs')}`,
-        en: `${fmtKm(km, 'en')} ${DIRECTIONS.en[d]} of ${fromPhrase(o, true, 'en')}`,
-      } };
+        cs: `${who.cs} · ${fmtKm(km, 'cs')} ${DIRECTIONS.cs[d]} od ${fromPhrase(o, true, 'cs')}`,
+        en: `${who.en} · ${fmtKm(km, 'en')} ${DIRECTIONS.en[d]} of ${fromPhrase(o, true, 'en')}`,
+      }, highlight: [o.code] };
+    }
+    if (isTerr) {
+      const reg = meta.regions[c.region], cont = meta.continents[c.continent];
+      return { level, text: { cs: `${cont.cs} · ${reg.cs}`, en: `${cont.en} · ${reg.en}` } };
     }
     const dep = hintDependent(atlas, c, seed);
     if (dep) {
@@ -303,13 +358,13 @@ function buildHintRaw(atlas: Atlas, code: string, level: 1 | 2 | 3, seed: string
   }
   // level 3 – hospodářské vodítko jen z ověřených dat v countries.json
   const fact = c.facts.find((f) => f.kind === 'rank') || c.facts.find((f) => f.kind === 'export') || c.facts.find((f) => f.kind === 'info');
-  if (fact) return { level, text: { cs: `${fact.cs} (${fact.src}, ${fact.year})`, en: `${fact.en} (${fact.src}, ${fact.year})` } };
+  if (fact) return { level, text: { cs: `${fact.cs} (${fact.src}, ${fact.year})`, en: `${fact.en} (${srcLabel(fact.src, 'en')}, ${fact.year})` } };
   const sizes = new Map<string, number>();
   for (const x of atlas.data.countries) for (const g of x.groups) sizes.set(g, (sizes.get(g) || 0) + 1);
   const rare = c.groups.slice().sort((a, b) => sizes.get(a)! - sizes.get(b)!)[0];
   if (rare) {
     const g = meta.groups[rare];
-    return { level, text: { cs: `Člen: ${g.cs} (${g.src}, ${g.year})`, en: `Member of: ${g.en} (${g.src}, ${g.year})` } };
+    return { level, text: { cs: `Člen: ${g.cs} (${g.src}, ${g.year})`, en: `Member of: ${g.en} (${srcLabel(g.src, 'en')}, ${g.year})` } };
   }
   return { level, unavailable: true, text: { cs: 'Hospodářské vodítko k doplnění', en: 'Economic clue not yet available' } };
 }
@@ -371,19 +426,71 @@ export function weekStart(date: string): string {
 }
 
 // ---------- daily challenge ----------
-/** Země denní výzvy č. `game` (1–5): jedno zamíchání na den a sadu, hra g = g-tá sedmice → během dne se neopakují. */
-export function pickDaily(atlas: Atlas, set: SetKey, date: string, secret: string, game = 1): string[] {
-  const rnd = mulberry32(hash32(`${secret}|${date}|${set}`));
-  const all = pickN(atlas.pool(set), ROUNDS * DAILY_GAMES, rnd);
-  return all.slice((game - 1) * ROUNDS, game * ROUNDS);
+/** Kolik předchozích dnů denní výzvy Worker načte, aby se země neopakovaly. */
+export const DAILY_HISTORY_DAYS = 30;
+/** Složení denní výzvy podle obtížnosti: ★, ★★, ★★★ (součet = ROUNDS). */
+export const DAILY_STARS = [2, 3, 2] as const;
+/** Nejvýš tolik zemí z jednoho kontinentu v jedné výzvě (když to sada dovolí). */
+export const DAILY_MAX_PER_CONTINENT = 2;
+
+/**
+ * Země denní výzvy: stejné pro všechny (seed = tajemství + datum + sada), každý den jiné a promíchané.
+ * - `recent` = kódy výzev předchozích dnů od nejnovějšího (recent[0] = včera). Země z posledních dnů se vynechají;
+ *   okno je u každé skupiny zhruba polovina jejího cyklu, aby se nedalo dopočítat, co „přijde na řadu“.
+ * - Obtížnost 2× ★, 3× ★★, 2× ★★★, pokud má sada v každé skupině dost zemí (závislá území ne – skoro všechna jsou ★★★).
+ * - Nejvýš DAILY_MAX_PER_CONTINENT zemí z jednoho kontinentu; pořadí je náhodné.
+ * Když omezení nejde splnit, postupně se uvolní (kontinent → nedávné dny), takže výsledek je vždy ROUNDS různých zemí.
+ */
+export function pickDaily(atlas: Atlas, set: SetKey, date: string, secret: string, recent: string[][] = []): string[] {
+  const rnd = mulberry32(hash32(`${secret}|${date}|${set}|daily`));
+  const pool = pickN(atlas.pool(set), Infinity, rnd); // náhodné pořadí = rozhodnutí při shodě
+  const age = new Map<string, number>(); // před kolika dny byla země ve výzvě naposledy (1 = včera)
+  recent.forEach((day, i) => day.forEach((c) => { if (!age.has(c)) age.set(c, i + 1); }));
+  const ageOf = (c: string) => age.get(c) ?? Infinity;
+
+  const byStars = [1, 2, 3].map((st) => pool.filter((c) => difficulty(atlas, c) === st));
+  const balanced = byStars.every((g, i) => g.length >= DAILY_STARS[i] * 10);
+  const groups = balanced ? byStars.map((codes, i) => ({ codes, quota: DAILY_STARS[i] as number })) : [{ codes: pool, quota: ROUNDS }];
+  groups.sort((x, y) => x.codes.length / x.quota - y.codes.length / y.quota); // nejvzácnější skupina vybírá první
+
+  const picked: string[] = [];
+  const perCont = new Map<string, number>();
+  const contOk = (c: string) => (perCont.get(atlas.get(c).continent) ?? 0) < DAILY_MAX_PER_CONTINENT;
+  for (const g of groups) {
+    const gap = Math.min(recent.length, Math.floor(g.codes.length / g.quota / 2)); // „čerstvá“ = ne v posledních `gap` dnech
+    const fresh = (c: string) => ageOf(c) > gap;
+    const oldestFirst = g.codes.slice().sort((x, y) => ageOf(y) - ageOf(x)); // stabilní řazení: při shodě rozhoduje náhoda
+    const passes: [string[], (c: string) => boolean][] = [
+      [g.codes, (c) => fresh(c) && contOk(c)],
+      [g.codes, fresh],
+      [oldestFirst, () => true],
+    ];
+    let need = g.quota;
+    for (const [list, ok] of passes) {
+      for (const c of list) {
+        if (!need) break;
+        if (picked.includes(c) || !ok(c)) continue;
+        picked.push(c);
+        perCont.set(atlas.get(c).continent, (perCont.get(atlas.get(c).continent) ?? 0) + 1);
+        need--;
+      }
+    }
+  }
+  return pickN(picked, ROUNDS, rnd);
+}
+
+/** Hra pro třídu: země ze zvolených kontinentů (prázdný výběr = celý svět). Vrací i to, kolik jich bylo k dispozici. */
+export function pickClass(atlas: Atlas, set: SetKey, continents: string[], count: number, rnd: () => number): { codes: string[]; available: number } {
+  const pool = atlas.pool(set).filter((c) => !continents.length || continents.includes(atlas.get(c).continent));
+  return { codes: pickN(pool, Math.min(count, pool.length), rnd), available: pool.length };
 }
 
 // ---------- share ----------
-export interface RoundSummary { outcome: 'hit' | 'miss' | 'gaveup'; attempt: number; hints: number; points: number }
+export interface RoundSummary { outcome: 'hit' | 'miss' | 'gaveup' | 'timeout'; attempt: number; hints: number; points: number }
 export function shareText(rounds: RoundSummary[], total: number, date: string, setLabel: string, url: string, lang: Lang): string {
-  const grid = rounds.map((r) => (r.outcome === 'hit' ? (r.attempt === 1 ? '🟩' : '🟨') : '🟥') + '💡'.repeat(r.hints)).join('');
+  const grid = rounds.map((r) => (r.outcome === 'hit' ? (r.attempt === 1 ? '🟩' : '🟨') : r.outcome === 'timeout' ? '⏱️' : '🟥') + '💡'.repeat(r.hints)).join('');
   const d = lang === 'cs' ? date.split('-').reverse().map((x) => String(+x)).join('. ') : date;
-  return `Atlas ${d} · ${setLabel}\n${grid}\n${fmtNumber(total, lang)} ${lang === 'cs' ? 'b.' : 'pts'}\n${url}`;
+  return `Mappka ${d} · ${setLabel}\n${grid}\n${fmtNumber(total, lang)} ${lang === 'cs' ? 'b.' : 'pts'}\n${url}`;
 }
 
 // ---------- nicknames ----------
