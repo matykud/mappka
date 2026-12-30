@@ -1,15 +1,28 @@
-# Atlas – najdi zemi na glóbu
+# Mappka – najdi zemi na glóbu
 
-Kvízová webová hra na hledání států a závislých území na 3D glóbu. Vznikla jako pomůcka ke zkoušce
-z **Geografie světového hospodářství (VŠE)**: denní výzva, trénink, nápovědy, žebříčky, soukromé ligy
-a režim přednášky pro projektor. Běží zdarma na Cloudflare (Pages + Workers + D1).
+Kvízová webová hra na hledání států a závislých území na 3D glóbu – zeměpis hravě: denní výzva, trénink,
+nápovědy, žebříčky a režim Pro učitele (hra pro celou třídu na projektoru). Běží zdarma na Cloudflare (Workers + D1).
 
-- **Denní výzva:** 7 zemí, stejných pro všechny, reset o půlnoci (Europe/Prague). V každé sadě až **5 her denně**,
-  každá s jinými 7 zeměmi (hra č. 2 je ale u všech stejná); do žebříčku se počítá nejlepší hra dne.
+- **Denní výzva:** 7 zemí, stejných pro všechny a ve stejném pořadí, reset o půlnoci (Europe/Prague).
+  Každý den jiné a promíchané: 2× ★, 3× ★★, 2× ★★★ (kde to sada dovolí), nejvýš 2 z jednoho kontinentu
+  a bez zemí z posledních dnů (`pickDaily` v `shared/game.ts`).
+  **1 pokus denně** v každé sadě (hlídá server); obnovení stránky pokračuje v rozehrané hře. Jen ona se počítá do veřejného žebříčku.
+- **Časový limit:** 25 s na zemi pro všechny 3 pokusy (konstanta `ROUND_LIMIT_MS` v `shared/game.ts`). Čas měří server
+  (tolerance 1,5 s na síť); další země se klientovi pošle až ve chvíli, kdy jí začne běžet čas. Po vypršení kolo skončí,
+  kombo se vynuluje, kdo už tipoval, dostane útěchu za blízký tip.
 - **Najdi:** po chybném pokusu hra prozradí, jak daleko je hledaná země od tipu (nejkratší vzdálenost hranic, „sousedí“).
-- **Trénink:** nekonečný, bez žebříčku, režimy *Najdi* (klikni na glóbus) a *Pojmenuj* (napiš název).
+- **Trénink:** nekonečný, bez bodů, komba, limitu i žebříčku, nápovědy zdarma; nic se neukládá na server.
+  Režimy *Najdi*, *Pojmenuj* (napiš název), *Ekonomika* a *Indicie* (3 zeměpisné indicie: kontinent, moře a sousedé, rozloha a obyvatelé).
+- **Ekonomická stopa** (trénink, *Ekonomika*): místo názvu země hráč vidí ověřená hospodářská fakta (světová pořadí,
+  hlavní vývoz) a HDP na obyvatele (PPP, Světová banka) a zemi hledá na glóbu. Hrají se jen země s ověřenými fakty.
+  Hravá cesta, jak se naučit zeměpis i to, čím země žijí (hodí se i na zkoušky); běžné zeměpisné kvízy to nenabízejí.
+- **Komunita:** které země dělají hráčům největší problém (nejnižší úspěšnost), nejčastější záměny („Indie místo Bangladéše“),
+  země, které se nejdéle hledají, a nejsnazší země. Klepnutí na zemi ji ukáže na glóbu. Počítá se z denních výzev
+  za posledních 60 dní **bez dneška** (aby statistiky neprozradily dnešní odpovědi), země s méně než 3 odehráními se vynechají.
+  Endpoint `GET /api/community?set=…`, výsledek se na 10 minut cachuje.
 - **Sady:** Svět (193 členů OSN + Vatikán + částečně uznané Tchaj-wan, Kosovo, Palestina) · Území (55 závislých a autonomních území) · Mix.
-- **Body:** 1. pokus 1000, 2. pokus 600, 3. pokus 300, násobené obtížností země (★ ×1 / ★★ ×1,2 / ★★★ ×1,4), bonus za rychlost až +200.
+- **Body:** 1. pokus 1000, 2. pokus 600, 3. pokus 300, násobené obtížností země (★ ×1 / ★★ ×1,25 / ★★★ ×1,5, konstanta `STAR_MULT`),
+  bonus za rychlost až +200 (plný do 3 s, ve 25. s nula).
   Kombo: trefy na 1. pokus v řadě násobí kolo ×1,1, ×1,2 … až ×1,5. Netrefené kolo dá útěchu až 200 b. podle nejbližší hranice
   (0 km = soused, nad 2000 km nic). Nápovědy stojí 150 / 250 / 350. Skóre kola nikdy neklesne pod 0. Vše počítá server (`roundScore` v `shared/game.ts`).
 - **Vzhled:** pestrý glóbus (každá země má barvu odlišnou od sousedů), hranaté písmo Chakra Petch na nadpisy a tlačítka, skleněné panely.
@@ -18,7 +31,15 @@ a režim přednášky pro projektor. Běží zdarma na Cloudflare (Pages + Worke
 - **Objekty zemí:** na úvodní obrazovce stačí najet nebo ťuknout na zemi – vyskočí název a typické objekty (památky, jídlo, příroda;
   jinak odvozené z ověřeného hlavního vývozu; 3D obrázky Fluent Emoji a vlajka). Ve hře se objekty ukážou až po skončení kola, aby neprozradily odpověď
   (seznam v `web/src/icons.ts`).
-- **Ligy:** šestimístný kód + QR, žebříček dne a celkový. **Režim přednášky:** velký QR, živý žebříček (obnova po 5 s), nápovědy odemyká přednášející.
+- **Pro učitele:** učitel založí třídu (stačí název) a dostane šestimístný kód + QR. Žáci se připojí kódem nebo QR
+  (i pozdě), učitel vybere kontinenty, počet zemí (5/7/10/15) a čas na pokus (25 s / 40 s / bez limitu) a hru spustí.
+  Projektor ukazuje živé pořadí, učitel odemyká nápovědy, na konci vidí pořadí a nejtěžší země. Třída zůstává uložená:
+  pořadí hodiny i celkové pořadí za všechny hodiny. Učitel může skrýt přezdívku („Žák N“) nebo žáka odebrat; přepínač
+  „Vtipné komentáře“ je u třídy ve výchozím stavu vypnutý. Oprávnění ověřuje server; výsledky tříd nejdou do veřejného
+  žebříčku ani do série. Ligy skončily: staré odkazy a kódy lig hlásí „Ligy skončily, zkus denní výzvu“.
+- **Sdílení:** OG/Twitter náhled (`web/public/og.jpg`, 1200×630), na mobilu systémové sdílení, jinak schránka.
+  Veřejná adresa je jen ve `web/.env.production` (`VITE_SITE_URL`).
+- **Soukromí:** stránka v patičce (CZ/EN) popisuje, co hra ukládá. Je to **návrh** s místy `[DOPLNIT]`, ne právně ověřený text.
 - **Jak hrát:** popis všech módů, bodování a nápověd v aplikaci (tlačítko „Jak hrát“, poprvé se otevře samo).
 - **Jazyk:** čeština / angličtina (volba se ukládá v prohlížeči). **Ovládání:** `Enter` potvrdit · `Mezerník` další kolo · `H` nápověda · `F` celá obrazovka.
 
@@ -29,7 +50,7 @@ a režim přednášky pro projektor. Běží zdarma na Cloudflare (Pages + Worke
 ## Struktura projektu
 
 ```
-atlas/
+mappka/
 ├─ data/
 │  ├─ src/entities.tsv      # seznam 252 entit: kód, typ, vlastník, názvy CZ/EN, hl. město + souřadnice, region, aliasy
 │  ├─ src/economy.mjs       # hospodářská fakta (se zdrojem a rokem) + členství v organizacích
@@ -46,7 +67,7 @@ atlas/
 │  ├─ public/world.lo.topo.json  # hrubé hranice pro oddálený glóbus a výpočet vzdáleností (~40 kB gzip)
 │  └─ src/…                 # glóbus (D3 orthographic na canvasu), obrazovky, i18n, API klient
 └─ worker/                  # Cloudflare Worker (API) + D1
-   ├─ schema.sql            # tabulky players, daily_challenges, results, leagues, league_members
+   ├─ schema.sql            # tabulky players, daily_challenges, results, classes, class_members (leagues, league_members jen pro staré odkazy)
    ├─ migrations/           # úpravy už existující databáze (viz Aktualizace)
    ├─ src/index.ts
    └─ wrangler.toml
@@ -95,10 +116,11 @@ npm run typecheck
 ```
 
 ```bash
-node scripts/e2e-api.mjs
+PERSIST=/cesta/k/d1 node scripts/e2e-api.mjs
 ```
 
-(e2e test potřebuje běžící `npm run worker:dev` a v DB si založí testovací hráče.)
+(e2e test potřebuje běžící `wrangler dev` s čistou lokální databází ze `schema.sql` a se stejnou složkou `--persist-to`;
+založí si testovací hráče a čas kol posouvá přímo v lokální D1.)
 
 ---
 
@@ -150,12 +172,12 @@ takže není potřeba `VITE_API_URL` ani CORS.
 npm run deploy
 ```
 
-Příkaz sestaví web a nasadí ho. Wrangler vypíše adresu, např. `https://atlas.<tvuj-subdomena>.workers.dev`. Ověř:
-`https://atlas.<…>.workers.dev/api/health` → `{"ok":true,…}`. Každá další úprava = znovu `npm run deploy`.
+Příkaz sestaví web a nasadí ho. Wrangler vypíše adresu, např. `https://mappka.<tvuj-subdomena>.workers.dev`. Ověř:
+`https://mappka.<…>.workers.dev/api/health` → `{"ok":true,…}`. Každá další úprava = znovu `npm run deploy`.
 
 ### 5. (Volitelně) Oddělený frontend na Cloudflare Pages
 
-Kdybys chtěl web jinde než API: sestav ho s `VITE_API_URL=https://atlas.<…>.workers.dev npm run build`,
+Kdybys chtěl web jinde než API: sestav ho s `VITE_API_URL=https://mappka.<…>.workers.dev npm run build`,
 nasaď `npx wrangler pages deploy web/dist --project-name atlas-geo` a ve `worker/wrangler.toml` nastav
 `ALLOWED_ORIGINS = "https://atlas-geo.pages.dev"`.
 
@@ -184,8 +206,8 @@ jedním NATem (stejná IP) nenarazila.
   Klient posílá pokusy (kód kliknuté země), server měří čas, vyhodnocuje, počítá body a vrací i obsah nápověd.
 - Správná odpověď kola se klientovi pošle až po jeho skončení (trefa, 3 chyby nebo „Vzdát“).
 - Každý hráč hraje danou sadu nejvýš 5× denně (`UNIQUE(player_id, date, set_key, game)`, limit `DAILY_GAMES`
-  v `shared/game.ts`), rozehranou hru lze po obnovení stránky dohrát, ale ne začít znovu. Hry dne jsou po sobě
-  jdoucí sedmice z jednoho zamíchání, takže se v nich země neopakují a z první hry se nedá naučit druhá.
+  v `shared/game.ts`), rozehranou hru lze po obnovení stránky dohrát, ale ne začít znovu. Denní výzva vybírá ze sady
+  podle seedu, data a historie posledních 30 dnů v `daily_challenges` (proto se staré řádky nemažou). Jednou vybrané země dne se uloží a už se nemění.
 - Vzdálenost po chybném pokusu počítá server (z hrubé mapy, bez prozrazení odpovědi); trvá řádově 1 ms. Souběžné požadavky hlídá optimistický zámek (`version`).
 - Autentizace: anonymní `id.secret` v `localStorage`, server ukládá jen SHA-256 hash tajemství.
 - Rate limiting per IP a per hráč, filtr přezdívek (CZ + EN, včetně „l33t“ zápisů).
@@ -238,14 +260,27 @@ Formát faktu: `[druh, 'text CZ', 'text EN', 'zdroj', rok]`, kde druh je `rank` 
 
 ## Aktualizace existující databáze
 
-Pokud jsi databázi vytvořil(a) ještě před zavedením 5 her denně, spusť jednou migraci (přidá sloupec `game`,
-dosavadní výsledky zůstanou jako hra č. 1):
+Migrace se spouštějí jednou a popořadě. Nová instalace je nepotřebuje – `schema.sql` je aktuální.
+
+- `0002_daily_games.sql` – sloupec `game` (dřívějších 5 her denně).
+- `0003_kinds_limit_class.sql` – druhy her (`daily` / `league` / `class`), časový limit, verze bodování `rules`,
+  hry pro třídu. **Nic nemaže:** všechny dosavadní výsledky zůstanou jako `rules = 1` a původní tabulka se uloží
+  jako `results_v1_backup`. Žebříčky ukazují jen `rules = 2`, takže staré skóre (bez limitu, jiné násobky) se nemíchá s novým.
 
 ```bash
-npx wrangler d1 execute atlas --remote --file=worker/migrations/0002_daily_games.sql --config worker/wrangler.toml
+npx wrangler d1 execute atlas --remote --file=worker/migrations/0003_kinds_limit_class.sql --config worker/wrangler.toml
 ```
 
-Nová instalace ji nepotřebuje – `schema.sql` je aktuální.
+Migraci spusť těsně před nasazením nového Workeru (starý kód s novou tabulkou nepočítá).
+
+- `0004_classes.sql` – tabulky `classes` a `class_members` pro režim Pro učitele. **Nic nemaže**, ligy zůstávají v databázi.
+
+```bash
+npx wrangler d1 execute atlas --remote --file=worker/migrations/0004_classes.sql --config worker/wrangler.toml
+```
+
+- `manual_drop_leagues.sql` – **ruční krok, jen se souhlasem provozovatele:** nejdřív záloha (`wrangler d1 export`),
+  pak smazání tabulek lig. Po něm staré kódy lig hlásí „třída nenalezena“ místo „Ligy skončily“.
 
 ---
 
@@ -253,18 +288,16 @@ Nová instalace ji nepotřebuje – `schema.sql` je aktuální.
 
 - **Workers:** 100 000 požadavků/den. Jedna denní hra ≈ 15–30 požadavků.
 - **D1:** 5 mil. čtení a 100 000 zápisů/den, 5 GB.
-- **Přednáška:** projektor obnovuje žebříček každých 5 s, hráči v režimu přednášky zjišťují stav nápověd
-  každé 4 s. 100 studentů × 20 minut hraní ≈ 30 000 požadavků – v limitu, ale víc přednášek denně s velkými
-  sály by se k němu mohlo přiblížit.
+- **Hra pro třídu:** projektor obnovuje žebříček každých 1,5 s, žáci v čekárně třídy každé 2 s a stav nápověd
+  během hry každé 4 s. 100 studentů × 20 minut hraní ≈ 30 000 požadavků – v limitu, ale víc velkých
+  tříd denně by se k němu mohlo přiblížit.
 
 ---
 
 ## Známá omezení
 
-- Liga hraje **denní výzvu své sady** – všichni v sále mají stejných 7 zemí, pokud hrají svou první hru dne;
-  výsledek se započítá i do globálního žebříčku. Kdo už dnes danou sadu hrál, dostane v lize další hru dne
-  (jiné země). Na přednášce proto ať studenti hrají až v sále.
-- V režimu přednášky stojí nápovědy body stejně jako jindy; odemčená nápověda se hráčům zobrazí automaticky.
+- Ve hře pro třídu stojí nápovědy body stejně jako jindy; odemčená nápověda se hráčům zobrazí automaticky.
+- Hvězdy obtížnosti se zatím počítají z HDP na obyvatele; návrh úpravy je v `docs/hvezdy-navrh.md` (čeká na schválení).
 - Malá území (např. Gibraltar, Tokelau, Ceuta, Melilla) nemají v měřítku 1:50m vlastní polygon – na glóbu
   jsou pulzujícím bodem (drobné ostrovy jen při malém přiblížení); na bod lze ťuknout s tolerancí ~22 px na moři a ~8 px na pevnině.
 - Žebříček „Týden“ počítá od pondělí (Europe/Prague).

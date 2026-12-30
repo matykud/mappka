@@ -6,3 +6,15 @@ worker/.dev.vars
 *.log
 # velké stažené zdroje – lze znovu stáhnout (viz README › Data)
 data/raw/
+# velká média z marketingu (videa, záběry, zvuky) – drží se jen lokálně
+marketing/videa hotove/
+marketing/video materialy/raw/
+marketing/video materialy/edit/
+marketing/video materialy/archiv-v1/
+marketing/video materialy/node_modules/
+marketing/video materialy/remotion/public/
+marketing/video materialy/voiceover/**/*.mp3
+marketing/video materialy/voiceover/**/*.wav
+marketing/video materialy/music/*.wav
+marketing/video materialy/music/*.png
+backups/

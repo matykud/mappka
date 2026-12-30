@@ -1,9 +1,10 @@
 {
  "meta": {
-  "generated": "2026-12-19",
+  "generated": "2026-12-25",
   "sources": {
    "borders": "Natural Earth 1:50m Admin 0 – Countries (public domain), naturalearthdata.com",
-   "gdp": "World Bank WDI, NY.GDP.PCAP.PP.CD (GDP per capita, PPP, current international $)"
+   "gdp": "World Bank WDI, NY.GDP.PCAP.PP.CD (GDP per capita, PPP, current international $)",
+   "geo": "rozloha, poloha a pobřeží vypočtené z mapy Natural Earth 1:50m (přibližné); obyvatelé a oficiální název: Natural Earth Admin 0"
   },
   "regions": {
    "naf": {
@@ -466,7 +467,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 28300,
+    "bbox": [
+     19.3,
+     39.7,
+     21,
+     42.6
+    ],
+    "center": [
+     20.1,
+     41.1
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 2854191,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Albania"
   },
   {
    "code": "AD",
@@ -500,7 +521,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 442,
+    "bbox": [
+     1.4,
+     42.4,
+     1.7,
+     42.6
+    ],
+    "center": [
+     1.6,
+     42.5
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 77142,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Principality of Andorra"
   },
   {
    "code": "AT",
@@ -546,7 +587,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 83900,
+    "bbox": [
+     9.5,
+     46.4,
+     17.1,
+     49
+    ],
+    "center": [
+     14.1,
+     47.6
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 8877067,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Austria"
   },
   {
    "code": "BY",
@@ -589,7 +650,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 207000,
+    "bbox": [
+     23.2,
+     51.3,
+     32.7,
+     56.1
+    ],
+    "center": [
+     28,
+     53.5
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 9466856,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Belarus"
   },
   {
    "code": "BE",
@@ -629,7 +710,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 30600,
+    "bbox": [
+     2.5,
+     49.5,
+     6.4,
+     51.5
+    ],
+    "center": [
+     4.6,
+     50.6
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 11484055,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Kingdom of Belgium"
   },
   {
    "code": "BA",
@@ -670,7 +771,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 51700,
+    "bbox": [
+     15.7,
+     42.6,
+     19.6,
+     45.3
+    ],
+    "center": [
+     17.8,
+     44.2
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 3301000,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Bosnia and Herzegovina"
   },
   {
    "code": "BG",
@@ -710,7 +831,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 112000,
+    "bbox": [
+     22.3,
+     41.2,
+     28.6,
+     44.2
+    ],
+    "center": [
+     25.2,
+     42.8
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 6975761,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Bulgaria"
   },
   {
    "code": "HR",
@@ -750,7 +891,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 54400,
+    "bbox": [
+     13.5,
+     42.4,
+     19.4,
+     46.5
+    ],
+    "center": [
+     16.4,
+     45.2
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 4067500,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Croatia"
   },
   {
    "code": "CY",
@@ -784,7 +945,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 9180,
+    "bbox": [
+     32.3,
+     34.6,
+     34.6,
+     35.7
+    ],
+    "center": [
+     33,
+     34.9
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 1198575,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Cyprus"
   },
   {
    "code": "CZ",
@@ -836,7 +1017,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 78500,
+    "bbox": [
+     12.1,
+     48.6,
+     18.8,
+     51
+    ],
+    "center": [
+     15.3,
+     49.7
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 10669709,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Czech Republic"
   },
   {
    "code": "DK",
@@ -876,7 +1077,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 42400,
+    "bbox": [
+     8.1,
+     54.6,
+     15.1,
+     57.7
+    ],
+    "center": [
+     9.3,
+     56.2
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 5818553,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Kingdom of Denmark"
   },
   {
    "code": "EE",
@@ -914,7 +1135,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 45500,
+    "bbox": [
+     21.9,
+     57.5,
+     28.2,
+     59.6
+    ],
+    "center": [
+     25.8,
+     58.7
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 1326590,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Estonia"
   },
   {
    "code": "FI",
@@ -956,7 +1197,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 330000,
+    "bbox": [
+     20.6,
+     59.8,
+     31.5,
+     70.1
+    ],
+    "center": [
+     26.2,
+     64.3
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 5520314,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Finland"
   },
   {
    "code": "FR",
@@ -1031,7 +1292,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 546000,
+    "bbox": [
+     -4.8,
+     41.4,
+     9.6,
+     51.1
+    ],
+    "center": [
+     2.5,
+     46.6
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 67059887,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "French Republic"
   },
   {
    "code": "DE",
@@ -1098,7 +1379,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 356000,
+    "bbox": [
+     5.9,
+     47.3,
+     15,
+     55.1
+    ],
+    "center": [
+     10.4,
+     51
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 83132799,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Federal Republic of Germany"
   },
   {
    "code": "GR",
@@ -1140,7 +1441,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 130000,
+    "bbox": [
+     19.6,
+     34.9,
+     28.2,
+     41.7
+    ],
+    "center": [
+     22.6,
+     39.5
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 10716322,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Hellenic Republic"
   },
   {
    "code": "HU",
@@ -1182,7 +1503,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 93000,
+    "bbox": [
+     16.1,
+     45.8,
+     22.9,
+     48.6
+    ],
+    "center": [
+     19.4,
+     47.2
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 9769949,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Hungary"
   },
   {
    "code": "IS",
@@ -1224,7 +1565,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 101000,
+    "bbox": [
+     -24.5,
+     63.4,
+     -13.6,
+     66.5
+    ],
+    "center": [
+     -18.6,
+     65
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 361313,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Iceland"
   },
   {
    "code": "IE",
@@ -1271,7 +1632,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 68700,
+    "bbox": [
+     -10.4,
+     51.5,
+     -6,
+     55.4
+    ],
+    "center": [
+     -8.1,
+     53.2
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 4941444,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Ireland"
   },
   {
    "code": "IT",
@@ -1317,7 +1698,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 300000,
+    "bbox": [
+     6.6,
+     36.7,
+     18.5,
+     47.1
+    ],
+    "center": [
+     12.3,
+     43.5
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 60297396,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Italian Republic"
   },
   {
    "code": "XK",
@@ -1354,7 +1755,31 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 10900,
+    "bbox": [
+     20,
+     41.9,
+     21.8,
+     43.3
+    ],
+    "center": [
+     20.9,
+     42.6
+    ],
+    "coast": "none",
+    "near": {
+     "code": "RS",
+     "km": 0
+    }
+   },
+   "pop": {
+    "value": 1794248,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Kosovo"
   },
   {
    "code": "LV",
@@ -1394,7 +1819,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 64300,
+    "bbox": [
+     21,
+     55.7,
+     28.2,
+     58.1
+    ],
+    "center": [
+     24.9,
+     56.9
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 1912789,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Latvia"
   },
   {
    "code": "LI",
@@ -1426,7 +1871,27 @@
     "EFTA"
    ],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 138,
+    "bbox": [
+     9.5,
+     47.1,
+     9.6,
+     47.3
+    ],
+    "center": [
+     9.5,
+     47.1
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 38019,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Principality of Liechtenstein"
   },
   {
    "code": "LT",
@@ -1466,7 +1931,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 64500,
+    "bbox": [
+     20.9,
+     53.9,
+     26.8,
+     56.4
+    ],
+    "center": [
+     23.9,
+     55.3
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 2786844,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Lithuania"
   },
   {
    "code": "LU",
@@ -1505,7 +1990,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 2610,
+    "bbox": [
+     5.7,
+     49.4,
+     6.5,
+     50.2
+    ],
+    "center": [
+     6.1,
+     49.8
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 619896,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Grand Duchy of Luxembourg"
   },
   {
    "code": "MT",
@@ -1539,7 +2044,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 274,
+    "bbox": [
+     14.2,
+     35.8,
+     14.6,
+     36.1
+    ],
+    "center": [
+     14.4,
+     35.9
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 502653,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Malta"
   },
   {
    "code": "MD",
@@ -1578,7 +2103,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 33100,
+    "bbox": [
+     26.6,
+     45.5,
+     30.1,
+     48.5
+    ],
+    "center": [
+     28.5,
+     47.2
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 2657637,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Moldova"
   },
   {
    "code": "MC",
@@ -1607,7 +2152,27 @@
    "small": true,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 12,
+    "bbox": [
+     7.4,
+     43.7,
+     7.4,
+     43.8
+    ],
+    "center": [
+     7.4,
+     43.8
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 38964,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Principality of Monaco"
   },
   {
    "code": "ME",
@@ -1644,7 +2209,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 13700,
+    "bbox": [
+     18.4,
+     41.9,
+     20.3,
+     43.5
+    ],
+    "center": [
+     19.2,
+     42.8
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 622137,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Montenegro"
   },
   {
    "code": "NL",
@@ -1701,7 +2286,27 @@
      "src": "Port of Rotterdam",
      "year": 2023
     }
-   ]
+   ],
+   "geo": {
+    "area": 36900,
+    "bbox": [
+     3.4,
+     50.8,
+     7.2,
+     53.6
+    ],
+    "center": [
+     5.6,
+     52.3
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 17332850,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Kingdom of the Netherlands"
   },
   {
    "code": "MK",
@@ -1742,7 +2347,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 25400,
+    "bbox": [
+     20.4,
+     40.8,
+     23,
+     42.4
+    ],
+    "center": [
+     21.7,
+     41.6
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 2083459,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of North Macedonia"
   },
   {
    "code": "NO",
@@ -1798,7 +2423,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 323000,
+    "bbox": [
+     -9.1,
+     58,
+     31,
+     71.2
+    ],
+    "center": [
+     12.2,
+     63.8
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 5347896,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Kingdom of Norway"
   },
   {
    "code": "PL",
@@ -1840,7 +2485,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 313000,
+    "bbox": [
+     14.1,
+     49,
+     24.1,
+     54.8
+    ],
+    "center": [
+     19.4,
+     52.1
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 37970874,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Poland"
   },
   {
    "code": "PT",
@@ -1881,7 +2546,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 87900,
+    "bbox": [
+     -9.5,
+     37,
+     -6.2,
+     42.1
+    ],
+    "center": [
+     -8,
+     39.7
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 10269417,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Portuguese Republic"
   },
   {
    "code": "RO",
@@ -1920,7 +2605,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 236000,
+    "bbox": [
+     20.2,
+     43.7,
+     29.7,
+     48.3
+    ],
+    "center": [
+     25,
+     45.8
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 19356544,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Romania"
   },
   {
    "code": "RU",
@@ -1990,7 +2695,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 16900000,
+    "bbox": [
+     19.6,
+     41.2,
+     -169.7,
+     81.9
+    ],
+    "center": [
+     95.1,
+     65.7
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 144373535,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Russian Federation"
   },
   {
    "code": "SM",
@@ -2023,7 +2748,27 @@
     "year": 2023,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 68,
+    "bbox": [
+     12.4,
+     43.9,
+     12.5,
+     44
+    ],
+    "center": [
+     12.5,
+     43.9
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 33860,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of San Marino"
   },
   {
    "code": "RS",
@@ -2063,7 +2808,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 77500,
+    "bbox": [
+     18.8,
+     42.2,
+     23,
+     46.2
+    ],
+    "center": [
+     20.8,
+     44.2
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 6944975,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Serbia"
   },
   {
    "code": "SK",
@@ -2123,7 +2888,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 48300,
+    "bbox": [
+     16.9,
+     47.8,
+     22.5,
+     49.6
+    ],
+    "center": [
+     19.5,
+     48.7
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 5454073,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Slovak Republic"
   },
   {
    "code": "SI",
@@ -2163,7 +2948,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 20200,
+    "bbox": [
+     13.4,
+     45.4,
+     16.5,
+     46.9
+    ],
+    "center": [
+     14.8,
+     46.1
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 2087946,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Slovenia"
   },
   {
    "code": "ES",
@@ -2217,7 +3022,27 @@
      "src": "FAO",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 499000,
+    "bbox": [
+     -9.2,
+     36,
+     4.3,
+     43.8
+    ],
+    "center": [
+     -3.6,
+     40.4
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 47076781,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Kingdom of Spain"
   },
   {
    "code": "SE",
@@ -2254,7 +3079,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 443000,
+    "bbox": [
+     11.1,
+     55.3,
+     24.2,
+     69
+    ],
+    "center": [
+     16.2,
+     62.4
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 10285453,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Kingdom of Sweden"
   },
   {
    "code": "CH",
@@ -2304,7 +3149,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 41200,
+    "bbox": [
+     6,
+     45.8,
+     10.5,
+     47.8
+    ],
+    "center": [
+     8.2,
+     46.8
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 8574832,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Swiss Confederation"
   },
   {
    "code": "UA",
@@ -2358,7 +3223,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 570000,
+    "bbox": [
+     22.1,
+     45.2,
+     40.1,
+     52.4
+    ],
+    "center": [
+     31.3,
+     49.2
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 44385155,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Ukraine"
   },
   {
    "code": "GB",
@@ -2421,7 +3306,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 240000,
+    "bbox": [
+     -8.1,
+     50,
+     1.7,
+     60.8
+    ],
+    "center": [
+     -2.4,
+     53.8
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 66834405,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "United Kingdom of Great Britain and Northern Ireland"
   },
   {
    "code": "VA",
@@ -2456,7 +3361,27 @@
    "small": true,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 0.7,
+    "bbox": [
+     12.4,
+     41.9,
+     12.4,
+     41.9
+    ],
+    "center": [
+     12.4,
+     41.9
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 825,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "State of the Vatican City"
   },
   {
    "code": "AF",
@@ -2494,7 +3419,27 @@
     "year": 2024,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 642000,
+    "bbox": [
+     60.5,
+     29.4,
+     74.9,
+     38.5
+    ],
+    "center": [
+     65.9,
+     33.8
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 38041754,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Islamic State of Afghanistan"
   },
   {
    "code": "AM",
@@ -2532,7 +3477,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 29600,
+    "bbox": [
+     43.4,
+     38.9,
+     46.6,
+     41.3
+    ],
+    "center": [
+     44.9,
+     40.3
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 2957731,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Armenia"
   },
   {
    "code": "AZ",
@@ -2577,7 +3542,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 86400,
+    "bbox": [
+     44.8,
+     38.4,
+     50.4,
+     41.9
+    ],
+    "center": [
+     47.7,
+     40.3
+    ],
+    "coast": "caspian"
+   },
+   "pop": {
+    "value": 10023318,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Azerbaijan"
   },
   {
    "code": "BH",
@@ -2610,7 +3595,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 541,
+    "bbox": [
+     50.5,
+     25.8,
+     50.6,
+     26.2
+    ],
+    "center": [
+     50.5,
+     26
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 1641172,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Kingdom of Bahrain"
   },
   {
    "code": "BD",
@@ -2659,7 +3664,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 136000,
+    "bbox": [
+     88,
+     20.8,
+     92.6,
+     26.6
+    ],
+    "center": [
+     90.2,
+     23.9
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 163046161,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "People's Republic of Bangladesh"
   },
   {
    "code": "BT",
@@ -2701,7 +3726,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 39900,
+    "bbox": [
+     88.7,
+     26.7,
+     92.1,
+     28.3
+    ],
+    "center": [
+     90.4,
+     27.4
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 763092,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Kingdom of Bhutan"
   },
   {
    "code": "BN",
@@ -2743,7 +3788,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 5670,
+    "bbox": [
+     114.1,
+     4,
+     115.3,
+     5
+    ],
+    "center": [
+     114.6,
+     4.5
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 433285,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Negara Brunei Darussalam"
   },
   {
    "code": "KH",
@@ -2789,7 +3854,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 181000,
+    "bbox": [
+     102.3,
+     10.4,
+     107.6,
+     14.7
+    ],
+    "center": [
+     104.9,
+     12.7
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 16486542,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Kingdom of Cambodia"
   },
   {
    "code": "CN",
@@ -2872,7 +3957,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 9370000,
+    "bbox": [
+     73.6,
+     18.2,
+     134.8,
+     53.6
+    ],
+    "center": [
+     103.3,
+     36.8
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 1397715000,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "People's Republic of China"
   },
   {
    "code": "GE",
@@ -2910,7 +4015,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 69300,
+    "bbox": [
+     40,
+     41.1,
+     46.7,
+     43.6
+    ],
+    "center": [
+     43.5,
+     42.2
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 3720382,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Georgia"
   },
   {
    "code": "IN",
@@ -2975,7 +4100,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 3160000,
+    "bbox": [
+     68.2,
+     6.7,
+     97.3,
+     35.7
+    ],
+    "center": [
+     79.5,
+     22.8
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 1366417754,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of India"
   },
   {
    "code": "ID",
@@ -3031,7 +4176,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 1870000,
+    "bbox": [
+     95.2,
+     -10.9,
+     141,
+     5.9
+    ],
+    "center": [
+     114,
+     -0.2
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 270625568,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Indonesia"
   },
   {
    "code": "IR",
@@ -3075,7 +4240,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 1620000,
+    "bbox": [
+     44,
+     25.1,
+     63.3,
+     39.8
+    ],
+    "center": [
+     54.4,
+     32.5
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 82913906,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Islamic Republic of Iran"
   },
   {
    "code": "IQ",
@@ -3123,7 +4308,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 437000,
+    "bbox": [
+     38.8,
+     29.1,
+     48.5,
+     37.4
+    ],
+    "center": [
+     43.8,
+     33
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 39309783,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Iraq"
   },
   {
    "code": "IL",
@@ -3162,7 +4367,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 22100,
+    "bbox": [
+     34.2,
+     29.5,
+     35.9,
+     33.4
+    ],
+    "center": [
+     35,
+     31.4
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 9053300,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "State of Israel"
   },
   {
    "code": "JP",
@@ -3208,7 +4433,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 370000,
+    "bbox": [
+     123.7,
+     24.3,
+     145.8,
+     45.5
+    ],
+    "center": [
+     137.9,
+     36.6
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 126264931,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Japan"
   },
   {
    "code": "JO",
@@ -3245,7 +4490,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 88900,
+    "bbox": [
+     35,
+     29.2,
+     39.3,
+     33.4
+    ],
+    "center": [
+     36.8,
+     31.2
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 10101694,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Hashemite Kingdom of Jordan"
   },
   {
    "code": "KZ",
@@ -3299,7 +4564,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 2710000,
+    "bbox": [
+     46.6,
+     40.6,
+     87.3,
+     55.4
+    ],
+    "center": [
+     67.2,
+     48.4
+    ],
+    "coast": "caspian"
+   },
+   "pop": {
+    "value": 18513930,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Kazakhstan"
   },
   {
    "code": "KW",
@@ -3344,7 +4629,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 17300,
+    "bbox": [
+     46.5,
+     28.5,
+     48.4,
+     30.1
+    ],
+    "center": [
+     47.6,
+     29.3
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 4207083,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "State of Kuwait"
   },
   {
    "code": "KG",
@@ -3396,7 +4701,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 199000,
+    "bbox": [
+     69.2,
+     39.2,
+     80.2,
+     43.2
+    ],
+    "center": [
+     74.5,
+     41.5
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 6456900,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Kyrgyz Republic"
   },
   {
    "code": "LA",
@@ -3436,7 +4761,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 229000,
+    "bbox": [
+     100.1,
+     13.9,
+     107.7,
+     22.5
+    ],
+    "center": [
+     103.8,
+     18.5
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 7169455,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Lao People's Democratic Republic"
   },
   {
    "code": "LB",
@@ -3470,7 +4815,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 10000,
+    "bbox": [
+     35.1,
+     33.1,
+     36.6,
+     34.7
+    ],
+    "center": [
+     35.9,
+     33.9
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 6855713,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Lebanese Republic"
   },
   {
    "code": "MY",
@@ -3525,7 +4890,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 328000,
+    "bbox": [
+     99.6,
+     0.9,
+     119.3,
+     7.4
+    ],
+    "center": [
+     114.7,
+     3.6
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 31949777,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Malaysia"
   },
   {
    "code": "MV",
@@ -3556,7 +4941,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 66,
+    "bbox": [
+     73.4,
+     3.2,
+     73.5,
+     4.2
+    ],
+    "center": [
+     73.4,
+     3.3
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 530953,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Maldives"
   },
   {
    "code": "MN",
@@ -3598,7 +5003,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 1560000,
+    "bbox": [
+     87.7,
+     41.6,
+     119.9,
+     52.1
+    ],
+    "center": [
+     103.1,
+     47
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 3225167,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Mongolia"
   },
   {
    "code": "MM",
@@ -3642,7 +5067,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 663000,
+    "bbox": [
+     92.2,
+     9.9,
+     101.1,
+     28.5
+    ],
+    "center": [
+     96.5,
+     21.1
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 54045420,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of the Union of Myanmar"
   },
   {
    "code": "NP",
@@ -3676,7 +5121,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 147000,
+    "bbox": [
+     80.1,
+     26.4,
+     88.2,
+     30.4
+    ],
+    "center": [
+     83.9,
+     28.3
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 28608710,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Nepal"
   },
   {
    "code": "KP",
@@ -3713,7 +5178,27 @@
    "small": false,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 122000,
+    "bbox": [
+     124.3,
+     37.7,
+     130.7,
+     43
+    ],
+    "center": [
+     127.2,
+     40.1
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 25666161,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Democratic People's Republic of Korea"
   },
   {
    "code": "OM",
@@ -3758,7 +5243,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 312000,
+    "bbox": [
+     52,
+     16.6,
+     59.8,
+     26.4
+    ],
+    "center": [
+     56.1,
+     20.6
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 4974986,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Sultanate of Oman"
   },
   {
    "code": "PK",
@@ -3794,7 +5299,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 874000,
+    "bbox": [
+     60.8,
+     23.8,
+     77,
+     37
+    ],
+    "center": [
+     69.2,
+     29.9
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 216565318,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Islamic Republic of Pakistan"
   },
   {
    "code": "PS",
@@ -3834,7 +5359,31 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 6330,
+    "bbox": [
+     34.2,
+     31.2,
+     35.6,
+     32.5
+    ],
+    "center": [
+     35.2,
+     31.9
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "JO",
+     "km": 0
+    }
+   },
+   "pop": {
+    "value": 4685306,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "West Bank and Gaza"
   },
   {
    "code": "PH",
@@ -3877,7 +5426,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 290000,
+    "bbox": [
+     117,
+     5.1,
+     126.6,
+     20.8
+    ],
+    "center": [
+     121.4,
+     15.9
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 108116615,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of the Philippines"
   },
   {
    "code": "QA",
@@ -3927,7 +5496,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 11100,
+    "bbox": [
+     50.8,
+     24.6,
+     51.6,
+     26.2
+    ],
+    "center": [
+     51.2,
+     25.3
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 2832067,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "State of Qatar"
   },
   {
    "code": "SA",
@@ -3985,7 +5574,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 1930000,
+    "bbox": [
+     34.6,
+     16.4,
+     55.6,
+     32.1
+    ],
+    "center": [
+     44.7,
+     24.1
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 34268528,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Kingdom of Saudi Arabia"
   },
   {
    "code": "SG",
@@ -4029,7 +5638,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 485,
+    "bbox": [
+     103.7,
+     1.3,
+     104,
+     1.4
+    ],
+    "center": [
+     103.8,
+     1.4
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 5703569,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Singapore"
   },
   {
    "code": "KR",
@@ -4080,7 +5709,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 97200,
+    "bbox": [
+     126,
+     33.2,
+     130.9,
+     38.6
+    ],
+    "center": [
+     127.9,
+     36.5
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 51709098,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Korea"
   },
   {
    "code": "LK",
@@ -4115,7 +5764,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 66000,
+    "bbox": [
+     79.7,
+     5.9,
+     81.9,
+     9.8
+    ],
+    "center": [
+     80.7,
+     7.6
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 21803000,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Democratic Socialist Republic of Sri Lanka"
   },
   {
    "code": "SY",
@@ -4152,7 +5821,27 @@
     "year": 2022,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 186000,
+    "bbox": [
+     35.8,
+     32.3,
+     42.4,
+     37.3
+    ],
+    "center": [
+     38.5,
+     35
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 17070135,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Syrian Arab Republic"
   },
   {
    "code": "TW",
@@ -4196,7 +5885,30 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 36000,
+    "bbox": [
+     118.3,
+     21.9,
+     121.9,
+     25.3
+    ],
+    "center": [
+     121,
+     23.7
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "CN",
+     "km": 11
+    }
+   },
+   "pop": {
+    "value": 23568378,
+    "year": 2020,
+    "src": "Natural Earth (odhad World Bank)"
+   }
   },
   {
    "code": "TJ",
@@ -4232,7 +5944,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 142000,
+    "bbox": [
+     67.3,
+     36.7,
+     75.1,
+     41
+    ],
+    "center": [
+     71,
+     38.5
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 9321018,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Tajikistan"
   },
   {
    "code": "TH",
@@ -4289,7 +6021,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 516000,
+    "bbox": [
+     97.4,
+     5.6,
+     105.6,
+     20.4
+    ],
+    "center": [
+     101,
+     15.1
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 69625582,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Kingdom of Thailand"
   },
   {
    "code": "TL",
@@ -4328,7 +6080,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 15000,
+    "bbox": [
+     124,
+     -9.5,
+     127.3,
+     -8.1
+    ],
+    "center": [
+     125.9,
+     -8.8
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 1293119,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Democratic Republic of Timor-Leste"
   },
   {
    "code": "TR",
@@ -4382,7 +6154,27 @@
      "src": "FAO",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 780000,
+    "bbox": [
+     25.7,
+     35.8,
+     44.8,
+     42.1
+    ],
+    "center": [
+     35.4,
+     39.1
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 83429615,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Turkey"
   },
   {
    "code": "TM",
@@ -4426,7 +6218,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 471000,
+    "bbox": [
+     52.5,
+     35.2,
+     66.6,
+     42.8
+    ],
+    "center": [
+     59.4,
+     39.1
+    ],
+    "coast": "caspian"
+   },
+   "pop": {
+    "value": 5942089,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Turkmenistan"
   },
   {
    "code": "AE",
@@ -4470,7 +6282,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 71300,
+    "bbox": [
+     51.6,
+     22.6,
+     56.4,
+     26.1
+    ],
+    "center": [
+     54.3,
+     23.9
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 9770529,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "United Arab Emirates"
   },
   {
    "code": "UZ",
@@ -4515,7 +6347,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 447000,
+    "bbox": [
+     56,
+     37.2,
+     73.1,
+     45.6
+    ],
+    "center": [
+     63.3,
+     41.8
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 33580650,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Uzbekistan"
   },
   {
    "code": "VN",
@@ -4572,7 +6424,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 329000,
+    "bbox": [
+     102.1,
+     8.6,
+     109.4,
+     23.3
+    ],
+    "center": [
+     106.3,
+     16.6
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 96462106,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Socialist Republic of Vietnam"
   },
   {
    "code": "YE",
@@ -4602,7 +6474,27 @@
    "small": false,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 454000,
+    "bbox": [
+     42.5,
+     12.3,
+     54.5,
+     19
+    ],
+    "center": [
+     47.5,
+     15.9
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 29161922,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Yemen"
   },
   {
    "code": "DZ",
@@ -4651,7 +6543,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 2320000,
+    "bbox": [
+     -8.7,
+     19,
+     12,
+     37.1
+    ],
+    "center": [
+     2.6,
+     28.1
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 43053054,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "People's Democratic Republic of Algeria"
   },
   {
    "code": "AO",
@@ -4697,7 +6609,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 1250000,
+    "bbox": [
+     11.7,
+     -18,
+     24,
+     -4.4
+    ],
+    "center": [
+     17.6,
+     -12.3
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 31825295,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "People's Republic of Angola"
   },
   {
    "code": "BJ",
@@ -4736,7 +6668,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 117000,
+    "bbox": [
+     0.8,
+     6.2,
+     3.8,
+     12.4
+    ],
+    "center": [
+     2.3,
+     9.6
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 11801151,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Benin"
   },
   {
    "code": "BW",
@@ -4782,7 +6734,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 581000,
+    "bbox": [
+     20,
+     -26.9,
+     29.4,
+     -17.8
+    ],
+    "center": [
+     23.8,
+     -22.2
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 2303697,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Botswana"
   },
   {
    "code": "BF",
@@ -4831,7 +6803,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 274000,
+    "bbox": [
+     -5.5,
+     9.4,
+     2.4,
+     15.1
+    ],
+    "center": [
+     -1.8,
+     12.3
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 20321378,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Burkina Faso"
   },
   {
    "code": "BI",
@@ -4868,7 +6860,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 27200,
+    "bbox": [
+     29,
+     -4.5,
+     30.8,
+     -2.3
+    ],
+    "center": [
+     29.9,
+     -3.4
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 11530580,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Burundi"
   },
   {
    "code": "CV",
@@ -4905,7 +6917,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 3590,
+    "bbox": [
+     -25.3,
+     14.8,
+     -22.7,
+     17.2
+    ],
+    "center": [
+     -23.6,
+     15.1
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 549935,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Cabo Verde"
   },
   {
    "code": "CM",
@@ -4945,7 +6977,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 466000,
+    "bbox": [
+     8.5,
+     1.7,
+     16.2,
+     13.1
+    ],
+    "center": [
+     12.7,
+     5.7
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 25876380,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Cameroon"
   },
   {
    "code": "CF",
@@ -4989,7 +7041,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 621000,
+    "bbox": [
+     14.4,
+     2.3,
+     27.4,
+     11
+    ],
+    "center": [
+     20.5,
+     6.6
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 4745185,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Central African Republic"
   },
   {
    "code": "TD",
@@ -5037,7 +7109,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 1270000,
+    "bbox": [
+     13.4,
+     7.5,
+     24,
+     23.4
+    ],
+    "center": [
+     18.6,
+     15.3
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 15946876,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Chad"
   },
   {
    "code": "KM",
@@ -5074,7 +7166,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 1590,
+    "bbox": [
+     43.2,
+     -12.4,
+     44.5,
+     -11.4
+    ],
+    "center": [
+     43.3,
+     -11.7
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 850886,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Union of the Comoros"
   },
   {
    "code": "CG",
@@ -5128,7 +7240,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 347000,
+    "bbox": [
+     11.1,
+     -5,
+     18.6,
+     3.7
+    ],
+    "center": [
+     15.2,
+     -0.8
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 5380508,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of the Congo"
   },
   {
    "code": "CD",
@@ -5197,7 +7329,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 2330000,
+    "bbox": [
+     12.2,
+     -13.5,
+     31.3,
+     5.3
+    ],
+    "center": [
+     23.6,
+     -2.9
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 86790567,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Democratic Republic of the Congo"
   },
   {
    "code": "CI",
@@ -5256,7 +7408,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 322000,
+    "bbox": [
+     -8.6,
+     4.4,
+     -2.5,
+     10.7
+    ],
+    "center": [
+     -5.6,
+     7.6
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 25716544,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Ivory Coast"
   },
   {
    "code": "DJ",
@@ -5291,7 +7463,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 21700,
+    "bbox": [
+     41.8,
+     10.9,
+     43.4,
+     12.7
+    ],
+    "center": [
+     42.6,
+     11.7
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 973560,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Djibouti"
   },
   {
    "code": "EG",
@@ -5329,7 +7521,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 1000000,
+    "bbox": [
+     24.7,
+     22,
+     36.9,
+     31.7
+    ],
+    "center": [
+     29.9,
+     26.5
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 100388073,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Arab Republic of Egypt"
   },
   {
    "code": "GQ",
@@ -5374,7 +7586,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 26600,
+    "bbox": [
+     8.4,
+     1,
+     11.3,
+     3.8
+    ],
+    "center": [
+     10.5,
+     1.6
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 1355986,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Equatorial Guinea"
   },
   {
    "code": "ER",
@@ -5405,7 +7637,27 @@
    "small": false,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 124000,
+    "bbox": [
+     36.4,
+     12.4,
+     43.1,
+     18
+    ],
+    "center": [
+     38.8,
+     15.4
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 6081196,
+    "year": 2020,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "State of Eritrea"
   },
   {
    "code": "SZ",
@@ -5446,7 +7698,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 17000,
+    "bbox": [
+     30.8,
+     -27.3,
+     32.1,
+     -25.7
+    ],
+    "center": [
+     31.5,
+     -26.6
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 1148130,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Kingdom of eSwatini"
   },
   {
    "code": "ET",
@@ -5501,7 +7773,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 1130000,
+    "bbox": [
+     33,
+     3.5,
+     48,
+     14.9
+    ],
+    "center": [
+     39.6,
+     8.6
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 112078730,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Federal Democratic Republic of Ethiopia"
   },
   {
    "code": "GA",
@@ -5547,7 +7839,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 261000,
+    "bbox": [
+     8.7,
+     -3.9,
+     14.5,
+     2.3
+    ],
+    "center": [
+     11.8,
+     -0.6
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 2172579,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Gabonese Republic"
   },
   {
    "code": "GM",
@@ -5584,7 +7896,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 10300,
+    "bbox": [
+     -16.8,
+     13.1,
+     -13.8,
+     13.8
+    ],
+    "center": [
+     -15.4,
+     13.5
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 2347706,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of the Gambia"
   },
   {
    "code": "GH",
@@ -5636,7 +7968,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 240000,
+    "bbox": [
+     -3.2,
+     4.8,
+     1.2,
+     11.2
+    ],
+    "center": [
+     -1.2,
+     7.9
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 30417856,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Ghana"
   },
   {
    "code": "GN",
@@ -5691,7 +8043,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 245000,
+    "bbox": [
+     -15.1,
+     7.2,
+     -7.7,
+     12.7
+    ],
+    "center": [
+     -10.9,
+     10.4
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 12771246,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Guinea"
   },
   {
    "code": "GW",
@@ -5728,7 +8100,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 32100,
+    "bbox": [
+     -16.7,
+     10.9,
+     -13.7,
+     12.7
+    ],
+    "center": [
+     -14.9,
+     12.1
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 1920922,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Guinea-Bissau"
   },
   {
    "code": "KE",
@@ -5775,7 +8167,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 595000,
+    "bbox": [
+     33.9,
+     -4.7,
+     41.9,
+     5.5
+    ],
+    "center": [
+     37.8,
+     0.6
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 52573973,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Kenya"
   },
   {
    "code": "LS",
@@ -5811,7 +8223,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 30000,
+    "bbox": [
+     27.1,
+     -30.6,
+     29.4,
+     -28.6
+    ],
+    "center": [
+     28.2,
+     -29.6
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 2125268,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Kingdom of Lesotho"
   },
   {
    "code": "LR",
@@ -5848,7 +8280,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 95700,
+    "bbox": [
+     -11.5,
+     4.4,
+     -7.4,
+     8.5
+    ],
+    "center": [
+     -9.3,
+     6.5
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 4937374,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Liberia"
   },
   {
    "code": "LY",
@@ -5896,7 +8348,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 1630000,
+    "bbox": [
+     9.3,
+     19.5,
+     25.2,
+     33.2
+    ],
+    "center": [
+     18.1,
+     27
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 6777452,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Libya"
   },
   {
    "code": "MG",
@@ -5937,7 +8409,27 @@
      "src": "FAO",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 595000,
+    "bbox": [
+     43.3,
+     -25.6,
+     50.5,
+     -12.1
+    ],
+    "center": [
+     46.7,
+     -19.3
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 26969307,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Madagascar"
   },
   {
    "code": "MW",
@@ -5974,7 +8466,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 120000,
+    "bbox": [
+     32.7,
+     -17.1,
+     35.9,
+     -9.4
+    ],
+    "center": [
+     34.3,
+     -13.2
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 18628747,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Malawi"
   },
   {
    "code": "ML",
@@ -6024,7 +8536,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 1260000,
+    "bbox": [
+     -12.3,
+     10.1,
+     4.2,
+     25
+    ],
+    "center": [
+     -3.6,
+     17.3
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 19658031,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Mali"
   },
   {
    "code": "MR",
@@ -6068,7 +8600,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 1040000,
+    "bbox": [
+     -17.1,
+     14.7,
+     -4.8,
+     27.3
+    ],
+    "center": [
+     -10.4,
+     20.2
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 4525696,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Islamic Republic of Mauritania"
   },
   {
    "code": "MU",
@@ -6101,7 +8653,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 1880,
+    "bbox": [
+     57.3,
+     -20.5,
+     57.8,
+     -20
+    ],
+    "center": [
+     57.6,
+     -20.3
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 1265711,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Mauritius"
   },
   {
    "code": "MA",
@@ -6151,7 +8723,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 582000,
+    "bbox": [
+     -17,
+     21.4,
+     -1.1,
+     35.9
+    ],
+    "center": [
+     -8.7,
+     29.8
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 36471769,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Kingdom of Morocco"
   },
   {
    "code": "MZ",
@@ -6199,7 +8791,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 791000,
+    "bbox": [
+     30.2,
+     -26.9,
+     40.8,
+     -10.5
+    ],
+    "center": [
+     35.6,
+     -17.2
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 30366036,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Mozambique"
   },
   {
    "code": "NA",
@@ -6238,7 +8850,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 825000,
+    "bbox": [
+     11.7,
+     -28.9,
+     25.3,
+     -17
+    ],
+    "center": [
+     17.2,
+     -22.1
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 2494530,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Namibia"
   },
   {
    "code": "NE",
@@ -6280,7 +8912,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 1190000,
+    "bbox": [
+     0.2,
+     11.7,
+     16,
+     23.5
+    ],
+    "center": [
+     9.3,
+     17.4
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 23310715,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Niger"
   },
   {
    "code": "NG",
@@ -6327,7 +8979,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 912000,
+    "bbox": [
+     2.7,
+     4.3,
+     14.6,
+     13.9
+    ],
+    "center": [
+     8.1,
+     9.6
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 200963599,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Federal Republic of Nigeria"
   },
   {
    "code": "RW",
@@ -6365,7 +9037,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 25400,
+    "bbox": [
+     28.9,
+     -2.8,
+     30.9,
+     -1.1
+    ],
+    "center": [
+     29.9,
+     -2
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 12626950,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Rwanda"
   },
   {
    "code": "ST",
@@ -6400,7 +9092,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 986,
+    "bbox": [
+     6.5,
+     0,
+     7.5,
+     1.7
+    ],
+    "center": [
+     6.6,
+     0.2
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 215056,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Democratic Republic of São Tomé and Principe"
   },
   {
    "code": "SN",
@@ -6440,7 +9152,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 197000,
+    "bbox": [
+     -17.5,
+     12.3,
+     -11.4,
+     16.7
+    ],
+    "center": [
+     -14.5,
+     14.4
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 16296364,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Senegal"
   },
   {
    "code": "SC",
@@ -6475,7 +9207,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 174,
+    "bbox": [
+     55.4,
+     -4.8,
+     55.5,
+     -4.6
+    ],
+    "center": [
+     55.5,
+     -4.7
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 97625,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Seychelles"
   },
   {
    "code": "SL",
@@ -6511,7 +9263,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 71900,
+    "bbox": [
+     -13.3,
+     6.9,
+     -10.3,
+     10
+    ],
+    "center": [
+     -11.8,
+     8.6
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 7813215,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Sierra Leone"
   },
   {
    "code": "SO",
@@ -6548,7 +9320,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 642000,
+    "bbox": [
+     41,
+     -1.7,
+     51.4,
+     12
+    ],
+    "center": [
+     45.7,
+     4.7
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 10192317,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Federal Republic of Somalia"
   },
   {
    "code": "ZA",
@@ -6611,7 +9403,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 1220000,
+    "bbox": [
+     16.4,
+     -47,
+     37.9,
+     -22.1
+    ],
+    "center": [
+     25.2,
+     -29
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 58558270,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of South Africa"
   },
   {
    "code": "SS",
@@ -6655,7 +9467,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 624000,
+    "bbox": [
+     24.1,
+     3.5,
+     35.3,
+     12.2
+    ],
+    "center": [
+     30.3,
+     7.3
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 11062113,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of South Sudan"
   },
   {
    "code": "SD",
@@ -6694,7 +9526,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 1860000,
+    "bbox": [
+     21.8,
+     8.7,
+     38.6,
+     22.2
+    ],
+    "center": [
+     29.9,
+     16
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 42813238,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of the Sudan"
   },
   {
    "code": "TZ",
@@ -6737,7 +9589,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 946000,
+    "bbox": [
+     29.3,
+     -11.7,
+     40.5,
+     -1
+    ],
+    "center": [
+     34.8,
+     -6.3
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 58005463,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "United Republic of Tanzania"
   },
   {
    "code": "TG",
@@ -6775,7 +9647,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 57100,
+    "bbox": [
+     -0.1,
+     6.1,
+     1.8,
+     11.1
+    ],
+    "center": [
+     1,
+     8.5
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 8082366,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Togolese Republic"
   },
   {
    "code": "TN",
@@ -6809,7 +9701,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 157000,
+    "bbox": [
+     7.5,
+     30.2,
+     11.5,
+     37.3
+    ],
+    "center": [
+     9.6,
+     34.1
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 11694719,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Tunisia"
   },
   {
    "code": "UG",
@@ -6848,7 +9760,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 243000,
+    "bbox": [
+     29.6,
+     -1.5,
+     35,
+     4.2
+    ],
+    "center": [
+     32.4,
+     1.3
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 44269594,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Uganda"
   },
   {
    "code": "ZM",
@@ -6897,7 +9829,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 756000,
+    "bbox": [
+     22,
+     -18,
+     33.7,
+     -8.2
+    ],
+    "center": [
+     27.8,
+     -13.5
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 17861030,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Zambia"
   },
   {
    "code": "ZW",
@@ -6935,7 +9887,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 390000,
+    "bbox": [
+     25.2,
+     -22.4,
+     33,
+     -15.6
+    ],
+    "center": [
+     29.9,
+     -19
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 14645468,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Zimbabwe"
   },
   {
    "code": "AG",
@@ -6968,7 +9940,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 433,
+    "bbox": [
+     -61.9,
+     17,
+     -61.7,
+     17.7
+    ],
+    "center": [
+     -61.8,
+     17.1
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 97118,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Antigua and Barbuda"
   },
   {
    "code": "AR",
@@ -7016,7 +10008,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 2780000,
+    "bbox": [
+     -73.6,
+     -55,
+     -53.7,
+     -21.8
+    ],
+    "center": [
+     -64.7,
+     -34.5
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 44938712,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Argentine Republic"
   },
   {
    "code": "BS",
@@ -7053,7 +10065,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 12700,
+    "bbox": [
+     -79,
+     20.9,
+     -72.7,
+     26.9
+    ],
+    "center": [
+     -78,
+     24.7
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 389482,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Commonwealth of the Bahamas"
   },
   {
    "code": "BB",
@@ -7086,7 +10118,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 389,
+    "bbox": [
+     -59.6,
+     13.1,
+     -59.4,
+     13.3
+    ],
+    "center": [
+     -59.6,
+     13.2
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 287025,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Barbados"
   },
   {
    "code": "BZ",
@@ -7122,7 +10174,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 22800,
+    "bbox": [
+     -89.2,
+     15.9,
+     -87.8,
+     18.5
+    ],
+    "center": [
+     -88.7,
+     17.2
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 390353,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Belize"
   },
   {
    "code": "BO",
@@ -7170,7 +10242,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 1090000,
+    "bbox": [
+     -69.6,
+     -22.9,
+     -57.5,
+     -9.7
+    ],
+    "center": [
+     -64.7,
+     -16.7
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 11513100,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Plurinational State of Bolivia"
   },
   {
    "code": "BR",
@@ -7233,7 +10325,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 8500000,
+    "bbox": [
+     -74,
+     -33.7,
+     -34.8,
+     5.3
+    ],
+    "center": [
+     -53.2,
+     -10.7
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 211049527,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Federative Republic of Brazil"
   },
   {
    "code": "CA",
@@ -7288,7 +10400,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 9870000,
+    "bbox": [
+     -141,
+     41.7,
+     -52.7,
+     83.1
+    ],
+    "center": [
+     -99,
+     58.6
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 37589262,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Canada"
   },
   {
    "code": "CL",
@@ -7343,7 +10475,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 737000,
+    "bbox": [
+     -109.4,
+     -55.9,
+     -66.4,
+     -17.5
+    ],
+    "center": [
+     -70.9,
+     -34.4
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 18952038,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Chile"
   },
   {
    "code": "CO",
@@ -7392,7 +10544,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 1140000,
+    "bbox": [
+     -79,
+     -4.2,
+     -66.9,
+     12.4
+    ],
+    "center": [
+     -73.1,
+     3.9
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 50339443,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Colombia"
   },
   {
    "code": "CR",
@@ -7430,7 +10602,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 51500,
+    "bbox": [
+     -85.9,
+     8.1,
+     -82.6,
+     11.2
+    ],
+    "center": [
+     -84.2,
+     10
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 5047561,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Costa Rica"
   },
   {
    "code": "CU",
@@ -7457,7 +10649,27 @@
    "small": false,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 109000,
+    "bbox": [
+     -84.9,
+     19.9,
+     -74.1,
+     23.2
+    ],
+    "center": [
+     -78.9,
+     21.6
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 11333483,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Cuba"
   },
   {
    "code": "DM",
@@ -7490,7 +10702,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 698,
+    "bbox": [
+     -61.5,
+     15.2,
+     -61.3,
+     15.6
+    ],
+    "center": [
+     -61.4,
+     15.4
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 71808,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Commonwealth of Dominica"
   },
   {
    "code": "DO",
@@ -7525,7 +10757,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 48600,
+    "bbox": [
+     -72,
+     17.6,
+     -68.3,
+     19.9
+    ],
+    "center": [
+     -70.5,
+     18.9
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 10738958,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Dominican Republic"
   },
   {
    "code": "EC",
@@ -7569,7 +10821,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 256000,
+    "bbox": [
+     -91.7,
+     -5,
+     -75.2,
+     1.5
+    ],
+    "center": [
+     -78.4,
+     -1.4
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 17373662,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Ecuador"
   },
   {
    "code": "SV",
@@ -7607,7 +10879,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 20400,
+    "bbox": [
+     -90.1,
+     13.2,
+     -87.7,
+     14.4
+    ],
+    "center": [
+     -88.9,
+     13.7
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 6453553,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of El Salvador"
   },
   {
    "code": "GD",
@@ -7640,7 +10932,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 286,
+    "bbox": [
+     -61.8,
+     12,
+     -61.6,
+     12.2
+    ],
+    "center": [
+     -61.7,
+     12.1
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 112003,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Grenada"
   },
   {
    "code": "GT",
@@ -7676,7 +10988,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 108000,
+    "bbox": [
+     -92.2,
+     13.7,
+     -88.2,
+     17.8
+    ],
+    "center": [
+     -90.4,
+     15.7
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 16604026,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Guatemala"
   },
   {
    "code": "GY",
@@ -7721,7 +11053,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 212000,
+    "bbox": [
+     -61.4,
+     1.2,
+     -56.5,
+     8.5
+    ],
+    "center": [
+     -59,
+     4.8
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 782766,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Co-operative Republic of Guyana"
   },
   {
    "code": "HT",
@@ -7756,7 +11108,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 26800,
+    "bbox": [
+     -74.5,
+     18,
+     -71.6,
+     20.1
+    ],
+    "center": [
+     -72.7,
+     18.9
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 11263077,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Haiti"
   },
   {
    "code": "HN",
@@ -7791,7 +11163,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 114000,
+    "bbox": [
+     -89.4,
+     13,
+     -83.2,
+     16.5
+    ],
+    "center": [
+     -86.6,
+     14.8
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 9746117,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Honduras"
   },
   {
    "code": "JM",
@@ -7832,7 +11224,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 10900,
+    "bbox": [
+     -78.3,
+     17.7,
+     -76.2,
+     18.5
+    ],
+    "center": [
+     -77.3,
+     18.2
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 2948279,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Jamaica"
   },
   {
    "code": "MX",
@@ -7893,7 +11305,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 1960000,
+    "bbox": [
+     -118.4,
+     14.5,
+     -86.7,
+     32.7
+    ],
+    "center": [
+     -102.2,
+     23.9
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 127575529,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "United Mexican States"
   },
   {
    "code": "NI",
@@ -7927,7 +11359,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 129000,
+    "bbox": [
+     -87.7,
+     10.7,
+     -83.2,
+     15
+    ],
+    "center": [
+     -85,
+     12.8
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 6545502,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Nicaragua"
   },
   {
    "code": "PA",
@@ -7961,7 +11413,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 74200,
+    "bbox": [
+     -83,
+     7.2,
+     -77.2,
+     9.6
+    ],
+    "center": [
+     -80.1,
+     8.5
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 4246439,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Panama"
   },
   {
    "code": "PY",
@@ -8006,7 +11478,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 401000,
+    "bbox": [
+     -62.7,
+     -27.6,
+     -54.2,
+     -19.3
+    ],
+    "center": [
+     -58.4,
+     -23.2
+    ],
+    "coast": "none"
+   },
+   "pop": {
+    "value": 7044636,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Paraguay"
   },
   {
    "code": "PE",
@@ -8056,7 +11548,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 1300000,
+    "bbox": [
+     -81.3,
+     -18.3,
+     -68.7,
+     0
+    ],
+    "center": [
+     -74.4,
+     -9.1
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 32510453,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Peru"
   },
   {
    "code": "KN",
@@ -8091,7 +11603,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 233,
+    "bbox": [
+     -62.8,
+     17.1,
+     -62.5,
+     17.4
+    ],
+    "center": [
+     -62.7,
+     17.3
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 52834,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Federation of Saint Kitts and Nevis"
   },
   {
    "code": "LC",
@@ -8126,7 +11658,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 551,
+    "bbox": [
+     -61.1,
+     13.7,
+     -60.9,
+     14.1
+    ],
+    "center": [
+     -61,
+     13.9
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 182790,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Saint Lucia"
   },
   {
    "code": "VC",
@@ -8161,7 +11713,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 311,
+    "bbox": [
+     -61.4,
+     12.7,
+     -61.1,
+     13.4
+    ],
+    "center": [
+     -61.2,
+     13.3
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 110589,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Saint Vincent and the Grenadines"
   },
   {
    "code": "SR",
@@ -8208,7 +11780,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 146000,
+    "bbox": [
+     -58.1,
+     1.8,
+     -54,
+     6
+    ],
+    "center": [
+     -55.9,
+     4.1
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 581363,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Suriname"
   },
   {
    "code": "TT",
@@ -8249,7 +11841,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 5100,
+    "bbox": [
+     -61.9,
+     10.1,
+     -60.5,
+     11.3
+    ],
+    "center": [
+     -61.3,
+     10.4
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 1394973,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Trinidad and Tobago"
   },
   {
    "code": "US",
@@ -8334,7 +11946,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 9440000,
+    "bbox": [
+     172.5,
+     19,
+     -67,
+     71.4
+    ],
+    "center": [
+     -98.8,
+     39.9
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 328239523,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "United States of America"
   },
   {
    "code": "UY",
@@ -8378,7 +12010,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 178000,
+    "bbox": [
+     -58.4,
+     -34.9,
+     -53.1,
+     -30.1
+    ],
+    "center": [
+     -56,
+     -32.8
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 3461734,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Oriental Republic of Uruguay"
   },
   {
    "code": "VE",
@@ -8419,7 +12071,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 914000,
+    "bbox": [
+     -73.4,
+     0.7,
+     -59.8,
+     12.2
+    ],
+    "center": [
+     -66.2,
+     7.1
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 28515829,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Bolivarian Republic of Venezuela"
   },
   {
    "code": "AU",
@@ -8477,7 +12149,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 7710000,
+    "bbox": [
+     112.9,
+     -54.7,
+     159,
+     -10.1
+    ],
+    "center": [
+     134.2,
+     -25.6
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 25364307,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Commonwealth of Australia"
   },
   {
    "code": "FJ",
@@ -8508,7 +12200,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 18400,
+    "bbox": [
+     174.6,
+     -21.7,
+     -178.3,
+     -12.5
+    ],
+    "center": [
+     178,
+     -17.8
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 889953,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Fiji"
   },
   {
    "code": "KI",
@@ -8539,7 +12251,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 938,
+    "bbox": [
+     169.5,
+     -11.5,
+     -151.8,
+     3.9
+    ],
+    "center": [
+     -157.4,
+     1.9
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 117606,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Kiribati"
   },
   {
    "code": "MH",
@@ -8570,7 +12302,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 237,
+    "bbox": [
+     166.8,
+     5.8,
+     171.8,
+     11.2
+    ],
+    "center": [
+     171.2,
+     7.1
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 58791,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of the Marshall Islands"
   },
   {
    "code": "FM",
@@ -8605,7 +12357,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 524,
+    "bbox": [
+     138.1,
+     5.3,
+     163,
+     9.6
+    ],
+    "center": [
+     158.2,
+     6.9
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 113815,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Federated States of Micronesia"
   },
   {
    "code": "NR",
@@ -8636,7 +12408,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 28,
+    "bbox": [
+     166.9,
+     -0.6,
+     167,
+     -0.5
+    ],
+    "center": [
+     166.9,
+     -0.5
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 12581,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Nauru"
   },
   {
    "code": "NZ",
@@ -8694,7 +12486,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 267000,
+    "bbox": [
+     165.9,
+     -52.6,
+     -171.2,
+     -8.5
+    ],
+    "center": [
+     170.6,
+     -43.9
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 4917000,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "New Zealand"
   },
   {
    "code": "PW",
@@ -8725,7 +12537,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 341,
+    "bbox": [
+     131.1,
+     3,
+     134.7,
+     7.7
+    ],
+    "center": [
+     134.6,
+     7.5
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 18008,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Palau"
   },
   {
    "code": "PG",
@@ -8772,7 +12604,27 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 464000,
+    "bbox": [
+     140.9,
+     -11.6,
+     156,
+     -1.4
+    ],
+    "center": [
+     144.2,
+     -6.6
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 8776109,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Independent State of Papua New Guinea"
   },
   {
    "code": "WS",
@@ -8803,7 +12655,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 2700,
+    "bbox": [
+     -172.8,
+     -14,
+     -171.4,
+     -13.5
+    ],
+    "center": [
+     -172.4,
+     -13.6
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 197097,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Independent State of Samoa"
   },
   {
    "code": "SB",
@@ -8842,7 +12714,26 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 25700,
+    "bbox": [
+     155.7,
+     -11.8,
+     166.9,
+     -6.6
+    ],
+    "center": [
+     160.2,
+     -9.6
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 669823,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   }
   },
   {
    "code": "TO",
@@ -8873,7 +12764,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 432,
+    "bbox": [
+     -175.4,
+     -21.5,
+     -173.9,
+     -18.6
+    ],
+    "center": [
+     -175.2,
+     -21.2
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 104494,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Kingdom of Tonga"
   },
   {
    "code": "TV",
@@ -8904,7 +12815,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 10,
+    "bbox": [
+     179.2,
+     -8.5,
+     179.2,
+     -8.5
+    ],
+    "center": [
+     179.2,
+     -8.5
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 11646,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Tuvalu"
   },
   {
    "code": "VU",
@@ -8935,7 +12866,27 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 11300,
+    "bbox": [
+     166.5,
+     -20.2,
+     169.9,
+     -13.7
+    ],
+    "center": [
+     166.8,
+     -15.2
+    ],
+    "coast": "sea"
+   },
+   "pop": {
+    "value": 299882,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Republic of Vanuatu"
   },
   {
    "code": "GL",
@@ -8981,7 +12932,31 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 2150000,
+    "bbox": [
+     -72.8,
+     59.8,
+     -11.4,
+     83.6
+    ],
+    "center": [
+     -41.8,
+     73.1
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "CA",
+     "km": 30
+    }
+   },
+   "pop": {
+    "value": 56225,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Greenland"
   },
   {
    "code": "FO",
@@ -9027,7 +13002,31 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 1040,
+    "bbox": [
+     -7.4,
+     61.4,
+     -6.4,
+     62.4
+    ],
+    "center": [
+     -6.9,
+     62.2
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "GB",
+     "km": 294
+    }
+   },
+   "pop": {
+    "value": 48678,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Føroyar Is. (Faeroe Is.)"
   },
   {
    "code": "PR",
@@ -9071,7 +13070,31 @@
      "src": "CIA World Factbook",
      "year": 2024
     }
-   ]
+   ],
+   "geo": {
+    "area": 8940,
+    "bbox": [
+     -67.9,
+     17.9,
+     -65.3,
+     18.5
+    ],
+    "center": [
+     -66.5,
+     18.2
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "DO",
+     "km": 64
+    }
+   },
+   "pop": {
+    "value": 3193694,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Commonwealth of Puerto Rico"
   },
   {
    "code": "GU",
@@ -9101,7 +13124,31 @@
    "small": true,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 482,
+    "bbox": [
+     144.6,
+     13.3,
+     144.9,
+     13.6
+    ],
+    "center": [
+     144.8,
+     13.4
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "JP",
+     "km": 1471
+    }
+   },
+   "pop": {
+    "value": 167294,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Territory of Guam"
   },
   {
    "code": "VI",
@@ -9137,7 +13184,31 @@
     "year": 2022,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 316,
+    "bbox": [
+     -65,
+     17.7,
+     -64.6,
+     18.4
+    ],
+    "center": [
+     -64.8,
+     17.7
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "DO",
+     "km": 351
+    }
+   },
+   "pop": {
+    "value": 106631,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Virgin Islands of the United States"
   },
   {
    "code": "AS",
@@ -9167,7 +13238,31 @@
    "small": true,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 120,
+    "bbox": [
+     -170.8,
+     -14.4,
+     -170.6,
+     -14.3
+    ],
+    "center": [
+     -170.7,
+     -14.3
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "NZ",
+     "km": 547
+    }
+   },
+   "pop": {
+    "value": 55312,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "American Samoa"
   },
   {
    "code": "MP",
@@ -9199,7 +13294,31 @@
    "small": true,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 394,
+    "bbox": [
+     145.2,
+     14.1,
+     145.8,
+     18.8
+    ],
+    "center": [
+     145.7,
+     15.2
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "JP",
+     "km": 938
+    }
+   },
+   "pop": {
+    "value": 57216,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Commonwealth of the Northern Mariana Islands"
   },
   {
    "code": "NC",
@@ -9239,7 +13358,31 @@
      "src": "OEC",
      "year": 2022
     }
-   ]
+   ],
+   "geo": {
+    "area": 18700,
+    "bbox": [
+     159.9,
+     -22.7,
+     168.1,
+     -19.1
+    ],
+    "center": [
+     165.5,
+     -21.3
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "AU",
+     "km": 912
+    }
+   },
+   "pop": {
+    "value": 287800,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "New Caledonia"
   },
   {
    "code": "PF",
@@ -9271,7 +13414,31 @@
     "OCT"
    ],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 2610,
+    "bbox": [
+     -151.5,
+     -20.9,
+     -136.3,
+     -8.8
+    ],
+    "center": [
+     -149.4,
+     -17.7
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "NZ",
+     "km": 2277
+    }
+   },
+   "pop": {
+    "value": 279287,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "French Polynesia"
   },
   {
    "code": "WF",
@@ -9303,7 +13470,31 @@
     "OCT"
    ],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 132,
+    "bbox": [
+     -178.2,
+     -14.3,
+     -176.1,
+     -13.2
+    ],
+    "center": [
+     -178.1,
+     -14.3
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "NZ",
+     "km": 653
+    }
+   },
+   "pop": {
+    "value": 11558,
+    "year": 2018,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Wallis and Futuna Islands"
   },
   {
    "code": "PM",
@@ -9335,7 +13526,31 @@
     "OCT"
    ],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 205,
+    "bbox": [
+     -56.4,
+     46.8,
+     -56.1,
+     47.1
+    ],
+    "center": [
+     -56.3,
+     46.9
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "CA",
+     "km": 20
+    }
+   },
+   "pop": {
+    "value": 5997,
+    "year": 2017,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Saint Pierre and Miquelon"
   },
   {
    "code": "BL",
@@ -9371,7 +13586,31 @@
     "OCT"
    ],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 25,
+    "bbox": [
+     -62.9,
+     17.9,
+     -62.8,
+     17.9
+    ],
+    "center": [
+     -62.8,
+     17.9
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "DO",
+     "km": 582
+    }
+   },
+   "pop": {
+    "value": 9961,
+    "year": 2017,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Saint-Barthélemy"
   },
   {
    "code": "MF",
@@ -9411,7 +13650,31 @@
     "EUOR"
    ],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 49,
+    "bbox": [
+     -63.1,
+     18.1,
+     -63,
+     18.1
+    ],
+    "center": [
+     -63.1,
+     18.1
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "DO",
+     "km": 554
+    }
+   },
+   "pop": {
+    "value": 38002,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Saint-Martin (French part)"
   },
   {
    "code": "GF",
@@ -9459,7 +13722,25 @@
      "src": "ESA",
      "year": 2024
     }
-   ]
+   ],
+   "geo": {
+    "area": 83700,
+    "bbox": [
+     -54.6,
+     2.1,
+     -51.7,
+     5.8
+    ],
+    "center": [
+     -53.2,
+     3.9
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "BR",
+     "km": 0
+    }
+   }
   },
   {
    "code": "GP",
@@ -9494,7 +13775,25 @@
     "EUOR"
    ],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 1550,
+    "bbox": [
+     -61.8,
+     15.9,
+     -61.2,
+     16.5
+    ],
+    "center": [
+     -61.7,
+     16.2
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "VE",
+     "km": 576
+    }
+   }
   },
   {
    "code": "MQ",
@@ -9529,7 +13828,25 @@
     "EUOR"
    ],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 1070,
+    "bbox": [
+     -61.2,
+     14.4,
+     -60.8,
+     14.9
+    ],
+    "center": [
+     -61,
+     14.7
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "VE",
+     "km": 424
+    }
+   }
   },
   {
    "code": "RE",
@@ -9562,7 +13879,25 @@
     "EUOR"
    ],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 2550,
+    "bbox": [
+     55.2,
+     -21.4,
+     55.8,
+     -20.9
+    ],
+    "center": [
+     55.5,
+     -21.1
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "MG",
+     "km": 678
+    }
+   }
   },
   {
    "code": "YT",
@@ -9595,7 +13930,25 @@
     "EUOR"
    ],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 412,
+    "bbox": [
+     45,
+     -13,
+     45.2,
+     -12.7
+    ],
+    "center": [
+     45.1,
+     -12.8
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "MG",
+     "km": 306
+    }
+   }
   },
   {
    "code": "TF",
@@ -9632,7 +13985,31 @@
     "OCT"
    ],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 6970,
+    "bbox": [
+     51.7,
+     -49.7,
+     70.6,
+     -46.3
+    ],
+    "center": [
+     69.5,
+     -49.3
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "ZA",
+     "km": 1052
+    }
+   },
+   "pop": {
+    "value": 140,
+    "year": 2017,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Territory of the French Southern and Antarctic Lands"
   },
   {
    "code": "BM",
@@ -9676,7 +14053,31 @@
      "src": "CIA World Factbook",
      "year": 2024
     }
-   ]
+   ],
+   "geo": {
+    "area": 66,
+    "bbox": [
+     -64.9,
+     32.3,
+     -64.7,
+     32.4
+    ],
+    "center": [
+     -64.8,
+     32.3
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "US",
+     "km": 1039
+    }
+   },
+   "pop": {
+    "value": 63918,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "The Bermudas or Somers Isles"
   },
   {
    "code": "KY",
@@ -9722,7 +14123,31 @@
      "src": "CIA World Factbook",
      "year": 2024
     }
-   ]
+   ],
+   "geo": {
+    "area": 301,
+    "bbox": [
+     -81.4,
+     19.3,
+     -79.7,
+     19.8
+    ],
+    "center": [
+     -81.3,
+     19.3
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "CU",
+     "km": 194
+    }
+   },
+   "pop": {
+    "value": 64948,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Cayman Islands"
   },
   {
    "code": "VG",
@@ -9754,7 +14179,31 @@
    "small": true,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 135,
+    "bbox": [
+     -64.7,
+     18.4,
+     -64.3,
+     18.8
+    ],
+    "center": [
+     -64.6,
+     18.4
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "DO",
+     "km": 385
+    }
+   },
+   "pop": {
+    "value": 30030,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "British Virgin Islands"
   },
   {
    "code": "AI",
@@ -9784,7 +14233,30 @@
    "small": true,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 83,
+    "bbox": [
+     -63.2,
+     18.2,
+     -63,
+     18.3
+    ],
+    "center": [
+     -63.1,
+     18.2
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "DO",
+     "km": 549
+    }
+   },
+   "pop": {
+    "value": 14731,
+    "year": 2018,
+    "src": "Natural Earth (odhad World Bank)"
+   }
   },
   {
    "code": "MS",
@@ -9816,7 +14288,30 @@
     "CARICOM"
    ],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 80,
+    "bbox": [
+     -62.2,
+     16.7,
+     -62.1,
+     16.8
+    ],
+    "center": [
+     -62.2,
+     16.7
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "VE",
+     "km": 641
+    }
+   },
+   "pop": {
+    "value": 4649,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   }
   },
   {
    "code": "TC",
@@ -9854,7 +14349,31 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 330,
+    "bbox": [
+     -72.3,
+     21.8,
+     -71.6,
+     22
+    ],
+    "center": [
+     -71.7,
+     21.8
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "DO",
+     "km": 207
+    }
+   },
+   "pop": {
+    "value": 38191,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Turks and Caicos Islands"
   },
   {
    "code": "FK",
@@ -9890,7 +14409,31 @@
    "small": false,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 11400,
+    "bbox": [
+     -61.1,
+     -52.3,
+     -57.8,
+     -51.3
+    ],
+    "center": [
+     -58.8,
+     -51.7
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "AR",
+     "km": 349
+    }
+   },
+   "pop": {
+    "value": 3398,
+    "year": 2016,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Falkland Islands"
   },
   {
    "code": "GS",
@@ -9924,7 +14467,31 @@
    "small": false,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 3670,
+    "bbox": [
+     -38,
+     -58.5,
+     -26.3,
+     -54
+    ],
+    "center": [
+     -36.7,
+     -54.4
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "AR",
+     "km": 1664
+    }
+   },
+   "pop": {
+    "value": 30,
+    "year": 2017,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "South Georgia and the Islands"
   },
   {
    "code": "SH",
@@ -9959,7 +14526,30 @@
    "small": true,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 186,
+    "bbox": [
+     -14.4,
+     -16,
+     -5.7,
+     -7.9
+    ],
+    "center": [
+     -5.7,
+     -16
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "LR",
+     "km": 1544
+    }
+   },
+   "pop": {
+    "value": 4534,
+    "year": 2016,
+    "src": "Natural Earth (odhad World Bank)"
+   }
   },
   {
    "code": "PN",
@@ -9993,7 +14583,31 @@
    "small": true,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 39,
+    "bbox": [
+     -128.4,
+     -24.4,
+     -128.3,
+     -24.3
+    ],
+    "center": [
+     -128.3,
+     -24.4
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "CL",
+     "km": 1911
+    }
+   },
+   "pop": {
+    "value": 54,
+    "year": 2016,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Pitcairn, Henderson, Ducie and Oeno Islands"
   },
   {
    "code": "IO",
@@ -10029,7 +14643,30 @@
    "small": true,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 132,
+    "bbox": [
+     72.3,
+     -7.4,
+     72.5,
+     -7.2
+    ],
+    "center": [
+     72.4,
+     -7.3
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "LK",
+     "km": 1708
+    }
+   },
+   "pop": {
+    "value": 3000,
+    "year": 2018,
+    "src": "Natural Earth (odhad World Bank)"
+   }
   },
   {
    "code": "GI",
@@ -10089,7 +14726,31 @@
    "small": true,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 126,
+    "bbox": [
+     -2.2,
+     49.2,
+     -2,
+     49.3
+    ],
+    "center": [
+     -2.1,
+     49.2
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "FR",
+     "km": 26
+    }
+   },
+   "pop": {
+    "value": 107800,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Bailiwick of Jersey"
   },
   {
    "code": "GG",
@@ -10119,7 +14780,31 @@
    "small": true,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 48,
+    "bbox": [
+     -2.6,
+     49.4,
+     -2.5,
+     49.5
+    ],
+    "center": [
+     -2.6,
+     49.5
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "FR",
+     "km": 48
+    }
+   },
+   "pop": {
+    "value": 62792,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Bailiwick of Guernsey"
   },
   {
    "code": "IM",
@@ -10153,7 +14838,30 @@
    "small": true,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 557,
+    "bbox": [
+     -4.8,
+     54.1,
+     -4.3,
+     54.4
+    ],
+    "center": [
+     -4.5,
+     54.2
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "GB",
+     "km": 40
+    }
+   },
+   "pop": {
+    "value": 84584,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   }
   },
   {
    "code": "AW",
@@ -10189,7 +14897,31 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 155,
+    "bbox": [
+     -70.1,
+     12.4,
+     -69.9,
+     12.6
+    ],
+    "center": [
+     -70,
+     12.5
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "VE",
+     "km": 30
+    }
+   },
+   "pop": {
+    "value": 106314,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Aruba"
   },
   {
    "code": "CW",
@@ -10229,7 +14961,31 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 430,
+    "bbox": [
+     -69.2,
+     12,
+     -68.8,
+     12.4
+    ],
+    "center": [
+     -69,
+     12.2
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "VE",
+     "km": 68
+    }
+   },
+   "pop": {
+    "value": 157538,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Curaçao"
   },
   {
    "code": "SX",
@@ -10271,7 +15027,31 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 42,
+    "bbox": [
+     -63.1,
+     18,
+     -63,
+     18.1
+    ],
+    "center": [
+     -63.1,
+     18.1
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "DO",
+     "km": 554
+    }
+   },
+   "pop": {
+    "value": 40733,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Sint Maarten (Dutch part)"
   },
   {
    "code": "BQ",
@@ -10311,7 +15091,25 @@
     "OCT"
    ],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 249,
+    "bbox": [
+     -68.4,
+     12,
+     -62.9,
+     17.7
+    ],
+    "center": [
+     -68.3,
+     12.2
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "VE",
+     "km": 90
+    }
+   }
   },
   {
    "code": "CK",
@@ -10341,7 +15139,30 @@
    "small": true,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 61,
+    "bbox": [
+     -159.8,
+     -21.2,
+     -159.7,
+     -21.2
+    ],
+    "center": [
+     -159.8,
+     -21.2
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "NZ",
+     "km": 1792
+    }
+   },
+   "pop": {
+    "value": 17459,
+    "year": 2016,
+    "src": "Natural Earth (odhad World Bank)"
+   }
   },
   {
    "code": "NU",
@@ -10371,7 +15192,30 @@
    "small": true,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 197,
+    "bbox": [
+     -169.9,
+     -19.1,
+     -169.8,
+     -19
+    ],
+    "center": [
+     -169.9,
+     -19
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "NZ",
+     "km": 1078
+    }
+   },
+   "pop": {
+    "value": 1620,
+    "year": 2018,
+    "src": "Natural Earth (odhad World Bank)"
+   }
   },
   {
    "code": "TK",
@@ -10431,7 +15275,25 @@
    "small": true,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 131,
+    "bbox": [
+     105.6,
+     -10.6,
+     105.7,
+     -10.4
+    ],
+    "center": [
+     105.7,
+     -10.5
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "ID",
+     "km": 350
+    }
+   }
   },
   {
    "code": "CC",
@@ -10466,7 +15328,25 @@
    "small": true,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 13,
+    "bbox": [
+     96.8,
+     -12.2,
+     96.9,
+     -12.1
+    ],
+    "center": [
+     96.8,
+     -12.2
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "ID",
+     "km": 948
+    }
+   }
   },
   {
    "code": "NF",
@@ -10498,7 +15378,31 @@
    "small": true,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 41,
+    "bbox": [
+     167.9,
+     -29.1,
+     168,
+     -29
+    ],
+    "center": [
+     167.9,
+     -29.1
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "NZ",
+     "km": 746
+    }
+   },
+   "pop": {
+    "value": 2169,
+    "year": 2011,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Territory of Norfolk Island"
   },
   {
    "code": "HM",
@@ -10532,7 +15436,26 @@
    "small": true,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 419,
+    "bbox": [
+     73.3,
+     -53.2,
+     73.8,
+     -53
+    ],
+    "center": [
+     73.5,
+     -53.1
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "ZA",
+     "km": 2590
+    }
+   },
+   "formal": "Territory of Heard Island and McDonald Islands"
   },
   {
    "code": "SJ",
@@ -10565,7 +15488,25 @@
    "small": false,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 61600,
+    "bbox": [
+     10.6,
+     74.4,
+     33.6,
+     80.5
+    ],
+    "center": [
+     15.9,
+     78.6
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "RU",
+     "km": 213
+    }
+   }
   },
   {
    "code": "AX",
@@ -10602,7 +15543,31 @@
    "small": true,
    "groups": [],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 760,
+    "bbox": [
+     19.5,
+     60,
+     20.6,
+     60.4
+    ],
+    "center": [
+     19.9,
+     60.2
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "SE",
+     "km": 40
+    }
+   },
+   "pop": {
+    "value": 29884,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Åland Islands"
   },
   {
    "code": "HK",
@@ -10641,7 +15606,31 @@
     "year": 2025,
     "src": "World Bank (WDI)"
    },
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 1030,
+    "bbox": [
+     113.8,
+     22.2,
+     114.3,
+     22.6
+    ],
+    "center": [
+     114.1,
+     22.4
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "CN",
+     "km": 0
+    }
+   },
+   "pop": {
+    "value": 7507400,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Hong Kong Special Administrative Region, PRC"
   },
   {
    "code": "MO",
@@ -10688,7 +15677,31 @@
      "src": "CIA World Factbook",
      "year": 2024
     }
-   ]
+   ],
+   "geo": {
+    "area": 23,
+    "bbox": [
+     113.5,
+     22.2,
+     113.5,
+     22.2
+    ],
+    "center": [
+     113.5,
+     22.2
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "CN",
+     "km": 0
+    }
+   },
+   "pop": {
+    "value": 640445,
+    "year": 2019,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Macao Special Administrative Region, PRC"
   },
   {
    "code": "IC",
@@ -10725,7 +15738,25 @@
     "EUOR"
    ],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 7130,
+    "bbox": [
+     -18.2,
+     27.6,
+     -13.4,
+     29.2
+    ],
+    "center": [
+     -16.5,
+     28.3
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "MA",
+     "km": 99
+    }
+   }
   },
   {
    "code": "XCE",
@@ -10824,7 +15855,25 @@
     "EUOR"
    ],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 2190,
+    "bbox": [
+     -31.3,
+     36.9,
+     -25,
+     39.5
+    ],
+    "center": [
+     -25.5,
+     37.8
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "PT",
+     "km": 1372
+    }
+   }
   },
   {
    "code": "XMD",
@@ -10857,7 +15906,25 @@
     "EUOR"
    ],
    "gdp": null,
-   "facts": []
+   "facts": [],
+   "geo": {
+    "area": 717,
+    "bbox": [
+     -17.2,
+     32.6,
+     -16.7,
+     32.9
+    ],
+    "center": [
+     -17,
+     32.8
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "MA",
+     "km": 645
+    }
+   }
   },
   {
    "code": "EH",
@@ -10903,7 +15970,31 @@
      "src": "USGS",
      "year": 2024
     }
-   ]
+   ],
+   "geo": {
+    "area": 90800,
+    "bbox": [
+     -17.1,
+     20.8,
+     -8.7,
+     27.7
+    ],
+    "center": [
+     -12.3,
+     24.2
+    ],
+    "coast": "sea",
+    "near": {
+     "code": "DZ",
+     "km": 0
+    }
+   },
+   "pop": {
+    "value": 603253,
+    "year": 2017,
+    "src": "Natural Earth (odhad World Bank)"
+   },
+   "formal": "Sahrawi Arab Democratic Republic"
   }
  ]
 }

@@ -4,14 +4,17 @@
 // Pixelový styl: obě plátna mají nižší rozlišení a prohlížeč je zvětší bez vyhlazení (image-rendering: pixelated).
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import {
-  geoOrthographic, geoPath, geoGraticule10, geoContains, geoBounds, geoCentroid, geoDistance, geoInterpolate, geoArea,
+  geoOrthographic, geoPath, geoGraticule, geoContains, geoBounds, geoCentroid, geoDistance, geoInterpolate, geoArea,
   type GeoPermissibleObjects,
 } from 'd3-geo';
 import { feature } from 'topojson-client';
 import type { Topology, GeometryCollection } from 'topojson-specification';
 import type { Feature, Geometry } from 'geojson';
-import { MARKERS, ISLANDS, COLOR_IX, fetchTopo } from '../data';
+import { MARKERS, ISLANDS, COLOR_IX, fetchTopo, TOPO_LO, TOPO_HI } from '../data';
 import { countryIcons, emojiUrl, flagUrl } from '../icons';
+
+/** zeměpisná délka do rozsahu −180…180 (JS % u záporných čísel vrací záporný zbytek) */
+const wrapLon = (lon: number) => ((((lon + 180) % 360) + 360) % 360) - 180;
 
 export type Paint = 'selected' | 'hit' | 'miss' | 'reveal' | 'hint' | 'info' | 'target' | 'tried';
 export interface GlobeHandle {
@@ -25,8 +28,16 @@ export interface GlobeHandle {
   setExplore(on: boolean): void;
   /** Konec kola: nad zemí vyskočí její typické objekty (null = schovat). */
   showcase(code: string | null, opts?: { burst?: boolean }): void;
+  /** Česká edice: místo celého Česka kraje (kódy CZ-JM…), ťuká se na ně jako na státy. */
+  setRegions(on: boolean): void;
+  /** Ťuknutí vrací souřadnice místo země (hledání měst). */
+  setPointPick(on: boolean): void;
+  /** Špendlíky na mapě (tip a správné místo); dva body se spojí čarou. */
+  setPins(pins: Pin[]): void;
 }
-interface Props { onPick?: (code: string) => void; offset?: [number, number]; pixel?: boolean; label?: (code: string) => string }
+export interface Pin { lon: number; lat: number; kind: 'guess' | 'answer' }
+interface Props { onPick?: (code: string) => void; onPoint?: (lonLat: [number, number]) => void; offset?: [number, number]; pixel?: boolean; label?: (code: string) => string }
+export const REGIONS_TOPO = '/cz-regions.topo.json';
 
 // ---------- barvy: pestrá „political map“ paleta, sousedé mají vždy jinou barvu ----------
 const PALETTE = ['#ff6b8b', '#ffb547', '#ffe066', '#7ee081', '#b18cff', '#4fd8c4'];
@@ -78,6 +89,8 @@ function loadShapes(url: string): Promise<Shape[]> {
         const g = f.geometry;
         const polys = g.type === 'Polygon' ? [g.coordinates] : g.type === 'MultiPolygon' ? g.coordinates : [];
         for (const poly of polys) for (const ring of poly) for (const pt of ring) rad = Math.max(rad, geoDistance(centroid, pt as [number, number]));
+        const c = (f.properties as { c?: number } | null)?.c;
+        if (typeof c === 'number') COLOR_IX.set(String(f.id), c); // kraje nesou barvu v datech (sousedé se liší)
         return { code: String(f.id), f, bounds: geoBounds(f as GeoPermissibleObjects), centroid, rad: polys.length ? rad : Math.PI, area: geoArea(f as GeoPermissibleObjects) };
       });
     }));
@@ -95,7 +108,7 @@ const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 
 const clamp = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v));
 const hashPhase = (s: string) => { let h = 7; for (const ch of s) h = (h * 31 + ch.charCodeAt(0)) % 1000; return h / 1000; };
 
-export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, offset = [0, 0], pixel = true, label }, ref) {
+export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, onPoint, offset = [0, 0], pixel = true, label }, ref) {
   const wrap = useRef<HTMLDivElement>(null);
   const cardRef = useRef<HTMLDivElement>(null);
   const labelRef = useRef(label);
@@ -105,6 +118,8 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, off
   const overRef = useRef<HTMLCanvasElement>(null);
   const onPickRef = useRef(onPick);
   onPickRef.current = onPick;
+  const onPointRef = useRef(onPoint);
+  onPointRef.current = onPoint;
   const offsetRef = useRef(offset);
 
   // mutable state outside React (60 fps)
@@ -134,6 +149,9 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, off
     markers: MARKERS as Marker[], // body vykreslené v tomto snímku (stálé malé země + aktuálně drobné ostrovy)
     samples: [] as { t: number; a: number; b: number }[], // poslední polohy při tažení (pro výpočet setrvačnosti)
     paint: {} as Record<string, Paint>,
+    regions: [] as Shape[], // Česká edice: kraje místo Česka
+    pointPick: false,
+    pins: [] as Pin[],
     flashes: new Map<string, number>(),
     hover: null as string | null,
     dirty: true,
@@ -157,8 +175,8 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, off
     flyTo(codes, opts = {}) {
       const s = S.current;
       // mapa se ještě načítá → let až po načtení (např. obnovení rozehrané hry)
-      if (!s.byCode.size) { loadShapes('/world.lo.topo.json').then(() => setTimeout(() => this.flyTo(codes, opts), 0)); return; }
-      const shapes = codes.map((c) => s.byCode.get(c)).filter(Boolean) as Shape[];
+      if (!s.byCode.size) { loadShapes(TOPO_LO).then(() => setTimeout(() => this.flyTo(codes, opts), 0)); return; }
+      const shapes = codes.map((c) => s.byCode.get(c) ?? s.regions.find((r) => r.code === c)).filter(Boolean) as Shape[];
       let center: [number, number];
       let zoom = opts.maxZoom ?? 5;
       if (shapes.length) {
@@ -181,6 +199,7 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, off
       s.flight = { t0: performance.now(), dur: opts.duration ?? clamp(700 + dist * 500, 700, 1600), from, to: center, z0: s.zoom, z1: zoom, arc: clamp(dist / Math.PI, 0, 1) };
       s.autoRotate = false;
       s.vel = [0, 0];
+      s.spin = 0; // jinak by doběh auto-rotace po přistání posunul cíl o ~2° na západ (u krajů je to vidět)
     },
     home(opts = {}) {
       const s = S.current;
@@ -195,6 +214,13 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, off
       s.show = code ? { code, t0: performance.now() + 450 } : null;
       if (code && opts.burst) setTimeout(() => burstAt(code, 34), 500);
     },
+    setRegions(on) {
+      const s = S.current;
+      if (!on) { s.regions = []; s.dirty = true; return; }
+      loadShapes(REGIONS_TOPO).then((r) => { s.regions = r; s.dirty = true; });
+    },
+    setPointPick(on) { const s = S.current; s.pointPick = on; s.hover = null; s.dirty = true; if (overRef.current) overRef.current.style.cursor = on ? 'crosshair' : 'grab'; },
+    setPins(pins) { S.current.pins = pins; },
   }), []);
 
   useEffect(() => {
@@ -204,17 +230,19 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, off
     const proj = geoOrthographic().clipAngle(90).precision(0.8);
     const gpath = geoPath(proj);
     const areaPath = geoPath(proj); // jen pro výpočet plochy průmětu (bez kreslení)
-    const graticule = geoGraticule10();
+    // zeměpisná síť po 15° (k nápovědám s přibližnou zeměpisnou šířkou a délkou)
+    const graticule = geoGraticule().step([15, 15]).extentMinor([[-180, -75.001], [180, 75.001]])();
+    const equator = { type: 'LineString' as const, coordinates: Array.from({ length: 73 }, (_, i) => [-180 + i * 5, 0] as [number, number]) };
     let raf = 0, last = performance.now(), alive = true;
 
     // nejdřív rychle hrubá mapa (40 kB), pak jemná pro přiblížení a přesné klikání
-    loadShapes('/world.lo.topo.json').then((lo) => {
+    loadShapes(TOPO_LO).then((lo) => {
       if (!alive) return;
       s.lo = lo;
       s.loBy = new Map(lo.map((x) => [x.code, x]));
       if (!s.shapes.length) s.byCode = new Map(lo.map((x) => [x.code, x]));
       s.dirty = true;
-      return loadShapes('/world.topo.json');
+      return loadShapes(TOPO_HI);
     }).then((hi) => {
       if (!alive || !hi) return;
       s.shapes = hi;
@@ -222,7 +250,7 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, off
       s.dirty = true;
     });
 
-    if (import.meta.env.DEV) (window as any).__globeS = s; // jen pro ladění ve vývoji
+    if (import.meta.env.DEV) { (window as any).__globeS = s; (window as any).__globeP = proj; } // jen pro ladění a natáčení promo videí ve vývoji
     const baseScale = () => Math.min(s.w * 0.47, s.h * 0.4);
     const applyProj = () => {
       proj.scale(baseScale() * s.zoom).translate([s.w / 2 + offsetRef.current[0], s.h / 2 + offsetRef.current[1]]).rotate([s.rot[0], s.rot[1], 0]);
@@ -263,6 +291,8 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, off
         if (nv === 0) s.lifts.delete(c); else s.lifts.set(c, nv);
       }
     };
+    // Česká edice: Česko nahradí jeho kraje (ostatní státy zůstanou kvůli orientaci)
+    const withRegions = (list: Shape[]) => (s.regions.length ? list.filter((x) => x.code !== 'CZ').concat(s.regions) : list);
     // v pixelovém stylu jen po celých pixelech (jinak se okraje rozmazávají a pohyb „škube“)
     const snap = (v: number) => (s.pixel ? Math.round(v / s.px) * s.px : v);
     const drawBase = (now: number) => {
@@ -285,9 +315,9 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, off
       ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.fill();
       // síť
       gpath.context(ctx);
-      ctx.beginPath(); gpath(graticule); ctx.strokeStyle = 'rgba(255,255,255,0.13)'; ctx.lineWidth = s.px * 0.6; ctx.stroke();
+      ctx.beginPath(); gpath(graticule); ctx.strokeStyle = 'rgba(255,255,255,0.16)'; ctx.lineWidth = s.px * 0.6; ctx.stroke();
       // v pixelovém stylu má plátno 2–3× menší rozlišení → jemná mapa až při větším přiblížení
-      const list = (s.pixel ? r / s.px < LOD_RADIUS / 2 : r < LOD_RADIUS) || !s.shapes.length ? s.lo : s.shapes;
+      const list = withRegions((s.pixel ? r / s.px < LOD_RADIUS / 2 : r < LOD_RADIUS) || !s.shapes.length ? s.lo : s.shapes);
       if (list.length) {
         // tvary mimo viditelnou část koule vůbec nepromítáme
         const center: [number, number] = [-s.rot[0], -s.rot[1]];
@@ -364,6 +394,31 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, off
             ctx.strokeStyle = s.paint[sh.code] ? c.stroke : 'rgba(255,255,255,0.9)'; ctx.lineWidth = s.px * 1.3; ctx.stroke(p2);
           }
           ctx.restore();
+        }
+      }
+      // síť jemně i přes pevninu, rovník o něco výrazněji
+      ctx.beginPath(); gpath(graticule); ctx.strokeStyle = 'rgba(255,255,255,0.11)'; ctx.lineWidth = s.px * 0.5; ctx.stroke();
+      ctx.beginPath(); gpath(equator); ctx.strokeStyle = 'rgba(255,255,255,0.28)'; ctx.lineWidth = s.px * 0.8; ctx.stroke();
+      // popisky stupňů u středu pohledu (jen když je koule dost velká, ať to nepřekáží)
+      if (r > 260) {
+        const cLon = wrapLon(-s.rot[0]), cLat = -s.rot[1];
+        const lon0 = Math.round(cLon / 15) * 15, lat0 = Math.max(-75, Math.min(75, Math.round(cLat / 15) * 15));
+        ctx.font = `600 ${Math.round(10 * s.px)}px Inter, system-ui, sans-serif`;
+        ctx.fillStyle = 'rgba(255,255,255,0.55)';
+        ctx.textAlign = 'left'; ctx.textBaseline = 'bottom';
+        const vis = (pt: [number, number]) => geoDistance([cLon, cLat], pt) < Math.PI / 2 - 0.25;
+        for (let la = -75; la <= 75; la += 15) {
+          const pt: [number, number] = [lon0 + 7.5, la];
+          if (!vis(pt)) continue;
+          const xy = proj(pt); if (!xy) continue;
+          ctx.fillText(la === 0 ? '0°' : `${Math.abs(la)}° ${la > 0 ? 'N' : 'S'}`, xy[0] + 3 * s.px, xy[1] - 2 * s.px);
+        }
+        for (let lo = lon0 - 60; lo <= lon0 + 60; lo += 15) {
+          const L = wrapLon(lo); // vždy −180…180 (i po mnoha otočkách glóbu)
+          const pt: [number, number] = [L, lat0 + 7.5];
+          if (!vis(pt)) continue;
+          const xy = proj(pt); if (!xy) continue;
+          ctx.fillText(L === 0 || Math.abs(L) === 180 ? `${Math.abs(L)}°` : `${Math.abs(L)}° ${L > 0 ? 'E' : 'W'}`, xy[0] + 3 * s.px, xy[1] - 2 * s.px);
         }
       }
       // stínování koule (3D dojem) + okraj
@@ -465,6 +520,25 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, off
           ctx.fillStyle = col; ctx.fill(); ctx.strokeStyle = BORDER; ctx.lineWidth = 1.2; ctx.stroke();
         }
       }
+      // špendlíky (Česká edice – města): tip růžově, správné místo zeleně, mezi nimi čára
+      if (s.pins.length) {
+        const pts = s.pins.map((pn) => ({ pn, xy: markerXY(pn) }));
+        const g = pts.find((x) => x.pn.kind === 'guess'), a = pts.find((x) => x.pn.kind === 'answer');
+        if (g?.xy && a?.xy) {
+          ctx.save(); ctx.setLineDash([6, 5]); ctx.strokeStyle = 'rgba(255,255,255,0.85)'; ctx.lineWidth = 2;
+          ctx.beginPath(); ctx.moveTo(g.xy[0], g.xy[1]); ctx.lineTo(a.xy[0], a.xy[1]); ctx.stroke(); ctx.restore();
+        }
+        for (const { pn, xy } of pts) {
+          if (!xy) continue;
+          const col = pn.kind === 'answer' ? '#3ee08f' : '#ff2e88';
+          const ph = (now / 1400) % 1;
+          ctx.globalAlpha = 0.7 * (1 - ph); ctx.strokeStyle = col; ctx.lineWidth = 2;
+          ctx.beginPath(); ctx.arc(xy[0], xy[1], 7 + ph * 14, 0, Math.PI * 2); ctx.stroke();
+          ctx.globalAlpha = 1;
+          ctx.beginPath(); ctx.arc(xy[0], xy[1], 7, 0, Math.PI * 2);
+          ctx.fillStyle = col; ctx.fill(); ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 2.5; ctx.stroke();
+        }
+      }
       // částice (jen oslava správné odpovědi)
       const g = 0.0006;
       s.parts = s.parts.filter((q) => now - q.t0 < q.life);
@@ -514,7 +588,7 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, off
       if (s.hoverAt) {
         const at = s.hoverAt;
         s.hoverAt = null; s.repickT = now;
-        const h = s.interactive || s.explore ? pick(at.x, at.y) : null;
+        const h = (s.interactive || s.explore) && !s.pointPick ? pick(at.x, at.y) : null;
         if (h !== s.hover) {
           s.hover = h; s.hoverT = now; s.dirty = true; over.style.cursor = h ? 'pointer' : 'grab';
         }
@@ -546,7 +620,7 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, off
       };
       // 1) přesný zásah území s bodem, 2) země pod prstem, 3) nejbližší bod:
       //    na moři s velkou tolerancí (prst), na pevnině jen těsně vedle bodu (ať jde kliknout i na pobřeží)
-      const shapes = s.shapes.length ? s.shapes : s.lo;
+      const shapes = withRegions(s.shapes.length ? s.shapes : s.lo);
       const marked = new Set(s.markers.map((m) => m.code));
       for (const sh of shapes) if (marked.has(sh.code) && contains(sh)) return sh.code;
       let land: string | null = null;
@@ -659,6 +733,13 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ onPick, off
       if (d.moved < 8 && !d.pinch && performance.now() - d.t < 600 && (s.interactive || s.explore)) {
         s.vel = [0, 0];
         const p = pos(e);
+        if (s.interactive && s.pointPick) {
+          applyProj();
+          const [cx, cy] = proj.translate();
+          const ll = Math.hypot(p.x - cx, p.y - cy) <= proj.scale() ? proj.invert!([p.x, p.y]) : null;
+          if (ll) onPointRef.current?.([ll[0], ll[1]]);
+          return;
+        }
         const code = pick(p.x, p.y);
         if (s.interactive) {
           if (code) onPickRef.current?.(code);

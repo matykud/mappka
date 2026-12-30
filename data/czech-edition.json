@@ -1,0 +1,131 @@
+{
+  "_about": "Česká edice (jen česky): bonusová hra každý pátek 0:00–24:00 pražského času, 5 otázek stejných pro všechny. Pátek bez tématu v rozpisu = žádná karta. Soubor čte jen server (odpovědi do prohlížeče nejdou). Každé téma má zdroj; téma s cenami se bez dohledatelného zdroje a roku nespouští.",
+  "themes": {
+    "kraje": {
+      "title": "Kraje",
+      "intro": "Ťukni na správný kraj.",
+      "kind": "region",
+      "view": "cz",
+      "source": {
+        "name": "Hranice krajů: Natural Earth 1:10m Admin 1 (volné dílo); sídla krajů: ústavní zákon č. 347/1997 Sb., čl. 1",
+        "url": "https://www.naturalearthdata.com/",
+        "year": null
+      },
+      "items": [
+        { "id": "CZ-PR", "name": "Hlavní město Praha", "note": "Samostatný kraj" },
+        { "id": "CZ-ST", "name": "Středočeský kraj", "note": "Sídlo kraje: Praha" },
+        { "id": "CZ-JC", "name": "Jihočeský kraj", "note": "Sídlo kraje: České Budějovice" },
+        { "id": "CZ-PL", "name": "Plzeňský kraj", "note": "Sídlo kraje: Plzeň" },
+        { "id": "CZ-KA", "name": "Karlovarský kraj", "note": "Sídlo kraje: Karlovy Vary" },
+        { "id": "CZ-US", "name": "Ústecký kraj", "note": "Sídlo kraje: Ústí nad Labem" },
+        { "id": "CZ-LI", "name": "Liberecký kraj", "note": "Sídlo kraje: Liberec" },
+        { "id": "CZ-KR", "name": "Královéhradecký kraj", "note": "Sídlo kraje: Hradec Králové" },
+        { "id": "CZ-PA", "name": "Pardubický kraj", "note": "Sídlo kraje: Pardubice" },
+        { "id": "CZ-VY", "name": "Kraj Vysočina", "note": "Sídlo kraje: Jihlava" },
+        { "id": "CZ-JM", "name": "Jihomoravský kraj", "note": "Sídlo kraje: Brno" },
+        { "id": "CZ-OL", "name": "Olomoucký kraj", "note": "Sídlo kraje: Olomouc" },
+        { "id": "CZ-MO", "name": "Moravskoslezský kraj", "note": "Sídlo kraje: Ostrava" },
+        { "id": "CZ-ZL", "name": "Zlínský kraj", "note": "Sídlo kraje: Zlín" }
+      ]
+    },
+    "krajska-mesta": {
+      "title": "Krajská města",
+      "intro": "Ťukni co nejblíž k městu. Body podle vzdálenosti.",
+      "kind": "city",
+      "view": "cz",
+      "source": {
+        "name": "Sídla krajů: ústavní zákon č. 347/1997 Sb., čl. 1; poloha měst: Natural Earth 10m Populated Places (volné dílo), Karlovy Vary: Wikidata (CC0)",
+        "url": "https://www.naturalearthdata.com/",
+        "year": null
+      },
+      "items": [
+        { "id": "praha", "name": "Praha", "note": "Sídlo Středočeského kraje", "lat": 50.0853, "lon": 14.464 },
+        { "id": "ceske-budejovice", "name": "České Budějovice", "note": "Jihočeský kraj", "lat": 48.98, "lon": 14.46 },
+        { "id": "plzen", "name": "Plzeň", "note": "Plzeňský kraj", "lat": 49.7404, "lon": 13.36 },
+        { "id": "karlovy-vary", "name": "Karlovy Vary", "note": "Karlovarský kraj", "lat": 50.2306, "lon": 12.8725 },
+        { "id": "usti-nad-labem", "name": "Ústí nad Labem", "note": "Ústecký kraj", "lat": 50.663, "lon": 14.081 },
+        { "id": "liberec", "name": "Liberec", "note": "Liberecký kraj", "lat": 50.8, "lon": 15.08 },
+        { "id": "hradec-kralove", "name": "Hradec Králové", "note": "Královéhradecký kraj", "lat": 50.206, "lon": 15.812 },
+        { "id": "pardubice", "name": "Pardubice", "note": "Pardubický kraj", "lat": 50.0404, "lon": 15.76 },
+        { "id": "jihlava", "name": "Jihlava", "note": "Kraj Vysočina", "lat": 49.4004, "lon": 15.5833 },
+        { "id": "brno", "name": "Brno", "note": "Jihomoravský kraj", "lat": 49.2004, "lon": 16.61 },
+        { "id": "olomouc", "name": "Olomouc", "note": "Olomoucký kraj", "lat": 49.63, "lon": 17.25 },
+        { "id": "ostrava", "name": "Ostrava", "note": "Moravskoslezský kraj", "lat": 49.8304, "lon": 18.25 },
+        { "id": "zlin", "name": "Zlín", "note": "Zlínský kraj", "lat": 49.2304, "lon": 17.65 }
+      ]
+    },
+    "univerzitni-mesta": {
+      "title": "Univerzitní města",
+      "intro": "Města s veřejnou vysokou školou. Ťukni co nejblíž, body podle vzdálenosti.",
+      "kind": "city",
+      "view": "cz",
+      "source": {
+        "name": "MŠMT – Přehled vysokých škol v ČR, veřejné vysoké školy (staženo 30. 12. 2026); poloha měst: Natural Earth 10m Populated Places (volné dílo), Opava: Wikidata (CC0)",
+        "url": "https://msmt.gov.cz/vzdelavani/vysoke-skolstvi/prehled-vysokych-skol-v-cr-2",
+        "year": 2026
+      },
+      "items": [
+        { "id": "praha", "name": "Praha", "note": "České vysoké učení technické v Praze", "lat": 50.0853, "lon": 14.464 },
+        { "id": "brno", "name": "Brno", "note": "Vysoké učení technické v Brně", "lat": 49.2004, "lon": 16.61 },
+        { "id": "ostrava", "name": "Ostrava", "note": "Vysoká škola báňská – Technická univerzita Ostrava", "lat": 49.8304, "lon": 18.25 },
+        { "id": "opava", "name": "Opava", "note": "Slezská univerzita v Opavě", "lat": 49.9381, "lon": 17.9044 },
+        { "id": "liberec", "name": "Liberec", "note": "Technická univerzita v Liberci", "lat": 50.8, "lon": 15.08 },
+        { "id": "hradec-kralove", "name": "Hradec Králové", "note": "Univerzita Hradec Králové", "lat": 50.206, "lon": 15.812 },
+        { "id": "usti-nad-labem", "name": "Ústí nad Labem", "note": "Univerzita Jana Evangelisty Purkyně v Ústí nad Labem", "lat": 50.663, "lon": 14.081 },
+        { "id": "olomouc", "name": "Olomouc", "note": "Univerzita Palackého v Olomouci", "lat": 49.63, "lon": 17.25 },
+        { "id": "pardubice", "name": "Pardubice", "note": "Univerzita Pardubice", "lat": 50.0404, "lon": 15.76 },
+        { "id": "zlin", "name": "Zlín", "note": "Univerzita Tomáše Bati ve Zlíně", "lat": 49.2304, "lon": 17.65 },
+        { "id": "jihlava", "name": "Jihlava", "note": "Vysoká škola polytechnická Jihlava", "lat": 49.4004, "lon": 15.5833 },
+        { "id": "plzen", "name": "Plzeň", "note": "Západočeská univerzita v Plzni", "lat": 49.7404, "lon": 13.36 },
+        { "id": "ceske-budejovice", "name": "České Budějovice", "note": "Jihočeská univerzita v Českých Budějovicích", "lat": 48.98, "lon": 14.46 }
+      ]
+    },
+    "dovolena": {
+      "title": "Kam Češi jezdí na dovolenou",
+      "intro": "Nejčastější cíle delších cest Čechů do zahraničí. Ťukni na správnou zemi.",
+      "kind": "country",
+      "view": "europe",
+      "source": {
+        "name": "ČSÚ, Výběrové šetření cestovního ruchu (VŠCR), cesty se 4 a více noclehy",
+        "url": "https://csu.gov.cz/lbk/cestovani-cechu-v-roce-2025",
+        "year": 2025
+      },
+      "items": [
+        { "id": "IT", "name": "Itálie", "note": "14,1 % delších cest do zahraničí (2025)" },
+        { "id": "HR", "name": "Chorvatsko", "note": "11,1 % delších cest do zahraničí (2025)" },
+        { "id": "EG", "name": "Egypt", "note": "8,9 % delších cest do zahraničí (2025)" },
+        { "id": "AT", "name": "Rakousko", "note": "8,0 % delších cest do zahraničí (2025)" },
+        { "id": "GR", "name": "Řecko", "note": "7,4 % delších cest do zahraničí (2025)" },
+        { "id": "SK", "name": "Slovensko", "note": "7,0 % delších cest do zahraničí (2025)" }
+      ]
+    }
+  },
+  "schedule": {
+    "2027-01-01": "kraje",
+    "2027-01-08": "krajska-mesta",
+    "2027-01-15": "dovolena",
+    "2027-01-22": "univerzitni-mesta",
+    "2027-01-29": "kraje",
+    "2027-02-05": "krajska-mesta",
+    "2027-02-12": "dovolena",
+    "2027-02-19": "univerzitni-mesta",
+    "2027-02-26": "kraje",
+    "2027-03-05": "krajska-mesta",
+    "2027-03-12": "dovolena",
+    "2027-03-19": "univerzitni-mesta",
+    "2027-03-26": "kraje",
+    "2027-04-02": "krajska-mesta",
+    "2027-04-09": "dovolena",
+    "2027-04-16": "univerzitni-mesta",
+    "2027-04-23": "kraje",
+    "2027-04-30": "krajska-mesta",
+    "2027-05-07": "dovolena",
+    "2027-05-14": "univerzitni-mesta",
+    "2027-05-21": "kraje",
+    "2027-05-28": "krajska-mesta",
+    "2027-06-04": "dovolena",
+    "2027-06-11": "univerzitni-mesta",
+    "2027-06-18": "kraje",
+    "2027-06-25": "krajska-mesta"
+  }
+}

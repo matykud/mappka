@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { topology } from 'topojson-server';
 import { presimplify, simplify, quantile } from 'topojson-simplify';
 import { neighbors, feature, quantize } from 'topojson-client';
-import { geoArea, geoDistance } from 'd3-geo';
+import { geoArea, geoBounds, geoCentroid, geoDistance, geoLength } from 'd3-geo';
 import { GROUPS, FACTS } from '../data/src/economy.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -101,6 +101,7 @@ const CARVE = [
 ];
 const polysOf = (g) => (g.type === 'Polygon' ? [g.coordinates] : g.coordinates);
 const geoms = new Map(); // code -> array of polygons
+const nePop = {}, neFormal = {}; // jen z prvků, které odpovídají entitě 1:1 (ne sloučené jako Severní Kypr → Kypr)
 for (const f of ne.features) {
   const p = f.properties;
   let code = p.ADM0_A3 in A3_FIX ? A3_FIX[p.ADM0_A3] : p.ISO_A2_EH;
@@ -108,6 +109,10 @@ for (const f of ne.features) {
   if (code === '-99') { console.warn('unmapped', p.NAME); continue; }
   if (!byCode.has(code) && !['AQ', 'IOA'].includes(code)) { console.warn('no entity for', code, p.NAME); continue; }
   geoms.set(code, [...(geoms.get(code) || []), ...polysOf(f.geometry)]);
+  if (!(p.ADM0_A3 in A3_FIX)) {
+    if (p.POP_EST > 0 && p.POP_YEAR > 0) nePop[code] = { value: Math.round(p.POP_EST), year: p.POP_YEAR, src: 'Natural Earth (odhad World Bank)' };
+    if (p.FORMAL_EN) neFormal[code] = p.FORMAL_EN;
+  }
 }
 const inBox = (poly, [x0, y0, x1, y1]) => {
   const ring = poly[0];
@@ -161,6 +166,55 @@ const topoSize = fs.statSync(path.join(root, 'web/public/world.topo.json')).size
 // area per code (km²) from the simplified shapes
 const areaKm2 = {};
 for (const g of geomsArr) areaKm2[g.id] = geoArea(feature(topo, g)) * 6371 * 6371;
+
+// ---------- 2b. zeměpisné údaje vypočtené z mapy (Natural Earth 1:50m, nezjednodušené tvary) ----------
+const R = 6371;
+const round3 = (x) => { const m = 10 ** Math.max(0, Math.floor(Math.log10(x)) - 2); return Math.round(x / m) * m; };
+const geo = {};
+for (const [code, f] of Object.entries(features)) {
+  const polys = f.geometry.coordinates;
+  const area = geoArea(f) * R * R;
+  const [[w, s], [e, n]] = geoBounds(f);
+  // střed: těžiště největšího mnohoúhelníku (u souostroví a států se zámořím zůstane na hlavní části)
+  let big = polys[0], bigA = 0;
+  for (const p of polys) { const a = geoArea({ type: 'Polygon', coordinates: p }); if (a > bigA) { bigA = a; big = p; } }
+  const [cx, cy] = geoCentroid({ type: 'Polygon', coordinates: big });
+  geo[code] = { area: area >= 1 ? round3(area) : Math.round(area * 10) / 10, bbox: [w, s, e, n].map((v) => Math.round(v * 10) / 10), center: [Math.round(cx * 10) / 10, Math.round(cy * 10) / 10] };
+}
+// pobřeží = oblouky hranic, které nesdílí žádný jiný tvar (moře, oceán nebo Kaspické moře / jezero na hranici mapy)
+const arcUse = new Map();
+const arcsOf = (g) => (g.type === 'Polygon' ? g.arcs.flat() : g.arcs.flat(2));
+for (const g of geomsArr) for (const a of new Set(arcsOf(g).map((i) => (i < 0 ? ~i : i)))) arcUse.set(a, (arcUse.get(a) || 0) + 1);
+const arcKm = (i) => {
+  // délka oblouku ve fine topologii (kvantizované souřadnice → stupně)
+  const { scale: [kx, ky], translate: [tx, ty] } = topo.transform;
+  let x = 0, y = 0; const pts = [];
+  for (const [dx, dy] of topo.arcs[i]) { x += dx; y += dy; pts.push([x * kx + tx, y * ky + ty]); }
+  return geoLength({ type: 'LineString', coordinates: pts }) * R;
+};
+const coastKm = {};
+for (const g of geomsArr) coastKm[g.id] = [...new Set(arcsOf(g).map((i) => (i < 0 ? ~i : i)))].filter((a) => arcUse.get(a) === 1).reduce((t, a) => t + arcKm(a), 0);
+// státy, jejichž jediné „pobřeží“ je Kaspické moře (bezodtoké jezero) – vnitrozemské; ověřeno podle polohy v mapě níže
+const CASPIAN_ONLY = ['KZ', 'TM', 'AZ'];
+// nejbližší velký stát (≥ 30 000 km²) k území: nejmenší vzdálenost mezi body obou tvarů
+const BIG_KM2 = 30000;
+const sample = (code) => { const pts = []; for (const p of features[code].geometry.coordinates) for (const ring of p) for (let i = 0; i < ring.length; i += Math.max(1, Math.floor(ring.length / 400))) pts.push(ring[i]); return pts; };
+const samples = new Map();
+const pointsOf = (code) => { if (!samples.has(code)) samples.set(code, sample(code)); return samples.get(code); };
+function nearestBig(code) {
+  const mine = pointsOf(code);
+  let best = null, bestKm = Infinity;
+  for (const e of entities) {
+    if (e.code === code || e.type !== 'S' || !features[e.code] || geo[e.code].area < BIG_KM2) continue;
+    const [w, s, ee, n] = geo[e.code].bbox; const [cx, cy] = geo[code].center;
+    // rychlé odfiltrování vzdálených (víc než 40° mimo obdélník), pokud obdélník nepřekračuje 180. poledník
+    if (w <= ee && (cy < s - 40 || cy > n + 40)) continue;
+    let km = Infinity;
+    for (const a of mine) for (const b of pointsOf(e.code)) { const d = geoDistance(a, b) * R; if (d < km) km = d; }
+    if (km < bestKm) { bestKm = km; best = e.code; }
+  }
+  return best ? { code: best, km: Math.round(bestKm) } : null;
+}
 
 // ---------- 3. World Bank GDP per capita, PPP ----------
 const wb = await cached('wb_gdp_ppp.json',
@@ -228,6 +282,13 @@ const out = entities.map((e) => {
     groups: groupsOf[e.code] || [],
     gdp: gdp[e.code] || null,
     facts: (FACTS[e.code] || []).map(([kind, cs, en, src, year]) => ({ kind, cs, en, src, year })),
+    ...(geo[e.code] ? { geo: {
+      ...geo[e.code],
+      coast: CASPIAN_ONLY.includes(e.code) ? 'caspian' : coastKm[e.code] > 5 ? 'sea' : 'none',
+      ...(e.type !== 'S' ? { near: nearestBig(e.code) } : {}),
+    } } : {}),
+    ...(nePop[e.code] ? { pop: nePop[e.code] } : {}),
+    ...(neFormal[e.code] ? { formal: neFormal[e.code] } : {}),
   };
 });
 
@@ -236,6 +297,7 @@ const meta = {
   sources: {
     borders: 'Natural Earth 1:50m Admin 0 – Countries (public domain), naturalearthdata.com',
     gdp: 'World Bank WDI, NY.GDP.PCAP.PP.CD (GDP per capita, PPP, current international $)',
+    geo: 'rozloha, poloha a pobřeží vypočtené z mapy Natural Earth 1:50m (přibližné); obyvatelé a oficiální název: Natural Earth Admin 0',
   },
   regions: Object.fromEntries(Object.entries(REGIONS).map(([k, [cs, en, continent]]) => [k, { cs, en, continent }])),
   continents: Object.fromEntries(Object.entries(CONTINENTS).map(([k, [cs, en]]) => [k, { cs, en }])),
@@ -249,3 +311,5 @@ console.log(`✔ ${out.length} entit (${out.filter((c) => sovereign(c.code)).len
 console.log(`  bez tvaru (jen bod): ${out.filter((c) => !c.shape).map((c) => c.code).join(' ')}`);
 console.log(`  malé (bod + tvar):   ${out.filter((c) => c.shape && c.small).map((c) => c.code).join(' ')}`);
 console.log(`  státy bez HDP PPP:   ${missingGdp.join(' ')}`);
+console.log(`  vnitrozemské (výpočet): ${out.filter((c) => c.geo?.coast !== 'sea' && c.type === 'S').map((c) => c.code + (c.geo?.coast === 'caspian' ? '(K)' : '')).join(' ')}`);
+console.log(`  bez počtu obyvatel:  ${out.filter((c) => !c.pop).map((c) => c.code).join(' ')}`);

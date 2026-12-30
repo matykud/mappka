@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "data": "node scripts/build-data.mjs",
+    "data:cz": "node scripts/build-czech.mjs",
     "dev": "vite --config web/vite.config.ts",
     "build": "tsc -p web/tsconfig.json --noEmit && vite build --config web/vite.config.ts",
     "preview": "vite preview --config web/vite.config.ts",

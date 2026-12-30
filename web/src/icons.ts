@@ -47,8 +47,8 @@ const CONT: Record<string, string[]> = {
 /** obrázek 3D emoji (Fluent Emoji 3D, zkopírované skriptem scripts/copy-icons.mjs) */
 export const emojiKey = (em: string) => [...em].map((c) => c.codePointAt(0)!).filter((cp) => cp !== 0xfe0f).map((cp) => cp.toString(16).padStart(4, '0')).join('-');
 export const emojiUrl = (em: string) => `/emoji/${emojiKey(em)}.webp`;
-/** vlajka jako SVG (flag-icons); u území bez vlastní vlajky null */
-export const flagUrl = (code: string) => (/^[A-Z]{2}$/.test(code) ? `/flags/${code.toLowerCase()}.svg` : null);
+/** vlajka jako malé PNG (flag-icons, scripts/copy-icons.mjs); u území bez vlastní vlajky null */
+export const flagUrl = (code: string) => (/^[A-Z]{2}$/.test(code) ? `/flags/${code.toLowerCase()}.png` : null);
 
 const cache = new Map<string, string[]>();
 export function countryIcons(code: string): string[] {

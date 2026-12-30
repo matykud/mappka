@@ -4,9 +4,27 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
     <meta name="theme-color" content="#04060b" />
-    <meta name="description" content="Atlas – denní kvíz na hádání zemí světa na 3D globusu." />
+    <meta name="description" content="Mappka – zeměpis hravě. Najdi zemi na 3D glóbu: denní výzva, trénink a režim Pro učitele pro celou třídu. Zdarma, bez registrace." />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <title>Atlas</title>
+    <title>Mappka – zeměpis hravě</title>
+    <!-- náhled při sdílení odkazu; základní adresa je v web/.env.production (VITE_SITE_URL) -->
+    <link rel="canonical" href="%VITE_SITE_URL%/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mappka" />
+    <meta property="og:title" content="Mappka – najdeš na glóbu Bhútán do 25 sekund?" />
+    <meta property="og:description" content="Zeměpis hravě: denní výzva, trénink a režim Pro učitele pro celou třídu. Zdarma, bez registrace." />
+    <meta property="og:url" content="%VITE_SITE_URL%/" />
+    <meta property="og:image" content="%VITE_SITE_URL%/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Barevný 3D glóbus s politickou mapou a nápis Mappka" />
+    <meta property="og:locale" content="cs_CZ" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mappka – najdeš na glóbu Bhútán do 25 sekund?" />
+    <meta name="twitter:description" content="Zeměpis hravě: denní výzva, trénink a režim Pro učitele pro celou třídu." />
+    <meta name="twitter:image" content="%VITE_SITE_URL%/og.jpg" />
   </head>
   <body>
     <div id="root"></div>
