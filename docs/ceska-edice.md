@@ -26,7 +26,18 @@ Téma piva je vyřazené. Téma s cenami se bez dohledatelného zdroje a roku ne
 
 `npm run data:cz` sestaví `web/public/cz-regions.topo.json` (14 krajů, 38 kB, sousední kraje mají jinou barvu, Praha je samostatný kraj).
 
-## Nasazení (zatím neprovedeno)
+## Ve třídě (režim Pro učitele)
 
-1. migrace `worker/migrations/0005_czech_edition.sql` na produkční D1;
-2. deploy Workeru. `CZECH_DATE` se na produkci nenastavuje (jen pro lokální testy: `wrangler dev --var CZECH_DATE:2027-01-01`).
+Učitel v nastavení hry zvolí **Česká edice**, téma a počet otázek (5 / 7 / 10 / 15, nejvýš tolik, kolik má téma položek;
+„Kam Češi jezdí na dovolenou“ má 6, takže jen 5). Volba se ukáže jen v češtině. Hraje se kdykoli, ne jen v pátek.
+
+- Otázky vybere server při spuštění hry a uloží je do `class_sessions.codes` (`mode = 'czech'`, `theme`); klient dostane vždy jen zadání aktuální otázky.
+- Bez nápověd a bez časového limitu, bodování stejné jako v páteční edici.
+- Výsledky jsou v tabulce `class_czech_results`: počítají se do pořadí hry i celkového pořadí třídy, ne do páteční edice, veřejného žebříčku ani série.
+- Po skončení hry učitel vidí otázky s nejnižším průměrem bodů.
+
+## Nasazení
+
+1. migrace `worker/migrations/0005_czech_edition.sql` na produkční D1 (hotovo 30. 12. 2026);
+2. migrace `worker/migrations/0006_class_czech.sql` (Česká edice ve třídě; jen přidává sloupce a tabulku);
+3. deploy Workeru. `CZECH_DATE` se na produkci nenastavuje (jen pro lokální testy: `wrangler dev --var CZECH_DATE:2027-01-01`).

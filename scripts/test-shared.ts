@@ -267,7 +267,7 @@ console.log('✔ shared tests passed');
 
 // ---------- Česká edice ----------
 {
-  const { czechThemeFor, czechQuestions, isFriday, kmBetween, cityPoints, czechShareText, CZECH_QUESTIONS, CZECH_MAX, CITY_FULL_KM, CITY_ZERO_KM } = await import('../shared/czech.ts');
+  const { czechThemeFor, czechQuestions, czechClassQuestions, isFriday, kmBetween, cityPoints, czechShareText, CZECH_QUESTIONS, CZECH_MAX, CITY_FULL_KM, CITY_ZERO_KM } = await import('../shared/czech.ts');
   type CzData = import('../shared/czech.ts').CzechData;
   const cz: CzData = JSON.parse(fs.readFileSync(new URL('../data/czech-edition.json', import.meta.url), 'utf8'));
 
@@ -319,6 +319,12 @@ console.log('✔ shared tests passed');
   assert.deepEqual(q1, czechQuestions(cz.themes.kraje, 'kraje', '2027-01-01').map((q) => q.id));
   assert.equal(q1.length, CZECH_QUESTIONS); assert.equal(new Set(q1).size, CZECH_QUESTIONS);
   assert.notDeepEqual(q1, czechQuestions(cz.themes.kraje, 'kraje', '2027-01-29').map((q) => q.id));
+
+  // hra třídy: počet volí učitel, nejvýš tolik, kolik má téma položek; stejný seed = stejné otázky
+  const c10 = czechClassQuestions(cz.themes.kraje, 'sess-1', 10).map((q) => q.id);
+  assert.equal(c10.length, 10); assert.equal(new Set(c10).size, 10);
+  assert.deepEqual(c10, czechClassQuestions(cz.themes.kraje, 'sess-1', 10).map((q) => q.id));
+  assert.equal(czechClassQuestions(cz.themes.dovolena, 'sess-1', 15).length, cz.themes.dovolena.items.length);
 
   // vzdálenost a body za město
   assert.ok(Math.abs(kmBetween({ lat: 50.0853, lon: 14.464 }, { lat: 49.2004, lon: 16.61 }) - 185) < 5, 'Praha–Brno ≈ 185 km');

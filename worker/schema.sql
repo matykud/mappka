@@ -105,7 +105,9 @@ CREATE TABLE IF NOT EXISTS class_sessions (
   limit_ms    INTEGER,                    -- NULL = bez limitu
   requested   INTEGER NOT NULL,           -- zvolený počet zemí
   available   INTEGER NOT NULL,           -- kolik zemí výběr nabízel (může být méně než requested)
-  created_at  INTEGER NOT NULL
+  created_at  INTEGER NOT NULL,
+  mode        TEXT NOT NULL DEFAULT 'world', -- world (země) | czech (Česká edice pro třídu)
+  theme       TEXT                        -- téma České edice (u mode = 'czech'); codes pak drží id položek tématu
 );
 CREATE INDEX IF NOT EXISTS class_sessions_league ON class_sessions (league_code, created_at);
 CREATE INDEX IF NOT EXISTS results_class ON results (league_code, kind) WHERE kind = 'class';
@@ -123,3 +125,17 @@ CREATE TABLE IF NOT EXISTS czech_results (
   finished_at INTEGER,
   UNIQUE (player_id, date)
 );
+
+-- Česká edice ve třídě (učitel ji spustí v režimu Pro učitele): vlastní tabulka mimo žebříček, sérii i páteční edici.
+CREATE TABLE IF NOT EXISTS class_czech_results (
+  session     TEXT NOT NULL,                 -- class_sessions.id
+  player_id   TEXT NOT NULL REFERENCES players(id),
+  class_code  TEXT NOT NULL,
+  answers     TEXT NOT NULL DEFAULT '[]',
+  score       INTEGER NOT NULL DEFAULT 0,
+  status      TEXT NOT NULL DEFAULT 'playing',
+  started_at  INTEGER NOT NULL,
+  finished_at INTEGER,
+  PRIMARY KEY (session, player_id)
+);
+CREATE INDEX IF NOT EXISTS class_czech_results_class ON class_czech_results (class_code);

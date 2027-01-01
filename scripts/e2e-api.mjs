@@ -259,6 +259,63 @@ const mine = await call('GET', '/api/classes', null, A.token);
 assert.equal(mine.classes[0].code, T.code); assert.equal(mine.classes[0].games, 2);
 ok(`další hodina: celkové pořadí za 2 hry (${cTot.score} b.)`);
 
+// Česká edice pro třídu: učitel zvolí téma a počet otázek, body jdou do pořadí třídy
+{
+  const czData = JSON.parse(fs.readFileSync(new URL('../data/czech-edition.json', import.meta.url), 'utf8'));
+  const th = await call('GET', '/api/czech/themes');
+  assert.ok(th.themes.some((x) => x.id === 'kraje' && x.items === 14));
+  assert.ok(!JSON.stringify(th).includes('Sídlo kraje') && !JSON.stringify(th).includes('"lat"'), 'seznam témat bez odpovědí');
+  assert.equal((await call('POST', `/api/classes/${T.code}/start`, { mode: 'czech', theme: 'pivo', count: 10 }, A.token)).error, 'bad_theme');
+  assert.equal((await call('POST', `/api/classes/${T.code}/start`, { mode: 'czech', theme: 'kraje', count: 10 }, C.token)).status, 403);
+  const cz = await call('POST', `/api/classes/${T.code}/start`, { mode: 'czech', theme: 'kraje', count: 10 }, A.token);
+  const czSt = await call('GET', `/api/classes/${T.code}`, null, A.token);
+  assert.equal(czSt.session.mode, 'czech'); assert.equal(czSt.session.theme.id, 'kraje'); assert.equal(czSt.session.total, 10);
+  assert.ok(!JSON.stringify(czSt).includes('CZ-'), 'stav třídy neprozradí kraje');
+  assert.equal((await call('POST', `/api/classes/${T.code}/hint`, { round: 1, level: 1 }, A.token)).error, 'no_hints');
+  assert.equal((await call('POST', '/api/daily/start', { kind: 'class', classCode: T.code }, C.token)).error, 'no_class');
+  const outsider = await call('POST', '/api/players', { nickname: 'Cizí Cyril' });
+  assert.equal((await call('POST', `/api/classes/${T.code}/czech/start`, {}, outsider.token)).error, 'not_member');
+  let st = await call('POST', `/api/classes/${T.code}/czech/start`, {}, C.token);
+  assert.equal(st.theme.total, 10); assert.equal(st.theme.max, 10000); assert.equal(st.classCode, T.code);
+  assert.deepEqual(Object.keys(st.prompt), ['name']);
+  const ids = JSON.parse(d1(`SELECT codes FROM class_sessions WHERE id='${cz.session}'`)[0].codes);
+  const items = ids.map((x) => czData.themes.kraje.items.find((q) => q.id === x));
+  assert.equal(st.prompt.name, items[0].name);
+  let exp = 0;
+  for (let i = 0; i < 10; i++) {
+    const right = i % 3 !== 1;
+    const code = right ? ids[i] : czData.themes.kraje.items.find((q) => q.id !== ids[i]).id;
+    st = await call('POST', `/api/classes/${T.code}/czech/answer`, { round: i + 1, code }, C.token);
+    assert.equal(st.status, 200, JSON.stringify(st));
+    exp += right ? 1000 : 0;
+    if (i === 0) assert.equal((await call('POST', `/api/classes/${T.code}/czech/answer`, { round: 1, code }, C.token)).error, 'wrong_round');
+  }
+  assert.equal(st.done, true); assert.equal(st.score, exp);
+  // žák uprostřed hry: pořadí ukazuje postup
+  const kid = kids[0];
+  await call('POST', `/api/classes/${T.code}/czech/start`, {}, kid.token);
+  await call('POST', `/api/classes/${T.code}/czech/answer`, { round: 1, code: ids[0] }, kid.token);
+  const sb = await call('GET', `/api/classes/${T.code}`, null, A.token);
+  assert.equal(sb.rows[0].nickname, 'Student C'); assert.equal(sb.rows[0].score, exp); assert.equal(sb.rows[0].done, true);
+  const kr = sb.rows.find((r) => r.nickname === 'Žák 01'); assert.equal(kr.progress, 1); assert.equal(kr.done, false);
+  // konec: nejtěžší otázky pro učitele, nový žák už nezačne, rozehraný dohraje
+  await call('POST', `/api/classes/${T.code}/end`, {}, A.token);
+  const ended = await call('GET', `/api/classes/${T.code}`, null, A.token);
+  assert.ok(ended.hardestCz.length > 0 && ended.hardestCz[0].avgPoints <= ended.hardestCz[ended.hardestCz.length - 1].avgPoints);
+  assert.equal((await call('POST', `/api/classes/${T.code}/czech/start`, {}, kids[1].token)).error, 'no_class');
+  assert.equal((await call('POST', `/api/classes/${T.code}/czech/answer`, { round: 2, code: ids[1] }, kid.token)).status, 200);
+  // celkové pořadí sčítá i českou hru; do páteční edice ani žebříčku nic nejde
+  const tot3 = await call('GET', `/api/classes/${T.code}?board=total`, null, A.token);
+  const c3 = tot3.rows.find((r) => r.nickname === 'Student C');
+  assert.equal(c3.games, 3); assert.equal(c3.score, cTot.score + exp);
+  assert.equal(d1(`SELECT COUNT(*) AS n FROM czech_results`)[0].n, 0);
+  // téma s méně položkami: víc otázek, než má, nedostane
+  await call('POST', `/api/classes/${T.code}/start`, { mode: 'czech', theme: 'dovolena', count: 10 }, A.token);
+  assert.equal((await call('GET', `/api/classes/${T.code}`, null, A.token)).session.total, czData.themes.dovolena.items.length);
+  await call('POST', `/api/classes/${T.code}/end`, {}, A.token);
+  ok(`česká edice ve třídě: 10 otázek (kraje), ${exp} b., pořadí a celkové pořadí, bez nápověd, mimo páteční edici`);
+}
+
 // výsledky tříd nejdou do veřejného žebříčku ani do série
 const meC = await call('GET', '/api/me', null, C.token);
 assert.equal(meC.today.world.daily, null); assert.equal(meC.streak, 0);

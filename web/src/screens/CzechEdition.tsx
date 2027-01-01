@@ -20,7 +20,8 @@ const T = {
   correctWas: 'Správně:', next: 'Další otázka', finish: 'Výsledek',
   doneTitle: 'Hotovo!', bonus: 'Bonus: nepočítá se do žebříčku ani do série. Další Česká edice zase v pátek.',
   share: 'Sdílet výsledek', shared: 'Výsledek zkopírován', home: 'Domů', source: 'Zdroj',
-  noEdition: 'Dnes Česká edice není. Zkus to v pátek.', error: 'Nepodařilo se načíst Českou edici.', retry: 'Zkusit znovu', back: 'Zpět',
+  noEdition: 'Dnes Česká edice není. Zkus to v pátek.', noClass: 'Učitel teď Českou edici nespustil.',
+  classNote: 'Body se počítají jen do pořadí třídy.', toClass: 'Zpět do třídy', classEnded: 'Učitel hru ukončil.', error: 'Nepodařilo se načíst Českou edici.', retry: 'Zkusit znovu', back: 'Zpět',
   points: 'b.',
 };
 
@@ -31,9 +32,11 @@ interface Props {
   setShift: (px: number) => void;
   setShiftX: (px: number) => void;
   onExit: () => void;
+  /** hra třídy: Českou edici spustil učitel v režimu Pro učitele */
+  classCode?: string;
 }
 
-export function CzechEdition({ globe, pickRef, pointRef, setShift, setShiftX, onExit }: Props) {
+export function CzechEdition({ globe, pickRef, pointRef, setShift, setShiftX, onExit, classCode }: Props) {
   const [st, setSt] = useState<CzechState | null>(null);
   const [err, setErr] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
@@ -45,8 +48,8 @@ export function CzechEdition({ globe, pickRef, pointRef, setShift, setShiftX, on
 
   const load = () => {
     setErr(null);
-    api.czechStart().then((s) => { setSt(s); setSummary(s.done); })
-      .catch((e) => setErr(e instanceof ApiError && e.code === 'no_edition' ? T.noEdition : T.error));
+    (classCode ? api.classCzechStart(classCode) : api.czechStart()).then((s) => { setSt(s); setSummary(s.done); })
+      .catch((e) => setErr(e instanceof ApiError && (e.code === 'no_edition' || e.code === 'no_class') ? (classCode ? T.noClass : T.noEdition) : T.error));
   };
   useEffect(load, []);
 
@@ -105,12 +108,14 @@ export function CzechEdition({ globe, pickRef, pointRef, setShift, setShiftX, on
     if (!a) return;
     setBusy(true);
     try {
-      const s = await api.czechAnswer(st.round, a);
+      const s = classCode ? await api.classCzechAnswer(classCode, st.round, a) : await api.czechAnswer(st.round, a);
       const mine = s.answers[s.answers.length - 1];
       setSt(s); setLast(mine); setSel(null); setPt(null);
       haptic(mine.points >= 800 ? [10, 40, 10] : 30);
     } catch (e) {
-      if (e instanceof ApiError && e.code === 'wrong_round') load(); else toast(T.error);
+      if (e instanceof ApiError && e.code === 'wrong_round') load();
+      else if (e instanceof ApiError && e.code === 'no_class') { toast(T.classEnded); onExit(); }
+      else toast(T.error);
     } finally { setBusy(false); }
   }
   function next() {
@@ -190,11 +195,15 @@ export function CzechEdition({ globe, pickRef, pointRef, setShift, setShiftX, on
               </li>
             ))}
           </ol>
-          <div className="muted tiny">{T.bonus}</div>
+          <div className="muted tiny">{classCode ? T.classNote : T.bonus}</div>
           <div className="muted tiny">{T.source}: <a href={st.theme.source.url} target="_blank" rel="noopener noreferrer">{st.theme.source.name}</a>{st.theme.source.year ? `, ${st.theme.source.year}` : ''}</div>
           <div className="row gap">
-            <button className="btn ghost" onClick={onExit}>{T.home}</button>
-            <button className="btn primary grow" onClick={share}><Icon name="share" size={18} /><span>{T.share}</span></button>
+            {classCode
+              ? <button className="btn primary grow" onClick={onExit}><Icon name="back" size={18} /><span>{T.toClass}</span></button>
+              : <>
+                <button className="btn ghost" onClick={onExit}>{T.home}</button>
+                <button className="btn primary grow" onClick={share}><Icon name="share" size={18} /><span>{T.share}</span></button>
+              </>}
           </div>
         </aside>
       )}
