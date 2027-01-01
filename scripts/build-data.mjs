@@ -6,7 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { topology } from 'topojson-server';
 import { presimplify, simplify, quantile } from 'topojson-simplify';
-import { neighbors, feature, quantize } from 'topojson-client';
+import { neighbors, feature, quantize, mergeArcs } from 'topojson-client';
 import { geoArea, geoBounds, geoCentroid, geoDistance, geoLength } from 'd3-geo';
 import { GROUPS, FACTS } from '../data/src/economy.mjs';
 
@@ -101,6 +101,9 @@ const CARVE = [
 ];
 const polysOf = (g) => (g.type === 'Polygon' ? [g.coordinates] : g.coordinates);
 const geoms = new Map(); // code -> array of polygons
+// entity složené z víc prvků Natural Earth (Somaliland → Somálsko, Severní Kypr → Kypr, Kašmír → Indie):
+// jejich společnou hranici je potřeba v topologii sloučit, jinak zůstane uvnitř státu vidět jako čára
+const mergedCodes = new Set();
 const nePop = {}, neFormal = {}; // jen z prvků, které odpovídají entitě 1:1 (ne sloučené jako Severní Kypr → Kypr)
 for (const f of ne.features) {
   const p = f.properties;
@@ -108,6 +111,7 @@ for (const f of ne.features) {
   if (code === null) continue;
   if (code === '-99') { console.warn('unmapped', p.NAME); continue; }
   if (!byCode.has(code) && !['AQ', 'IOA'].includes(code)) { console.warn('no entity for', code, p.NAME); continue; }
+  if (geoms.has(code)) mergedCodes.add(code);
   geoms.set(code, [...(geoms.get(code) || []), ...polysOf(f.geometry)]);
   if (!(p.ADM0_A3 in A3_FIX)) {
     if (p.POP_EST > 0 && p.POP_YEAR > 0) nePop[code] = { value: Math.round(p.POP_EST), year: p.POP_YEAR, src: 'Natural Earth (odhad World Bank)' };
@@ -136,7 +140,25 @@ for (const [code, polys] of geoms) {
   features[code] = { type: 'Feature', id: code, properties: {}, geometry: { type: 'MultiPolygon', coordinates: polys } };
 }
 
-let topo = topology({ countries: { type: 'FeatureCollection', features: Object.values(features) } }, 5e4);
+// sloučené entity vstupují do topologie po jednotlivých mnohoúhelnících, aby topologie našla jejich společné hranice;
+// mergeArcs je pak spojí do jednoho tvaru bez vnitřních hranic
+const topoInput = [];
+for (const [code, f] of Object.entries(features)) {
+  if (!mergedCodes.has(code)) { topoInput.push(f); continue; }
+  f.geometry.coordinates.forEach((poly, i) => topoInput.push({ type: 'Feature', id: `${code}#${i}`, properties: {}, geometry: { type: 'Polygon', coordinates: poly } }));
+}
+let topo = topology({ countries: { type: 'FeatureCollection', features: topoInput } }, 5e4);
+{
+  const out = [], parts = new Map();
+  for (const g of topo.objects.countries.geometries) {
+    const code = String(g.id).split('#')[0];
+    if (!mergedCodes.has(code)) { out.push(g); continue; }
+    if (!parts.has(code)) parts.set(code, []);
+    parts.get(code).push(g);
+  }
+  for (const [code, gs] of parts) out.push({ ...mergeArcs(topo, gs), id: code });
+  topo.objects.countries.geometries = out;
+}
 const pre = presimplify(topo);
 // Malé ostrovy jsou uzavřený oblouk s jediným koncovým bodem → zjednodušení by z nich udělalo bod s nulovou
 // plochou a v hrubé mapě by zmizely (Kanárské ostrovy, Kapverdy, Azory…). Každému uzavřenému oblouku proto

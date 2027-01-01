@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useT } from '../i18n';
 import { api, ApiError, activeClass, type MyClass } from '../api';
-import { Icon } from '../components/ui';
+import { Icon, toast } from '../components/ui';
 
 /**
  * Režim Pro učitele – rozcestník: učitel tu má své třídy a zakládá nové, žák tu může zadat kód třídy.
@@ -14,6 +14,7 @@ export function Teacher({ onBack, onOpen, onJoin }: { onBack: () => void; onOpen
   const [code, setCode] = useState('');
   const [err, setErr] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
+  const [confirmDel, setConfirmDel] = useState<string | null>(null); // kód třídy čekající na druhé klepnutí
   const last = activeClass.get();
 
   useEffect(() => { api.myClasses().then((r) => setList(r.classes)).catch(() => setList([])); }, []);
@@ -23,6 +24,17 @@ export function Teacher({ onBack, onOpen, onJoin }: { onBack: () => void; onOpen
     try { const c = await api.createClass(name); onOpen(c.code); }
     catch (e) { setErr(e instanceof ApiError && e.code === 'offline' ? t.offline : e instanceof ApiError && e.code === 'bad_name' ? t.clBadName : t.error); }
     finally { setBusy(false); }
+  };
+  // smazání třídy: dvě klepnutí (první jen ptá), server ověří, že je to učitelova třída
+  const del = async (c: MyClass) => {
+    if (confirmDel !== c.code) { setConfirmDel(c.code); setTimeout(() => setConfirmDel((x) => (x === c.code ? null : x)), 4000); return; }
+    setConfirmDel(null);
+    try {
+      await api.deleteClass(c.code);
+      setList((l) => l?.filter((x) => x.code !== c.code) ?? l);
+      if (activeClass.get() === c.code) activeClass.set(null);
+      toast(t.clDeleted);
+    } catch { toast(t.error); }
   };
   const join = async () => { setErr(null); setBusy(true); setErr(await onJoin(code)); setBusy(false); };
 
@@ -40,11 +52,16 @@ export function Teacher({ onBack, onOpen, onJoin }: { onBack: () => void; onOpen
               <h3>{t.clMine}</h3>
               <ul className="league-list">
                 {list.map((c) => (
-                  <li key={c.code}><button onClick={() => onOpen(c.code)}>
-                    <b>{c.name}</b>
-                    <span className="muted small">{t.clStudentsN(c.members)} · {t.clGamesN(c.games)}{c.status === 'live' ? ` · ${t.live}` : ''}</span>
-                    <code>{c.code}</code>
-                  </button></li>
+                  <li key={c.code}>
+                    <button className="cl-open" onClick={() => onOpen(c.code)}>
+                      <b>{c.name}</b>
+                      <span className="muted small">{t.clStudentsN(c.members)} · {t.clGamesN(c.games)}{c.status === 'live' ? ` · ${t.live}` : ''}</span>
+                      <code>{c.code}</code>
+                    </button>
+                    <button className={`cl-del ${confirmDel === c.code ? 'armed' : ''}`} onClick={() => del(c)} aria-label={confirmDel === c.code ? `${t.deleteConfirm} (${c.name})` : `${t.clDelete}: ${c.name}`} title={confirmDel === c.code ? t.deleteConfirm : t.clDelete}>
+                      <Icon name="trash" size={18} />{confirmDel === c.code && <span>{t.clDeleteSure}</span>}
+                    </button>
+                  </li>
                 ))}
               </ul>
             </>
