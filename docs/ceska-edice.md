@@ -11,6 +11,7 @@ Témata a rozpis pátků: `data/czech-edition.json` (čte jen server, odpovědi 
 |---|---|---|---|
 | Kraje | ťuknutí na kraj | Natural Earth 1:10m Admin 1 – States, Provinces (výřez ČR, `data/raw/ne_10m_admin_1_cz.geojson`) | volné dílo (public domain) |
 | Krajská města | vzdálenost v km | sídla krajů: ústavní zákon č. 347/1997 Sb., čl. 1 | úřední dílo |
+| Města nad 20 000 obyvatel | vzdálenost v km | 64 obcí nad 20 000 obyvatel podle ČSÚ, Počet obyvatel v obcích České republiky k 1. 1. 2025 (tabulka 1300722503); poloha: Wikidata (souřadnice obce, párováno podle kódu obce P7606) | ČSÚ: CC BY 4.0 ([podmínky](https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu)); Wikidata: CC0 |
 | Univerzitní města | vzdálenost v km | MŠMT – Přehled vysokých škol v ČR, veřejné VŠ (staženo 30. 12. 2026) | úřední údaje |
 | Kam Češi jezdí na dovolenou | ťuknutí na zemi | ČSÚ, Výběrové šetření cestovního ruchu 2025, cesty se 4 a více noclehy | údaje ČSÚ (s uvedením zdroje) |
 

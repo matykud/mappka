@@ -338,5 +338,14 @@ console.log('✔ shared tests passed');
   // sdílení: bez odpovědí, jen mřížka a skóre
   const share = czechShareText([{ points: 1000 }, { points: 0 }, { points: 520 }, { points: 1000 }, { points: 810 }], 3330, '2027-01-01', 'Kraje', 'https://mappka.example');
   assert.equal(share, 'Mappka · Česká edice 1. 1. 2027 · Kraje\n🟩🟥🟨🟩🟩\n3\u00a0330 / 5\u00a0000 b.\nhttps://mappka.example');
-  console.log(`česká edice: ${Object.keys(cz.themes).length} témata, ${Object.keys(cz.schedule).length} pátků v rozpisu`);
+  // města nad 20 000 obyvatel (ČSÚ k 1. 1. 2025): každé má počet obyvatel nad 20 000 a je v rozpisu
+  const m20 = cz.themes['mesta-20k'];
+  assert.equal(m20.items.length, 64);
+  for (const q of m20.items) {
+    const pop = Number(q.note!.match(/^([\d\u00a0]+) obyvatel/)![1].replace(/\u00a0/g, ''));
+    assert.ok(pop > 20000, `${q.name}: ${pop}`);
+  }
+  assert.ok(Object.values(cz.schedule).includes('mesta-20k'));
+  const nThemes = Object.keys(cz.themes).length;
+  console.log(`česká edice: ${nThemes} ${nThemes < 5 ? 'témata' : 'témat'}, ${Object.keys(cz.schedule).length} pátků v rozpisu`);
 }
