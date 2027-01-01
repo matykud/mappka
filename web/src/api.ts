@@ -48,7 +48,7 @@ export interface TodaySet { daily: { status: string; score: number } | null }
 export interface Me { id: string; nickname: string; streak: number; bestStreak: number; today: Record<string, TodaySet>; date: string; msToReset: number }
 /** Řádek žebříčku. Ve třídě může učitel přezdívku skrýt: nickname je pak null a anon = pořadové číslo žáka („Žák N“). */
 export interface BoardRow { rank: number; nickname: string | null; anon?: number | null; score: number; games?: number; progress?: number; total?: number; done?: boolean; me?: boolean }
-export interface ClassSession { id: string; set: SetKey; total: number; requested: number; available: number; limitMs: number | null; continents: string[]; date: string }
+export interface ClassSession { id: string; set: SetKey; total: number; requested: number; available: number; limitMs: number | null; continents: string[]; date: string; mode: 'world' | 'czech'; theme: { id: string; title: string; kind: CzechKind } | null }
 export interface ClassMember { id: number; no: number; nickname: string; hidden: boolean; removed: boolean; online: boolean }
 export interface ClassState {
   code: string; name: string; status: 'idle' | 'live' | 'ended'; isOwner: boolean; humor: boolean;
@@ -59,24 +59,30 @@ export interface ClassState {
   members?: ClassMember[];
   /** jen pro učitele a jen po skončení hry */
   hardest?: { code: string; plays: number; hitRate: number; firstRate: number }[];
+  /** totéž pro českou hru třídy: otázky s nejnižším průměrem bodů */
+  hardestCz?: { name: string; plays: number; avgPoints: number }[];
 }
 export interface MyClass { code: string; name: string; status: string; createdAt: number; members: number; games: number }
 /** Výsledek tipu / nápovědy / vzdání: kolo může skončit i vypršením času (timeout). */
 export interface MoveResult { correct?: boolean; timeout?: boolean; attemptsLeft?: number; distanceKm?: number; remainingMs?: number | null; round?: RoundOutcome; score?: number; done?: boolean; hint?: Hint }
 
 /** Česká edice (bonus v pátek, jen česky) */
-export interface CzechThemeInfo { id: string; title: string; intro: string; kind: 'region' | 'city' | 'country'; view: 'cz' | 'europe'; source: { name: string; url: string; year: number | null }; total: number; max: number }
+export type CzechKind = 'region' | 'city' | 'country';
+export interface CzechThemeInfo { id: string; title: string; intro: string; kind: CzechKind; view: 'cz' | 'europe'; source: { name: string; url: string; year: number | null }; total: number; max: number }
 export interface CzechAnswerView {
   prompt: string; points: number; correct?: boolean; km?: number; pick?: string; lat?: number; lon?: number;
   answer: { id: string | null; name: string; note: string | null; lat?: number; lon?: number };
 }
-export interface CzechState { date: string; theme: CzechThemeInfo; score: number; done: boolean; round: number | null; prompt: { name: string } | null; answers: CzechAnswerView[] }
+export interface CzechState { date: string; theme: CzechThemeInfo; score: number; done: boolean; classCode?: string | null; round: number | null; prompt: { name: string } | null; answers: CzechAnswerView[] }
 export interface CzechToday { date: string; theme: CzechThemeInfo | null; result?: { score: number; done: boolean; answered: number } | null }
 
 export const api = {
   czechToday: () => call<CzechToday>('GET', '/api/czech/today'),
   czechStart: () => call<CzechState>('POST', '/api/czech/start', {}),
   czechAnswer: (round: number, a: { code: string } | { lat: number; lon: number }) => call<CzechState>('POST', '/api/czech/answer', { round, ...a }),
+  czechThemes: () => call<{ themes: { id: string; title: string; kind: CzechKind; items: number }[] }>('GET', '/api/czech/themes'),
+  classCzechStart: (code: string) => call<CzechState>('POST', `/api/classes/${code}/czech/start`, {}),
+  classCzechAnswer: (code: string, round: number, a: { code: string } | { lat: number; lon: number }) => call<CzechState>('POST', `/api/classes/${code}/czech/answer`, { round, ...a }),
   createPlayer: (nickname: string) => call<Player>('POST', '/api/players', { nickname }),
   me: () => call<Me>('GET', '/api/me'),
   rename: (nickname: string) => call<{ nickname: string }>('PATCH', '/api/me', { nickname }),
@@ -94,7 +100,7 @@ export const api = {
   joinClass: (code: string) => call<{ code: string; name: string }>('POST', '/api/classes/join', { code }),
   classState: (code: string, opts: { board?: 'session' | 'total'; lite?: boolean } = {}) =>
     call<ClassState>('GET', `/api/classes/${code}?board=${opts.board || 'session'}${opts.lite ? '&lite=1' : ''}`),
-  startClass: (code: string, body: { continents: string[]; count: number; limitMs: number }) => call<{ ok: true; session: string }>('POST', `/api/classes/${code}/start`, body),
+  startClass: (code: string, body: { mode?: 'world' | 'czech'; theme?: string; continents?: string[]; count: number; limitMs?: number }) => call<{ ok: true; session: string }>('POST', `/api/classes/${code}/start`, body),
   classHint: (code: string, round: number, level: number) => call<{ hints: Record<string, number> }>('POST', `/api/classes/${code}/hint`, { round, level }),
   endClass: (code: string) => call<{ ok: true }>('POST', `/api/classes/${code}/end`, {}),
   classSettings: (code: string, humor: boolean) => call<{ humor: boolean }>('POST', `/api/classes/${code}/settings`, { humor }),

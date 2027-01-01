@@ -30,12 +30,20 @@ export function czechThemeFor(data: CzechData, date: string): { id: string; them
   if (!theme || theme.items.length < CZECH_QUESTIONS) return null;
   return { id, theme };
 }
-/** 5 otázek dne – stejné pro všechny (seed = datum + téma). */
-export function czechQuestions(theme: CzechTheme, themeId: string, date: string): CzechItem[] {
-  const rnd = mulberry32(hash32(`czech|${date}|${themeId}`));
+/** Zamíchané položky tématu (deterministicky podle seedu). */
+function shuffled(theme: CzechTheme, seed: string): CzechItem[] {
+  const rnd = mulberry32(hash32(seed));
   const a = theme.items.slice();
   for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
-  return a.slice(0, CZECH_QUESTIONS);
+  return a;
+}
+/** 5 otázek dne – stejné pro všechny (seed = datum + téma). */
+export function czechQuestions(theme: CzechTheme, themeId: string, date: string): CzechItem[] {
+  return shuffled(theme, `czech|${date}|${themeId}`).slice(0, CZECH_QUESTIONS);
+}
+/** Hra třídy: učitel volí téma a počet otázek; víc otázek, než má téma položek, nejde. Seed = id hry třídy. */
+export function czechClassQuestions(theme: CzechTheme, seed: string, count: number): CzechItem[] {
+  return shuffled(theme, `class-czech|${seed}`).slice(0, Math.max(1, Math.min(count, theme.items.length)));
 }
 
 /** Vzdálenost dvou bodů na Zemi (km, haversine). */

@@ -43,7 +43,7 @@ type Screen =
   | { name: 'teacher' }
   | { name: 'class'; code: string }
   | { name: 'privacy' }
-  | { name: 'czech' };
+  | { name: 'czech'; classCode?: string };
 
 export function App() {
   const [lang, setLangState] = useState<Lang>(initialLang);
@@ -135,7 +135,7 @@ export function App() {
   // denní výzva: 1 pokus denně v každé sadě (hlídá server); dohraná výzva se otevře rovnou ve výsledcích
   const startDaily = (s: SetKey = set) => requirePlayer(() => setScreen({ name: 'game', engine: new CompetitiveEngine('daily', s) }));
   // hra třídy: aktuální hra, kterou spustil učitel
-  const startClass = (code: string) => requirePlayer(() => setScreen({ name: 'game', engine: new CompetitiveEngine('class', 'world', code) }));
+  const startClass = (code: string, mode: 'world' | 'czech' = 'world') => requirePlayer(() => setScreen(mode === 'czech' ? { name: 'czech', classCode: code } : { name: 'game', engine: new CompetitiveEngine('class', 'world', code) }));
   const startTraining = (mode: Mode, s: SetKey = set) => setScreen({ name: 'game', engine: new TrainingEngine(s, mode) });
   const openTeacher = () => requirePlayer(() => setScreen({ name: 'teacher' }));
 
@@ -171,7 +171,7 @@ export function App() {
             onBoard={() => { setSet(screen.summary.engine.set); setScreen({ name: 'board' }); }} />
         )}
         {screen.name === 'community' && <Community initialSet={set} globe={globe} onBack={() => setScreen({ name: 'home' })} onTeacher={openTeacher} />}
-        {screen.name === 'czech' && <CzechEdition globe={globe} pickRef={pickRef} pointRef={pointRef} setShift={setShift} setShiftX={setShiftX} onExit={() => setScreen({ name: 'home' })} />}
+        {screen.name === 'czech' && <CzechEdition key={screen.classCode || 'friday'} classCode={screen.classCode} globe={globe} pickRef={pickRef} pointRef={pointRef} setShift={setShift} setShiftX={setShiftX} onExit={() => setScreen(screen.classCode ? { name: 'class', code: screen.classCode } : { name: 'home' })} />}
         {screen.name === 'privacy' && <Privacy player={player} onBack={() => setScreen({ name: 'home' })} />}
         {screen.name === 'board' && <Leaderboard initialSet={set} onBack={() => setScreen({ name: 'home' })} />}
         {screen.name === 'teacher' && (
